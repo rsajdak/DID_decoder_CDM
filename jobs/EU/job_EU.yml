@@ -1,0 +1,51 @@
+########################################################
+#########       This is a template file.       #########
+######### Only edit fields surrounded by <<  >> #########
+########################################################
+
+# File configuration for EU job
+resources:
+  jobs:
+    << job name >>:
+      name: << job name >>
+      permissions:
+        - group_name: gadp-bpi-power-users
+          level: CAN_MANAGE
+        - << any other group that need permission to access the job >>
+      email_notifications:
+        on_failure:
+          - << list of emails to be notified if fails >>
+      schedule:
+        quartz_cron_expression: << UNIX cron expression with format sec min hour month_day month week_day  >> # Ex.: run every day at 9 am = 00 0 9 * * ?
+        timezone_id: << timezone >> # Ex.: Europe/Brussels
+      tasks:
+        # repeat task configuration for each task
+        - task_key: << name for task >>
+          << script type task >>: # see documentation https://docs.databricks.com/en/dev-tools/bundles/job-task-types.html
+            << script type path >>: # see documentation https://docs.databricks.com/en/dev-tools/bundles/job-task-types.html
+          depends_on: # optional. Include it if the task depends on a previous task
+            - task_key: << task key which this task depends on >>
+          libraries: # optional. Include it if any library dependency.
+            - << library address >>  # see documentation https://docs.databricks.com/en/dev-tools/bundles/library-dependencies.html
+          job_cluster_key: Job_cluster
+
+      job_clusters:
+        - job_cluster_key: Job_cluster
+          new_cluster:
+            spark_version: ${var.dbr} # Change it only if any dbr version is needed for this cluster configuration. By default it's the latest dbr version.
+            aws_attributes:
+              first_on_demand: 1
+            node_type_id: i3.8xlarge
+            policy_id: ${var.cluster_policy}
+            custom_tags: ${var.eu_custom_tags}
+            autoscale:
+                min_workers: 2
+                max_workers: 11
+      tags:
+        target: ${bundle.target}
+        branch: BRANCH_NAME_TAG
+
+      parameters:
+        # Include all parameters to be used at this job
+        - name: << variable name >>
+          default: ${var.<< variable name >>}

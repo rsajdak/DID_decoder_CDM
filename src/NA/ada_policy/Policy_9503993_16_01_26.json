@@ -1,0 +1,755 @@
+[
+  {
+    "id": 9503993,
+    "plans": [
+      {
+        "bundle_window": 1,
+        "period": 3000,
+        "data": [
+          {
+            "name": "12V_Data_Event",
+            "param": "KeyOn",
+            "source": "const"
+          },
+          {
+            "name": "ADA_Uptime",
+            "param": "Uptime",
+            "source": "internal"
+          },
+          {
+            "param": "latitudePOS",
+            "source": "location"
+          },
+          {
+            "param": "longitudePOS",
+            "source": "location"
+          },
+          {
+            "param": "AMB_TEMP_AVG_F",
+            "source": "napi"
+          },
+          {
+            "param": "BATPWRUSAGE",
+            "source": "napi"
+          },
+          {
+            "param": "BATPWRUSAGE_V",
+            "source": "napi"
+          },
+          {
+            "param": "PN_CMDIGNSTS",
+            "source": "napi"
+          },
+          {
+            "param": "CMDIGNSTS",
+            "source": "napi"
+          },
+          {
+            "param": "POWERMODESTS",
+            "source": "napi"
+          },
+          {
+            "param": "ENGINESTS",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATSOC_HCP",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATSOCV_HCP",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATVLT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS_T_BATT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_IBATT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_SOC",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_SOC_ACCURACY",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_VBATT",
+            "source": "napi"
+          },
+          {
+            "param": "IGNITIONOFFTIMER",
+            "source": "napi"
+          },
+          {
+            "param": "IGNITIONONCOUNTER",
+            "source": "napi"
+          },
+          {
+            "param": "REMSTACTVSTS",
+            "source": "napi"
+          },
+          {
+            "param": "TOTALODOMETER",
+            "source": "napi"
+          },
+          {
+            "param": "WAKERSN_EVCU",
+            "source": "napi"
+          },
+          {
+            "param": "BATTERYVOLTAGELEVELHP",
+            "source": "napi"
+          },
+          {
+            "param": "BATTERYVOLTAGELEVEL",
+            "source": "napi"
+          },
+          {
+            "flags": [
+              "persist-ref",
+              "ignore_E#x"
+            ],
+            "name": "12V_TRIP_ID",
+            "operands": [
+              {
+                "operands": [
+                  {
+                    "param": "0",
+                    "source": "const"
+                  }
+                ],
+                "param": "12V_TRIP_ID",
+                "source": "persist-ref"
+              },
+              {
+                "param": "1",
+                "source": "const"
+              }
+            ],
+            "source": "synth",
+            "operator": "ADD"
+          },
+          {
+            "name": "BCMFD_222947",
+            "param": "Wakeup-222947-18DA40F2-18DAF240",
+            "source": "diag"
+          },
+          {
+            "name": "BCMFD_222948",
+            "param": "StayAwake-222948-18DA40F2-18DAF240",
+            "source": "diag"
+          },
+          {
+            "name": "IBS_TCSM_22A001",
+            "param": "IBSTCSM-22A001-18DA40F2-18DAF240",
+            "source": "diag"
+          },
+          {
+            "name": "IBS_TCSM_22A007",
+            "param": "IBS2DBSM2-22A007-18DA40F2-18DAF240",
+            "source": "diag"
+          },
+          {
+            "name": "12V_KeyOn_Cooldown",
+            "param": "4000",
+            "source": "wait"
+          }
+        ],
+        "filters": [
+          {
+            "name": "KeyOn_filter",
+            "operands": [
+              {
+                "name": "KeyOn_Transition_Check",
+                "operands": [
+                  {
+                    "param": "KeyOn_Transition",
+                    "source": "ref"
+                  },
+                  {
+                    "param": "true",
+                    "source": "const"
+                  }
+                ],
+                "source": "synth",
+                "operator": "strnotcontainsic"
+              },
+              {
+                "name": "KeyOn_Transition",
+                "operands": [
+                  {
+                    "name": "PN_CMDIGNSTS_On-Transition",
+                    "operands": [
+                      {
+                        "ranges": "0/1,0/2,0/3,0/4",
+                        "param": "PN_CMDIGNSTS",
+                        "source": "napi"
+                      }
+                    ],
+                    "source": "monitor",
+                    "operator": "transition"
+                  },
+                  {
+                    "name": "CMDIGNSTS_On-Transition",
+                    "operands": [
+                      {
+                        "ranges": "0/1,0/2,0/3,0/4",
+                        "param": "CMDIGNSTS",
+                        "source": "napi"
+                      }
+                    ],
+                    "source": "monitor",
+                    "operator": "transition"
+                  }
+                ],
+                "source": "synth",
+                "operator": "OR-SC"
+              }
+            ],
+            "source": "synth",
+            "operator": "AND"
+          }
+        ],
+        "PlanName": "KeyOn Event 12V Acquisition",
+        "backup_window": 1,
+        "type": "poll",
+        "transfer_window": 1
+      },
+      {
+        "bundle_window": 1,
+        "period": 1000,
+        "data": [
+          {
+            "name": "12V_Data_Event",
+            "param": "KeyOff",
+            "source": "const"
+          },
+          {
+            "name": "ADA_Uptime",
+            "param": "Uptime",
+            "source": "internal"
+          },
+          {
+            "param": "latitudePOS",
+            "source": "location"
+          },
+          {
+            "param": "longitudePOS",
+            "source": "location"
+          },
+          {
+            "param": "AMB_TEMP_AVG_F",
+            "source": "napi"
+          },
+          {
+            "param": "BATPWRUSAGE",
+            "source": "napi"
+          },
+          {
+            "param": "BATPWRUSAGE_V",
+            "source": "napi"
+          },
+          {
+            "param": "PN_CMDIGNSTS",
+            "source": "napi"
+          },
+          {
+            "param": "CMDIGNSTS",
+            "source": "napi"
+          },
+          {
+            "param": "POWERMODESTS",
+            "source": "napi"
+          },
+          {
+            "param": "ENGINESTS",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATSOC_HCP",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATSOCV_HCP",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATVLT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS_T_BATT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_IBATT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_SOC",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_SOC_ACCURACY",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_VBATT",
+            "source": "napi"
+          },
+          {
+            "param": "IGNITIONOFFTIMER",
+            "source": "napi"
+          },
+          {
+            "param": "IGNITIONONCOUNTER",
+            "source": "napi"
+          },
+          {
+            "param": "REMSTACTVSTS",
+            "source": "napi"
+          },
+          {
+            "param": "TOTALODOMETER",
+            "source": "napi"
+          },
+          {
+            "param": "WAKERSN_EVCU",
+            "source": "napi"
+          },
+          {
+            "param": "BATTERYVOLTAGELEVELHP",
+            "source": "napi"
+          },
+          {
+            "param": "BATTERYVOLTAGELEVEL",
+            "source": "napi"
+          },
+          {
+            "param": "FOA_MSG_REQ",
+            "source": "napi"
+          },
+          {
+            "param": "12V_TRIP_ID",
+            "source": "persist-ref"
+          }
+        ],
+        "filters": [
+          {
+            "name": "KeyOff_filter",
+            "operands": [
+              {
+                "name": "KeyOff_Transition_Check",
+                "operands": [
+                  {
+                    "param": "KeyOff_Transition",
+                    "source": "ref"
+                  },
+                  {
+                    "param": "true",
+                    "source": "const"
+                  }
+                ],
+                "source": "synth",
+                "operator": "strnotcontainsic"
+              },
+              {
+                "name": "KeyOff_Transition",
+                "operands": [
+                  {
+                    "name": "PN_CMDIGNSTS_Off-Transition",
+                    "operands": [
+                      {
+                        "ranges": "3/0,4/0",
+                        "param": "PN_CMDIGNSTS",
+                        "source": "napi"
+                      }
+                    ],
+                    "source": "monitor",
+                    "operator": "transition"
+                  },
+                  {
+                    "name": "CMDIGNSTS_Off-Transition",
+                    "operands": [
+                      {
+                        "ranges": "3/0,4/0",
+                        "param": "CMDIGNSTS",
+                        "source": "napi"
+                      }
+                    ],
+                    "source": "monitor",
+                    "operator": "transition"
+                  }
+                ],
+                "source": "synth",
+                "operator": "OR-SC"
+              }
+            ],
+            "source": "synth",
+            "operator": "AND"
+          }
+        ],
+        "PlanName": "KeyOff Event 12V Acquisition",
+        "backup_window": 1,
+        "type": "poll",
+        "transfer_window": 1
+      },
+      {
+        "bundle_window": 1,
+        "period": 60000,
+        "data": [
+          {
+            "name": "12V_Data_Event",
+            "param": "VehicleRunning_1min_data",
+            "source": "const"
+          },
+          {
+            "name": "ADA_Uptime",
+            "param": "Uptime",
+            "source": "internal"
+          },
+          {
+            "param": "AMB_TEMP_AVG_F",
+            "source": "napi"
+          },
+          {
+            "param": "BATPWRUSAGE",
+            "source": "napi"
+          },
+          {
+            "param": "BATPWRUSAGE_V",
+            "source": "napi"
+          },
+          {
+            "param": "PN_CMDIGNSTS",
+            "source": "napi"
+          },
+          {
+            "param": "CMDIGNSTS",
+            "source": "napi"
+          },
+          {
+            "param": "POWERMODESTS",
+            "source": "napi"
+          },
+          {
+            "param": "ENGINESTS",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATSOC_HCP",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATSOCV_HCP",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATVLT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS_T_BATT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_IBATT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_SOC",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_SOC_ACCURACY",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_VBATT",
+            "source": "napi"
+          },
+          {
+            "param": "IGNITIONOFFTIMER",
+            "source": "napi"
+          },
+          {
+            "param": "IGNITIONONCOUNTER",
+            "source": "napi"
+          },
+          {
+            "param": "REMSTACTVSTS",
+            "source": "napi"
+          },
+          {
+            "param": "TOTALODOMETER",
+            "source": "napi"
+          },
+          {
+            "param": "WAKERSN_EVCU",
+            "source": "napi"
+          },
+          {
+            "param": "BATTERYVOLTAGELEVELHP",
+            "source": "napi"
+          },
+          {
+            "param": "BATTERYVOLTAGELEVEL",
+            "source": "napi"
+          },
+          {
+            "param": "12V_TRIP_ID",
+            "source": "persist-ref"
+          },
+          {
+            "name": "Data_wait",
+            "param": "5000",
+            "source": "wait"
+          }
+        ],
+        "filters": [
+          {
+            "name": "VehicleRunning_filter",
+            "operands": [
+              {
+                "name": "PN_CMDIGNSTS_Vehicle-Running",
+                "operands": [
+                  {
+                    "param": "PN_CMDIGNSTS",
+                    "source": "napi"
+                  },
+                  {
+                    "param": "3",
+                    "source": "const"
+                  }
+                ],
+                "source": "synth",
+                "operator": "GTE"
+              },
+              {
+                "name": "CMDIGNSTS_Vehicle-Running",
+                "operands": [
+                  {
+                    "param": "CMDIGNSTS",
+                    "source": "napi"
+                  },
+                  {
+                    "param": "3",
+                    "source": "const"
+                  }
+                ],
+                "source": "synth",
+                "operator": "GTE"
+              }
+            ],
+            "source": "synth",
+            "operator": "OR-SC"
+          }
+        ],
+        "PlanName": "Periodic 12V Acquisition - Every 60s when Vehicle Running",
+        "backup_window": 10,
+        "type": "poll",
+        "transfer_window": 1
+      },
+      {
+        "period": 1000,
+        "bundle_window": 1,
+        "data": [
+          {
+            "name": "12V_Data_Event",
+            "param": "Shift2Park_data",
+            "source": "const"
+          },
+          {
+            "param": "PRND_STAT",
+            "source": "napi"
+          },
+          {
+            "name": "ADA_Uptime",
+            "param": "Uptime",
+            "source": "internal"
+          },
+          {
+            "name": "IBS_TCSM_22A001",
+            "param": "IBSTCSM-22A001-18DA40F2-18DAF240",
+            "source": "diag"
+          },
+          {
+            "name": "IBS_TCSM_22A007",
+            "param": "IBS2DBSM2-22A007-18DA40F2-18DAF240",
+            "source": "diag"
+          },
+          {
+            "param": "AMB_TEMP_AVG_F",
+            "source": "napi"
+          },
+          {
+            "param": "BATPWRUSAGE",
+            "source": "napi"
+          },
+          {
+            "param": "BATPWRUSAGE_V",
+            "source": "napi"
+          },
+          {
+            "param": "PN_CMDIGNSTS",
+            "source": "napi"
+          },
+          {
+            "param": "CMDIGNSTS",
+            "source": "napi"
+          },
+          {
+            "param": "POWERMODESTS",
+            "source": "napi"
+          },
+          {
+            "param": "ENGINESTS",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATSOC_HCP",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATSOCV_HCP",
+            "source": "napi"
+          },
+          {
+            "param": "HVBATVLT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS_T_BATT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_IBATT",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_SOC",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_SOC_ACCURACY",
+            "source": "napi"
+          },
+          {
+            "param": "IBS3_VBATT",
+            "source": "napi"
+          },
+          {
+            "param": "IGNITIONOFFTIMER",
+            "source": "napi"
+          },
+          {
+            "param": "IGNITIONONCOUNTER",
+            "source": "napi"
+          },
+          {
+            "param": "REMSTACTVSTS",
+            "source": "napi"
+          },
+          {
+            "param": "TOTALODOMETER",
+            "source": "napi"
+          },
+          {
+            "param": "WAKERSN_EVCU",
+            "source": "napi"
+          },
+          {
+            "param": "BATTERYVOLTAGELEVELHP",
+            "source": "napi"
+          },
+          {
+            "param": "BATTERYVOLTAGELEVEL",
+            "source": "napi"
+          },
+          {
+            "param": "12V_TRIP_ID",
+            "source": "persist-ref"
+          }
+        ],
+        "filters": [
+          {
+            "name": "Shift2Park-VehicleRunning",
+            "operands": [
+              {
+                "name": "Vehicle-Running",
+                "operands": [
+                  {
+                    "name": "PN_CMDIGNSTS_Vehicle-Running",
+                    "operands": [
+                      {
+                        "param": "PN_CMDIGNSTS",
+                        "source": "napi"
+                      },
+                      {
+                        "param": "3",
+                        "source": "const"
+                      }
+                    ],
+                    "source": "synth",
+                    "operator": "GTE"
+                  },
+                  {
+                    "name": "CMDIGNSTS_Vehicle-Running",
+                    "operands": [
+                      {
+                        "param": "CMDIGNSTS",
+                        "source": "napi"
+                      },
+                      {
+                        "param": "3",
+                        "source": "const"
+                      }
+                    ],
+                    "source": "synth",
+                    "operator": "GTE"
+                  }
+                ],
+                "source": "synth",
+                "operator": "OR-SC"
+              },
+              {
+                "name": "Shift2Park_Transition",
+                "operands": [
+                  {
+                    "ranges": "1/0,2/0,3/0,4/0,5/0",
+                    "param": "PRND_STAT",
+                    "source": "napi"
+                  }
+                ],
+                "source": "monitor",
+                "operator": "transition"
+              }
+            ],
+            "source": "synth",
+            "operator": "AND"
+          }
+        ],
+        "PlanName": "Shift to Park Data Acquisition",
+        "type": "poll",
+        "backup_window": 1,
+        "transfer_window": 1
+      }
+    ],
+    "signedEnv": "prod",
+    "updated_timestamp": 1765909060460,
+    "createdByUser": "StellantisSSO-PingFederate_T0269BN",
+    "grp_id": 95,
+    "fname": "test_12vbatt_diags_na_tbm",
+    "renew": 60000,
+    "signature": "KKbKvnRlhxDAOwyl4WoNhySQgyKBMAeOEfMuQ2RuBi467ctF/2PCSDonM1FPGYTOu1Cypm8AbaScVJEPNzjW/BRe418YdYxTPDj6jzRDoxrNFHCpczImOTWs7hUeWlTIW+2lzUG7Wv0G8+M+n5WHuOyCqjrms9duh32Ge4hqQo6LxDqK622LGXjRD+a+RAXd1O52ENOSYn8R2IYQcqoMnp3kca+T+oZzmUTsYQN08Dq22OrdBDczGGbR11izC/uJCn78E2Ry0Eulw0Fw3nnmgn4qe4sqN10DEJVR4h7JycjhzMn1YNI6oQRjU2mUCtbHhyvDOOsg5Rift+zsWbX+6A==",
+    "pname": "12V Battery Drain Detection, MY25 DT WS, v7, 08Dec2025"
+  }
+]

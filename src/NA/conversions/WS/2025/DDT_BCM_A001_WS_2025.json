@@ -1,0 +1,701 @@
+{
+  "name": "DDT_BCM_A001_WS_2025.csv",
+  "entries": [
+    {
+      "byte": "0 [0]",
+      "description": "SID-PR",
+      "size": "1 [0]",
+      "type": "-",
+      "name": "-",
+      "id": "-"
+    },
+    {
+      "byte": "1 [0]",
+      "description": "RecordDataIdentifier",
+      "size": "2 [0]",
+      "type": "-",
+      "name": "-",
+      "id": "-"
+    },
+    {
+      "byte": "3 [0]",
+      "description": "BCM - Master_2IBS_Init - IBS3_QuiesCurr_Lmt",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "-250 to 0 mA(1,-250,0)",
+      "id": "76174"
+    },
+    {
+      "byte": "4 [0]",
+      "description": "BCM - Master_2IBS_Init - IBS3_ChargeCurr_Lmt",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 2500 mA(10,0,0)",
+      "id": "76170"
+    },
+    {
+      "byte": "5 [0]",
+      "description": "BCM - Master_2IBS_Init - IBS3_MinVolt_Lmt",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 25.4 V(0.1,0,1)",
+      "id": "76270"
+    },
+    {
+      "byte": "6 [0]",
+      "description": "BCM - Master_2IBS_Init - IBS3_MinCharge_Lmt",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 100 %(1,0,0)",
+      "id": "76250"
+    },
+    {
+      "byte": "7 [0]",
+      "description": "BCM - Master_2IBS_Init - IBS3_BattType",
+      "size": "0 [6]",
+      "type": "L",
+      "name": "0 to 63 Battery Type(1,0,0)",
+      "id": "76114"
+    },
+    {
+      "byte": "7 [6]",
+      "description": "BCM - Master_2IBS_Init - IBS3_Batt_Technology",
+      "size": "0 [2]",
+      "type": "T",
+      "name": "IBS3_Batt_Technology",
+      "id": "100778"
+    },
+    {
+      "byte": "8 [0]",
+      "description": "BCM - Master_2IBS_Init - IBS3_Battery_C0_F",
+      "size": "0 [6]",
+      "type": "L",
+      "name": "90000 to 405000 F(5000,0,0)",
+      "id": "76290"
+    },
+    {
+      "byte": "8 [6]",
+      "description": "BCM - Master_2IBS_Init - IBS3_BatteryId_mode",
+      "size": "0 [2]",
+      "type": "T",
+      "name": "IBS3_BatteryId_mode",
+      "id": "100782"
+    },
+    {
+      "byte": "9 [0]",
+      "description": "BCM - Master_2IBS_Init - IBS3_BatteryCapacity_Ah",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "0 to 252 Ah(2,0,0)",
+      "id": "76110"
+    },
+    {
+      "byte": "9 [7]",
+      "description": "BCM - Master_2IBS_Init - UNUSED",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Reserved(1 bit)",
+      "id": "101098"
+    },
+    {
+      "byte": "10 [0]",
+      "description": "BCM - Master_2IBS_Init - IBS3_U00_max",
+      "size": "0 [6]",
+      "type": "L",
+      "name": "12.7 to 13.33 V (0.01,12.7,2)",
+      "id": "76266"
+    },
+    {
+      "byte": "10 [6]",
+      "description": "BCM - Master_2IBS_Init - IBS3_ActivateMWU",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "True/False",
+      "id": "2029"
+    },
+    {
+      "byte": "10 [7]",
+      "description": "BCM - Master_2IBS_Init - IBS3_QUS_Cur_Mon",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "True/False",
+      "id": "2029"
+    },
+    {
+      "byte": "11 [0]",
+      "description": "BCM - MasterReq - MasterReqB0",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "MasterReq",
+      "id": "100774"
+    },
+    {
+      "byte": "12 [0]",
+      "description": "BCM - MasterReq - MasterReqB1",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "MasterReq",
+      "id": "100774"
+    },
+    {
+      "byte": "13 [0]",
+      "description": "BCM - MasterReq - MasterReqB2",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "MasterReq",
+      "id": "100774"
+    },
+    {
+      "byte": "14 [0]",
+      "description": "BCM - MasterReq - MasterReqB3",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "MasterReq",
+      "id": "100774"
+    },
+    {
+      "byte": "15 [0]",
+      "description": "BCM - MasterReq - MasterReqB4",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "MasterReq",
+      "id": "100774"
+    },
+    {
+      "byte": "16 [0]",
+      "description": "BCM - MasterReq - MasterReqB5",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "MasterReq",
+      "id": "100774"
+    },
+    {
+      "byte": "17 [0]",
+      "description": "BCM - MasterReq - MasterReqB6",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "MasterReq",
+      "id": "100774"
+    },
+    {
+      "byte": "18 [0]",
+      "description": "BCM - MasterReq - MasterReqB7",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "MasterReq",
+      "id": "100774"
+    },
+    {
+      "byte": "19 [0]",
+      "description": "IBS3 - IBS_Fast1 - IBS3_Ibatt",
+      "size": "2 [0]",
+      "type": "L",
+      "name": "-1000 to 310.68 A(0.02,-1000,2)",
+      "id": "76106"
+    },
+    {
+      "byte": "21 [0]",
+      "description": "IBS3 - IBS_Fast1 - IBS3_Vbatt",
+      "size": "2 [0]",
+      "type": "L",
+      "name": "5 to 17.75 V (0.025, 5, 2)",
+      "id": "86009"
+    },
+    {
+      "byte": "23 [0]",
+      "description": "IBS3 - IBS_Fast1 - IBS3_SOF_VC",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "5 to 11.3 V(0.05,5,1)",
+      "id": "76178"
+    },
+    {
+      "byte": "23 [7]",
+      "description": "IBS3 - IBS_Fast1 - Unused",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Reserved (1 Bit)",
+      "id": "9903"
+    },
+    {
+      "byte": "24 [0]",
+      "description": "IBS3 - IBS_Fast1 - IBS3_SOF_VF",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "5 to 11.3 V(0.05,5,1)",
+      "id": "76178"
+    },
+    {
+      "byte": "24 [7]",
+      "description": "IBS3 - IBS_Fast1 - CurrBattFailStatus",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Fail not present / Fail present",
+      "id": "101074"
+    },
+    {
+      "byte": "25 [0]",
+      "description": "IBS3 - IBS_Fast1 - IBS3_SOF_V",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "5 to 11.3 V(0.05,5,1)",
+      "id": "76178"
+    },
+    {
+      "byte": "25 [7]",
+      "description": "IBS3 - IBS_Fast1 - VoltBattFailStatus",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Fail not present / Fail present",
+      "id": "101074"
+    },
+    {
+      "byte": "26 [0]",
+      "description": "IBS3 - IBS_Fast1 - IBS3_SOF_V_Accuracy",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Inaccurate / accurate",
+      "id": "101058"
+    },
+    {
+      "byte": "26 [1]",
+      "description": "IBS3 - IBS_Fast1 - Flag_Batt_Line_Open",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Close / Open",
+      "id": "101066"
+    },
+    {
+      "byte": "26 [2]",
+      "description": "IBS3 - IBS_Fast1 - UNUSED",
+      "size": "0 [6]",
+      "type": "T",
+      "name": "Reserved(6 bits)",
+      "id": "100882"
+    },
+    {
+      "byte": "27 [0]",
+      "description": "IBS3 - IBS_Fast1 - SOF_V_StartRequest",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "5 to 11.3 V(0.05,5,1)",
+      "id": "76178"
+    },
+    {
+      "byte": "27 [7]",
+      "description": "IBS3 - IBS_Fast1 - SOF_EngineRunning",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "discharge/charge",
+      "id": "101094"
+    },
+    {
+      "byte": "28 [0]",
+      "description": "IBS3 - IBS_Fast2 - IBS3_LastCrankPeak_I",
+      "size": "0 [6]",
+      "type": "L",
+      "name": "260 to 1500 A(20,260,0)",
+      "id": "76226"
+    },
+    {
+      "byte": "28 [6]",
+      "description": "IBS3 - IBS_Fast2 - UNUSED",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Reserved(1 bit)",
+      "id": "101098"
+    },
+    {
+      "byte": "28 [7]",
+      "description": "IBS3 - IBS_Fast2 - IBS3_Error_Internal",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "No error / Error",
+      "id": "137973"
+    },
+    {
+      "byte": "29 [0]",
+      "description": "IBS3 - IBS_Fast2 - IBS3_LastCrankPeak_V",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "4 to 10.3 V(0.05,4,1)",
+      "id": "76222"
+    },
+    {
+      "byte": "29 [7]",
+      "description": "IBS3 - IBS_Fast2 - RsErrIBS3",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "No error / Error",
+      "id": "137973"
+    },
+    {
+      "byte": "30 [0]",
+      "description": "IBS3 - IBS_Fast2 - UNUSED",
+      "size": "4 [0]",
+      "type": "T",
+      "name": "Reserved(4 Bytes)",
+      "id": "101078"
+    },
+    {
+      "byte": "34 [0]",
+      "description": "IBS3 - IBS_Fast2 - IBS3_Rbatt",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 25.4 mOhm(0.1,0,1)",
+      "id": "76138"
+    },
+    {
+      "byte": "35 [0]",
+      "description": "IBS3 - IBS_Fast2 - IBS3_Rbatt_25",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 25.4 mOhm(0.1,0,1)",
+      "id": "76138"
+    },
+    {
+      "byte": "36 [0]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_T_BATT",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "-40 to 105 \u00b0C (1,-40,0)",
+      "id": "104977"
+    },
+    {
+      "byte": "37 [0]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOF_Q",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 254Ah(1,0,0)",
+      "id": "76146"
+    },
+    {
+      "byte": "38 [0]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOC",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "0 to 100 %",
+      "id": "76118"
+    },
+    {
+      "byte": "38 [7]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_TempFailStatus",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Fail not present / Fail present",
+      "id": "101074"
+    },
+    {
+      "byte": "39 [0]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOH_Q",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "0 to 252 Ah(2,0,0)",
+      "id": "76110"
+    },
+    {
+      "byte": "39 [7]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOF_Q_Accuracy",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Inaccurate / accurate",
+      "id": "101058"
+    },
+    {
+      "byte": "40 [0]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOH_EMEA",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "0 to 126%(1,0,0)",
+      "id": "76126"
+    },
+    {
+      "byte": "40 [7]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOH_COR_Accuracy",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Inaccurate / accurate",
+      "id": "101058"
+    },
+    {
+      "byte": "41 [0]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOH_SUL",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "0 to 100 %",
+      "id": "76118"
+    },
+    {
+      "byte": "41 [7]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOH_SUL_Accuracy",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Inaccurate / accurate",
+      "id": "101058"
+    },
+    {
+      "byte": "42 [0]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOH_COR",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "0 to 100 %",
+      "id": "76118"
+    },
+    {
+      "byte": "42 [7]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOH_Q_Accuracy",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Inaccurate / accurate",
+      "id": "101058"
+    },
+    {
+      "byte": "43 [0]",
+      "description": "IBS3 - IBS_Slow1 - UNUSED",
+      "size": "0 [5]",
+      "type": "T",
+      "name": "Reserved (5 Bits)",
+      "id": "101026"
+    },
+    {
+      "byte": "43 [5]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_SOC_Accuracy",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Inaccurate / accurate",
+      "id": "101058"
+    },
+    {
+      "byte": "43 [6]",
+      "description": "IBS3 - IBS_Slow1 - IBS3_CalibrationStatus_EMEA",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Inaccurate / accurate",
+      "id": "101058"
+    },
+    {
+      "byte": "43 [7]",
+      "description": "IBS3 - IBS_Slow1 - UNUSED",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Reserved(1 bit)",
+      "id": "101098"
+    },
+    {
+      "byte": "45 [0]",
+      "description": "IBS3 - IBS_Slow2 - UNUSED",
+      "size": "0 [4]",
+      "type": "T",
+      "name": "Reserved(4 bits)",
+      "id": "101110"
+    },
+    {
+      "byte": "45 [4]",
+      "description": "IBS3 - IBS_Slow2 - IBS3_TmLstResetDays",
+      "size": "1 [4]",
+      "type": "L",
+      "name": "0 to 4094 Days(1,0,0)",
+      "id": "76130"
+    },
+    {
+      "byte": "46 [0]",
+      "description": "IBS3 - IBS_Slow2 - IBS3_TmLstResetSec",
+      "size": "2 [0]",
+      "type": "L",
+      "name": "0 to 86398 sec(2,0,0)",
+      "id": "76162"
+    },
+    {
+      "byte": "48 [0]",
+      "description": "IBS3 - IBS_Slow2 - IBS3_Q_Received",
+      "size": "2 [0]",
+      "type": "L",
+      "name": "0 to 8191.75  Ah(0.125,0,2)",
+      "id": "76154"
+    },
+    {
+      "byte": "50 [0]",
+      "description": "IBS3 - IBS_Slow2 - IBS3_Q_Released",
+      "size": "2 [0]",
+      "type": "L",
+      "name": "0 to 8191.75  Ah(0.125,0,2)",
+      "id": "76154"
+    },
+    {
+      "byte": "53 [0]",
+      "description": "IBS3 -  IBS_Wakeup - UNUSED",
+      "size": "0 [6]",
+      "type": "T",
+      "name": "Reserved(6 bits)",
+      "id": "100882"
+    },
+    {
+      "byte": "53 [6]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_PreWakeupVoltage",
+      "size": "1 [2]",
+      "type": "L",
+      "name": "5 to 15V(0.01,5,0)",
+      "id": "76166"
+    },
+    {
+      "byte": "54 [0]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_StandbyTime",
+      "size": "0 [4]",
+      "type": "T",
+      "name": "IBS3_StandbyTime",
+      "id": "101046"
+    },
+    {
+      "byte": "54 [4]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_Ibatt_Keyoff_Value",
+      "size": "0 [4]",
+      "type": "T",
+      "name": "IBS3_Ibatt_Keyoff_Value",
+      "id": "101154"
+    },
+    {
+      "byte": "55 [0]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_Ibatt_Keyoff_Dsch",
+      "size": "0 [2]",
+      "type": "T",
+      "name": "IBS3_Ibatt_Keyoff_Dsch",
+      "id": "101146"
+    },
+    {
+      "byte": "55 [2]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_LowBatteryFlag",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "True/False",
+      "id": "2029"
+    },
+    {
+      "byte": "55 [3]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_MasterWkRs",
+      "size": "0 [3]",
+      "type": "T",
+      "name": "IBS3_MasterWkRs",
+      "id": "101150"
+    },
+    {
+      "byte": "55 [6]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_FLAG_DISCONNECT",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "No_Disconnect/ Disconnect",
+      "id": "101158"
+    },
+    {
+      "byte": "55 [7]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_Initialized",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "True/False",
+      "id": "2029"
+    },
+    {
+      "byte": "56 [0]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_SW_version",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 254 Version(1,0,0)",
+      "id": "76310"
+    },
+    {
+      "byte": "57 [0]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_HW_version",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 254 Version(1,0,0)",
+      "id": "76310"
+    },
+    {
+      "byte": "58 [0]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_PN",
+      "size": "1 [0]",
+      "type": "L",
+      "name": "0 to 254 PN(1,0,0)",
+      "id": "76298"
+    },
+    {
+      "byte": "59 [0]",
+      "description": "IBS3 - IBS_Wakeup - IBS3_BatteryId_chosen",
+      "size": "0 [7]",
+      "type": "L",
+      "name": "0 to 127 Battery Type(1,0,0)",
+      "id": "76302"
+    },
+    {
+      "byte": "59 [7]",
+      "description": "IBS3 - IBS_Wakeup - UNUSED",
+      "size": "0 [1]",
+      "type": "T",
+      "name": "Reserved(1 bit)",
+      "id": "101098"
+    },
+    {
+      "byte": "60 [0]",
+      "description": "IBS3 - SlaveResp - SlaveRespB0",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "SlaveResp_IBS3",
+      "id": "177081"
+    },
+    {
+      "byte": "61 [0]",
+      "description": "IBS3 - SlaveResp - SlaveRespB1",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "SlaveResp_IBS3",
+      "id": "177081"
+    },
+    {
+      "byte": "62 [0]",
+      "description": "IBS3 - SlaveResp - SlaveRespB2",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "SlaveResp_IBS3",
+      "id": "177081"
+    },
+    {
+      "byte": "63 [0]",
+      "description": "IBS3 - SlaveResp - SlaveRespB3",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "SlaveResp_IBS3",
+      "id": "177081"
+    },
+    {
+      "byte": "64 [0]",
+      "description": "IBS3 - SlaveResp - SlaveRespB4",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "SlaveResp_IBS3",
+      "id": "177081"
+    },
+    {
+      "byte": "65 [0]",
+      "description": "IBS3 - SlaveResp - SlaveRespB5",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "SlaveResp_IBS3",
+      "id": "177081"
+    },
+    {
+      "byte": "66 [0]",
+      "description": "IBS3 - SlaveResp - SlaveRespB6",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "SlaveResp_IBS3",
+      "id": "177081"
+    },
+    {
+      "byte": "67 [0]",
+      "description": "IBS3 - SlaveResp - SlaveRespB7",
+      "size": "1 [0]",
+      "type": "T",
+      "name": "SlaveResp_IBS3",
+      "id": "177081"
+    }
+  ]
+}

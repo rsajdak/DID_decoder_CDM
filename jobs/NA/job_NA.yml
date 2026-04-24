@@ -1,0 +1,52 @@
+# File configuration for NA job
+resources:
+  jobs:
+    BATTERY_12V_IBS_DECODE:
+      name: BATTERY_12V_IBS_DECODE
+      permissions:
+        - group_name: gadp-bpi-power-users
+          level: CAN_MANAGE
+        - group_name: gadp-ds
+          level: CAN_MANAGE
+      email_notifications:
+        on_failure:
+          - heather.goldsby@stellantis.com
+#      schedule:
+#        quartz_cron_expression: 00 0 5 * * ?
+#        timezone_id: America/New_York
+      tasks:
+        - task_key: DDT
+          notebook_task:
+            notebook_path: ../src/NA/001_pipeline.ipynb
+          job_cluster_key: Job_cluster
+        - task_key: IOD
+          notebook_task: 
+            notebook_path: ../src/NA/002_iod_table_creation.ipynb
+          job_cluster_key: Job_cluster
+          depends_on: 
+            - task_key: DDT
+
+
+      job_clusters:
+        - job_cluster_key: Job_cluster
+          new_cluster:
+            spark_version: ${var.dbr}
+            runtime_engine: PHOTON
+            aws_attributes: 
+              first_on_demand: 31
+            node_type_id: i3.8xlarge
+            policy_id: ${var.cluster_policy}
+            data_security_mode: USER_ISOLATION
+            autoscale:
+                min_workers: 2
+                max_workers: 7
+
+      tags:
+        target: ${bundle.target}
+        branch: BRANCH_NAME_TAG
+
+      parameters:
+        - name: target_catalog
+          default: ${var.target_catalog}
+        - name: target_schema
+          default: ${var.target_schema}

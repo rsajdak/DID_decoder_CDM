@@ -1,0 +1,2840 @@
+ID,Name,Size Byte[Bit],Encoding Name,Mask,Min,Max
+8,Test Failed,0 [1],False,$1,$0,$0
+8,Test Failed,0 [1],True,$1,$1,$1
+9,Test Failed This Operation Cycle,0 [1],False,$1,$0,$0
+9,Test Failed This Operation Cycle,0 [1],True,$1,$1,$1
+10,Pending DTC,0 [1],False,$1,$0,$0
+10,Pending DTC,0 [1],True,$1,$1,$1
+11,Confirmed DTC,0 [1],False,$1,$0,$0
+11,Confirmed DTC,0 [1],True,$1,$1,$1
+12,Test Not Completed Since Last Clear,0 [1],False,$1,$0,$0
+12,Test Not Completed Since Last Clear,0 [1],True,$1,$1,$1
+13,Test Failed Since Last Clear,0 [1],False,$1,$0,$0
+13,Test Failed Since Last Clear,0 [1],True,$1,$1,$1
+14,Test Not Completed This Operation Cycle,0 [1],False,$1,$0,$0
+14,Test Not Completed This Operation Cycle,0 [1],True,$1,$1,$1
+15,Warning Indicator Requested,0 [1],False,$1,$0,$0
+15,Warning Indicator Requested,0 [1],True,$1,$1,$1
+35,Communication Type,0 [2],Reserved,$3,$0,$0
+35,Communication Type,0 [2],Normal Communication Messages,$3,$1,$1
+35,Communication Type,0 [2],Network Management Communication Messages,$3,$2,$2
+35,Communication Type,0 [2],Network Management Communication Messages and normal Communication Messages,$3,$3,$3
+36,Communication Type Target,0 [4],Disable/Enable specified Communication Type (see encoding of bit 0-1) in the receiving node and all connected networks,$F,$0,$0
+36,Communication Type Target,0 [4],Network 1,$F,$1,$1
+36,Communication Type Target,0 [4],Network 2,$F,$2,$2
+36,Communication Type Target,0 [4],Network 3,$F,$3,$3
+36,Communication Type Target,0 [4],Network 4,$F,$4,$4
+36,Communication Type Target,0 [4],Network 5,$F,$5,$5
+36,Communication Type Target,0 [4],Network 6,$F,$6,$6
+36,Communication Type Target,0 [4],Network 7,$F,$7,$7
+36,Communication Type Target,0 [4],Network 8,$F,$8,$8
+36,Communication Type Target,0 [4],Network 9,$F,$9,$9
+36,Communication Type Target,0 [4],Network A,$F,$A,$A
+36,Communication Type Target,0 [4],Network B,$F,$B,$B
+36,Communication Type Target,0 [4],Network C,$F,$C,$C
+36,Communication Type Target,0 [4],Network D,$F,$D,$D
+36,Communication Type Target,0 [4],Network E,$F,$E,$E
+36,Communication Type Target,0 [4],Disable/Enable network which request is received on (receiving node (server)),$F,$F,$F
+37,Baudrate Identifier Values,1 [0],CAN 125000 Baud (125 KBaud),$FF,$10,$10
+37,Baudrate Identifier Values,1 [0],CAN 500000 Baud (500 KBaud),$FF,$12,$12
+37,Baudrate Identifier Values,1 [0],CAN 1000000 Baud (1 MBaud),$FF,$13,$13
+38,Address and Length Format Identifier,1 [0],"Length: memoryAddress 4 byte, memorySize 4 byte",$FF,$44,$44
+2029,True/False,0 [1],False,$1,$0,$0
+2029,True/False,0 [1],True,$1,$1,$1
+2096,Undefined (2b),0 [2],Undefined,$3,$0,$0
+2577,Failed/Passed (1 Byte),1 [0],Failed,$FF,$00,$00
+2577,Failed/Passed (1 Byte),1 [0],Passed,$FF,$01,$01
+4008,Not Pressed / Pressed,0 [1],Not Pressed,$1,$0,$0
+4008,Not Pressed / Pressed,0 [1],Pressed,$1,$1,$1
+8807,ON / OFF,0 [1],Off,$1,$0,$0
+8807,ON / OFF,0 [1],On,$1,$1,$1
+8874,Programmed/Not Programmed,1 [0],Not Programmed,$FF,$00,$00
+8874,Programmed/Not Programmed,1 [0],Programmed,$FF,$01,$01
+9903,Reserved (1 Bit),0 [1],Reserved,$1,$0,$0
+10766,Disable/Enable,0 [1],Disable,$1,$0,$0
+10766,Disable/Enable,0 [1],Enable,$1,$1,$1
+10797,Absent/Present,0 [1],Absent,$1,$0,$0
+10797,Absent/Present,0 [1],Present,$1,$1,$1
+11110,Engaged/Not Engaged,0 [1], Not Engaged,$1,$0,$0
+11110,Engaged/Not Engaged,0 [1],Engaged,$1,$1,$1
+11465,Disabled/Enabled,0 [1],Disabled,$1,$0,$0
+11465,Disabled/Enabled,0 [1],Enabled,$1,$1,$1
+11763,_Reserved_Special_Conversion_TC1758,0 [1],Reserved,$1,$0,$0
+13065,DTC AllSupportedSnapshotRecordNumbers with FF,1 [0],Record 0x01,$FF,$01,$01
+13065,DTC AllSupportedSnapshotRecordNumbers with FF,1 [0],Record 0x02,$FF,$02,$02
+13065,DTC AllSupportedSnapshotRecordNumbers with FF,1 [0],All Records (0xFF),$FF,$FF,$FF
+13101,Closed/Open,0 [1],Closed,$1,$0,$0
+13101,Closed/Open,0 [1],Open,$1,$1,$1
+13122,Average last longitudinal accel values,0 [4],No Averaging,$F,$0,$0
+13122,Average last longitudinal accel values,0 [4],Average 1,$F,$1,$1
+13122,Average last longitudinal accel values,0 [4],Average 2,$F,$2,$2
+13122,Average last longitudinal accel values,0 [4],Average 3,$F,$3,$3
+13122,Average last longitudinal accel values,0 [4],Average 4,$F,$4,$4
+13122,Average last longitudinal accel values,0 [4],Average 5,$F,$5,$5
+13122,Average last longitudinal accel values,0 [4],Average 6,$F,$6,$6
+13122,Average last longitudinal accel values,0 [4],Average 7,$F,$7,$7
+13122,Average last longitudinal accel values,0 [4],Average 8,$F,$8,$8
+13122,Average last longitudinal accel values,0 [4],Average 9,$F,$9,$9
+13122,Average last longitudinal accel values,0 [4],Average 10,$F,$A,$A
+13122,Average last longitudinal accel values,0 [4],Average 11,$F,$B,$B
+13122,Average last longitudinal accel values,0 [4],Average 12,$F,$C,$C
+13122,Average last longitudinal accel values,0 [4],Average 13,$F,$D,$D
+13122,Average last longitudinal accel values,0 [4],Average 14,$F,$E,$E
+13122,Average last longitudinal accel values,0 [4],Average 15,$F,$F,$F
+13123,Average last lateral accel values,0 [4],No Averaging,$F,$0,$0
+13123,Average last lateral accel values,0 [4],Average 1,$F,$1,$1
+13123,Average last lateral accel values,0 [4],Average 2,$F,$2,$2
+13123,Average last lateral accel values,0 [4],Average 3,$F,$3,$3
+13123,Average last lateral accel values,0 [4],Average 4,$F,$4,$4
+13123,Average last lateral accel values,0 [4],Average 5,$F,$5,$5
+13123,Average last lateral accel values,0 [4],Average 6,$F,$6,$6
+13123,Average last lateral accel values,0 [4],Average 7,$F,$7,$7
+13123,Average last lateral accel values,0 [4],Average 8,$F,$8,$8
+13123,Average last lateral accel values,0 [4],Average 9,$F,$9,$9
+13123,Average last lateral accel values,0 [4],Average 10,$F,$A,$A
+13123,Average last lateral accel values,0 [4],Average 11,$F,$B,$B
+13123,Average last lateral accel values,0 [4],Average 12,$F,$C,$C
+13123,Average last lateral accel values,0 [4],Average 13,$F,$D,$D
+13123,Average last lateral accel values,0 [4],Average 14,$F,$E,$E
+13123,Average last lateral accel values,0 [4],Average 15,$F,$F,$F
+13124,Excess longitudinal acceleration factor,0 [4],Filter Off,$F,$0,$0
+13124,Excess longitudinal acceleration factor,0 [4],0.5,$F,$1,$1
+13124,Excess longitudinal acceleration factor,0 [4],1,$F,$2,$2
+13124,Excess longitudinal acceleration factor,0 [4],1.5,$F,$3,$3
+13124,Excess longitudinal acceleration factor,0 [4],2,$F,$4,$4
+13124,Excess longitudinal acceleration factor,0 [4],2.5,$F,$5,$5
+13124,Excess longitudinal acceleration factor,0 [4],3,$F,$6,$6
+13124,Excess longitudinal acceleration factor,0 [4],3.5,$F,$7,$7
+13124,Excess longitudinal acceleration factor,0 [4],4,$F,$8,$8
+13124,Excess longitudinal acceleration factor,0 [4],4.5,$F,$9,$9
+13124,Excess longitudinal acceleration factor,0 [4],5,$F,$A,$A
+13124,Excess longitudinal acceleration factor,0 [4],5.5,$F,$B,$B
+13124,Excess longitudinal acceleration factor,0 [4],6,$F,$C,$C
+13124,Excess longitudinal acceleration factor,0 [4],6.5,$F,$D,$D
+13124,Excess longitudinal acceleration factor,0 [4],7,$F,$E,$E
+13124,Excess longitudinal acceleration factor,0 [4],7.5,$F,$F,$F
+13126,Brake smoothing duration,0 [5],Filter Off,$1F,$0,$0
+13126,Brake smoothing duration,0 [5],1 period,$1F,$1,$1
+13126,Brake smoothing duration,0 [5],2 periods,$1F,$2,$2
+13126,Brake smoothing duration,0 [5],3 periods,$1F,$3,$3
+13126,Brake smoothing duration,0 [5],4 periods,$1F,$4,$4
+13126,Brake smoothing duration,0 [5],5 periods,$1F,$5,$5
+13126,Brake smoothing duration,0 [5],6 periods,$1F,$6,$6
+13126,Brake smoothing duration,0 [5],7 periods,$1F,$7,$7
+13126,Brake smoothing duration,0 [5],8 periods,$1F,$8,$8
+13126,Brake smoothing duration,0 [5],9 periods,$1F,$9,$9
+13126,Brake smoothing duration,0 [5],10 periods,$1F,$A,$A
+13126,Brake smoothing duration,0 [5],11 periods,$1F,$B,$B
+13126,Brake smoothing duration,0 [5],12 periods,$1F,$C,$C
+13126,Brake smoothing duration,0 [5],13 periods,$1F,$D,$D
+13126,Brake smoothing duration,0 [5],14 periods,$1F,$E,$E
+13126,Brake smoothing duration,0 [5],15 periods,$1F,$F,$F
+13126,Brake smoothing duration,0 [5],16 periods,$1F,$10,$10
+13126,Brake smoothing duration,0 [5],17 periods,$1F,$11,$11
+13126,Brake smoothing duration,0 [5],18 periods,$1F,$12,$12
+13126,Brake smoothing duration,0 [5],19 periods,$1F,$13,$13
+13126,Brake smoothing duration,0 [5],20 periods,$1F,$14,$14
+13126,Brake smoothing duration,0 [5],21 periods,$1F,$15,$15
+13126,Brake smoothing duration,0 [5],22 periods,$1F,$16,$16
+13126,Brake smoothing duration,0 [5],23 periods,$1F,$17,$17
+13126,Brake smoothing duration,0 [5],24 periods,$1F,$18,$18
+13126,Brake smoothing duration,0 [5],25 periods,$1F,$19,$19
+13126,Brake smoothing duration,0 [5],26 periods,$1F,$1A,$1A
+13126,Brake smoothing duration,0 [5],27 periods,$1F,$1B,$1B
+13126,Brake smoothing duration,0 [5],28 periods,$1F,$1C,$1C
+13126,Brake smoothing duration,0 [5],29 periods,$1F,$1D,$1D
+13126,Brake smoothing duration,0 [5],30 periods,$1F,$1E,$1E
+13126,Brake smoothing duration,0 [5],31 periods,$1F,$1F,$1F
+13127,Brake smoothing factor,0 [3],Filter Off,$7,$0,$0
+13127,Brake smoothing factor,0 [3],0.5,$7,$1,$1
+13127,Brake smoothing factor,0 [3],1,$7,$2,$2
+13127,Brake smoothing factor,0 [3],1.5,$7,$3,$3
+13127,Brake smoothing factor,0 [3],2,$7,$4,$4
+13127,Brake smoothing factor,0 [3],2.5,$7,$5,$5
+13127,Brake smoothing factor,0 [3],3,$7,$6,$6
+13127,Brake smoothing factor,0 [3],3.5,$7,$7,$7
+13128,Steering smoothing duration,0 [5],Filter Off,$1F,$0,$0
+13128,Steering smoothing duration,0 [5],1 period,$1F,$1,$1
+13128,Steering smoothing duration,0 [5],2 periods,$1F,$2,$2
+13128,Steering smoothing duration,0 [5],3 periods,$1F,$3,$3
+13128,Steering smoothing duration,0 [5],4 periods,$1F,$4,$4
+13128,Steering smoothing duration,0 [5],5 periods,$1F,$5,$5
+13128,Steering smoothing duration,0 [5],6 periods,$1F,$6,$6
+13128,Steering smoothing duration,0 [5],7 periods,$1F,$7,$7
+13128,Steering smoothing duration,0 [5],8 periods,$1F,$8,$8
+13128,Steering smoothing duration,0 [5],9 periods,$1F,$9,$9
+13128,Steering smoothing duration,0 [5],10 periods,$1F,$A,$A
+13128,Steering smoothing duration,0 [5],11 periods,$1F,$B,$B
+13128,Steering smoothing duration,0 [5],12 periods,$1F,$C,$C
+13128,Steering smoothing duration,0 [5],13 periods,$1F,$D,$D
+13128,Steering smoothing duration,0 [5],14 periods,$1F,$E,$E
+13128,Steering smoothing duration,0 [5],15 periods,$1F,$F,$F
+13128,Steering smoothing duration,0 [5],16 periods,$1F,$10,$10
+13128,Steering smoothing duration,0 [5],17 periods,$1F,$11,$11
+13128,Steering smoothing duration,0 [5],18 periods,$1F,$12,$12
+13128,Steering smoothing duration,0 [5],19 periods,$1F,$13,$13
+13128,Steering smoothing duration,0 [5],20 periods,$1F,$14,$14
+13128,Steering smoothing duration,0 [5],21 periods,$1F,$15,$15
+13128,Steering smoothing duration,0 [5],22 periods,$1F,$16,$16
+13128,Steering smoothing duration,0 [5],23 periods,$1F,$17,$17
+13128,Steering smoothing duration,0 [5],24 periods,$1F,$18,$18
+13128,Steering smoothing duration,0 [5],25 periods,$1F,$19,$19
+13128,Steering smoothing duration,0 [5],26 periods,$1F,$1A,$1A
+13128,Steering smoothing duration,0 [5],27 periods,$1F,$1B,$1B
+13128,Steering smoothing duration,0 [5],28 periods,$1F,$1C,$1C
+13128,Steering smoothing duration,0 [5],29 periods,$1F,$1D,$1D
+13128,Steering smoothing duration,0 [5],30 periods,$1F,$1E,$1E
+13128,Steering smoothing duration,0 [5],31 periods,$1F,$1F,$1F
+13129,Steering smoothing factor,0 [3],Filter Off,$7,$0,$0
+13129,Steering smoothing factor,0 [3],0.5,$7,$1,$1
+13129,Steering smoothing factor,0 [3],1,$7,$2,$2
+13129,Steering smoothing factor,0 [3],1.5,$7,$3,$3
+13129,Steering smoothing factor,0 [3],2,$7,$4,$4
+13129,Steering smoothing factor,0 [3],2.5,$7,$5,$5
+13129,Steering smoothing factor,0 [3],3,$7,$6,$6
+13129,Steering smoothing factor,0 [3],3.5,$7,$7,$7
+13130,Steering smoothing threshold,0 [4],Filter Off,$F,$0,$0
+13130,Steering smoothing threshold,0 [4],10 degrees,$F,$1,$1
+13130,Steering smoothing threshold,0 [4],20 degrees,$F,$2,$2
+13130,Steering smoothing threshold,0 [4],30 degrees,$F,$3,$3
+13130,Steering smoothing threshold,0 [4],40 degrees,$F,$4,$4
+13130,Steering smoothing threshold,0 [4],50 degrees,$F,$5,$5
+13130,Steering smoothing threshold,0 [4],60 degrees,$F,$6,$6
+13130,Steering smoothing threshold,0 [4],70 degrees,$F,$7,$7
+13130,Steering smoothing threshold,0 [4],80 degrees,$F,$8,$8
+13130,Steering smoothing threshold,0 [4],90 degrees,$F,$9,$9
+13130,Steering smoothing threshold,0 [4],100 degrees,$F,$A,$A
+13130,Steering smoothing threshold,0 [4],110 degrees,$F,$B,$B
+13130,Steering smoothing threshold,0 [4],120 degrees,$F,$C,$C
+13130,Steering smoothing threshold,0 [4],130 degrees,$F,$D,$D
+13130,Steering smoothing threshold,0 [4],140 degrees,$F,$E,$E
+13130,Steering smoothing threshold,0 [4],150 degrees,$F,$F,$F
+13131,Brake Smoothing threshold,0 [4],Filter Off,$F,$0,$0
+13131,Brake Smoothing threshold,0 [4],25 Nm,$F,$1,$1
+13131,Brake Smoothing threshold,0 [4],50 Nm,$F,$2,$2
+13131,Brake Smoothing threshold,0 [4],75 Nm,$F,$3,$3
+13131,Brake Smoothing threshold,0 [4],100 Nm,$F,$4,$4
+13131,Brake Smoothing threshold,0 [4],125 Nm,$F,$5,$5
+13131,Brake Smoothing threshold,0 [4],150 Nm,$F,$6,$6
+13131,Brake Smoothing threshold,0 [4],175 Nm,$F,$7,$7
+13131,Brake Smoothing threshold,0 [4],200 Nm,$F,$8,$8
+13131,Brake Smoothing threshold,0 [4],225 Nm,$F,$9,$9
+13131,Brake Smoothing threshold,0 [4],250 Nm,$F,$A,$A
+13131,Brake Smoothing threshold,0 [4],275 Nm,$F,$B,$B
+13131,Brake Smoothing threshold,0 [4],300 Nm,$F,$C,$C
+13131,Brake Smoothing threshold,0 [4],325 Nm,$F,$D,$D
+13131,Brake Smoothing threshold,0 [4],350 Nm,$F,$E,$E
+13131,Brake Smoothing threshold,0 [4],375 Nm,$F,$F,$F
+13132,Maximum longitudinal change,0 [4],Filter Off,$F,$0,$0
+13132,Maximum longitudinal change,0 [4],.2 degrees,$F,$1,$1
+13132,Maximum longitudinal change,0 [4],.4 degrees,$F,$2,$2
+13132,Maximum longitudinal change,0 [4],.6 degrees,$F,$3,$3
+13132,Maximum longitudinal change,0 [4],.8 degrees,$F,$4,$4
+13132,Maximum longitudinal change,0 [4],1.0 degrees,$F,$5,$5
+13132,Maximum longitudinal change,0 [4],1.2 degrees,$F,$6,$6
+13132,Maximum longitudinal change,0 [4],1.4 degrees,$F,$7,$7
+13132,Maximum longitudinal change,0 [4],1.6 degrees,$F,$8,$8
+13132,Maximum longitudinal change,0 [4],1.8 degrees,$F,$9,$9
+13132,Maximum longitudinal change,0 [4],2.0 degrees,$F,$A,$A
+13132,Maximum longitudinal change,0 [4],2.2 degrees,$F,$B,$B
+13132,Maximum longitudinal change,0 [4],2.4 degrees,$F,$C,$C
+13132,Maximum longitudinal change,0 [4],2.6 degrees,$F,$D,$D
+13132,Maximum longitudinal change,0 [4],2.8 degrees,$F,$E,$E
+13132,Maximum longitudinal change,0 [4],3.0 degrees,$F,$F,$F
+13133,Maximum lateral change,0 [4],Filter Off,$F,$0,$0
+13133,Maximum lateral change,0 [4],.2 degrees,$F,$1,$1
+13133,Maximum lateral change,0 [4],.4 degrees,$F,$2,$2
+13133,Maximum lateral change,0 [4],.6 degrees,$F,$3,$3
+13133,Maximum lateral change,0 [4],.8 degrees,$F,$4,$4
+13133,Maximum lateral change,0 [4],1.0 degrees,$F,$5,$5
+13133,Maximum lateral change,0 [4],1.2 degrees,$F,$6,$6
+13133,Maximum lateral change,0 [4],1.4 degrees,$F,$7,$7
+13133,Maximum lateral change,0 [4],1.6 degrees,$F,$8,$8
+13133,Maximum lateral change,0 [4],1.8 degrees,$F,$9,$9
+13133,Maximum lateral change,0 [4],2.0 degrees,$F,$A,$A
+13133,Maximum lateral change,0 [4],2.2 degrees,$F,$B,$B
+13133,Maximum lateral change,0 [4],2.4 degrees,$F,$C,$C
+13133,Maximum lateral change,0 [4],2.6 degrees,$F,$D,$D
+13133,Maximum lateral change,0 [4],2.8 degrees,$F,$E,$E
+13133,Maximum lateral change,0 [4],3.0 degrees,$F,$F,$F
+13135,Acceleration factor,0 [4],Filter Off,$F,$0,$0
+13135,Acceleration factor,0 [4],0.5,$F,$1,$1
+13135,Acceleration factor,0 [4],1,$F,$2,$2
+13135,Acceleration factor,0 [4],1.5,$F,$3,$3
+13135,Acceleration factor,0 [4],2,$F,$4,$4
+13135,Acceleration factor,0 [4],2.5,$F,$5,$5
+13135,Acceleration factor,0 [4],3,$F,$6,$6
+13135,Acceleration factor,0 [4],3.5,$F,$7,$7
+13135,Acceleration factor,0 [4],4,$F,$8,$8
+13135,Acceleration factor,0 [4],4.5,$F,$9,$9
+13135,Acceleration factor,0 [4],5,$F,$A,$A
+13135,Acceleration factor,0 [4],5.5,$F,$B,$B
+13135,Acceleration factor,0 [4],6,$F,$C,$C
+13135,Acceleration factor,0 [4],6.5,$F,$D,$D
+13135,Acceleration factor,0 [4],7,$F,$E,$E
+13135,Acceleration factor,0 [4],7.5,$F,$F,$F
+13241,Enable/Disable,0 [1],Enable,$1,$0,$0
+13241,Enable/Disable,0 [1],Disable,$1,$1,$1
+13396,Not Short/Short,0 [1],Not Short,$1,$0,$0
+13396,Not Short/Short,0 [1],Short,$1,$1,$1
+13631,Not Ready to send ENQp message/Send ENQp message,1 [0],Not Ready to send ENQp message,$FF,$00,$00
+13631,Not Ready to send ENQp message/Send ENQp message,1 [0],Send ENQp message,$FF,$01,$01
+13632,"The correct PIN was entered/Wrong PIN was entered,retry once",1 [0],The correct PIN was entered,$FF,$00,$00
+13632,"The correct PIN was entered/Wrong PIN was entered,retry once",1 [0],"Wrong PIN was entered,retry once",$FF,$01,$01
+13634,Not ready to send MK1/Ready to send MK1,1 [0],Not ready to send MK1,$FF,$00,$00
+13634,Not ready to send MK1/Ready to send MK1,1 [0],Ready to send MK1,$FF,$01,$01
+13679,Excess lateral aceleration factor,0 [2],Filter Off,$3,$0,$0
+13679,Excess lateral aceleration factor,0 [2],0.5,$3,$1,$1
+13679,Excess lateral aceleration factor,0 [2],1,$3,$2,$2
+13679,Excess lateral aceleration factor,0 [2],1.5,$3,$3,$3
+14189,EngineSts,0 [2],Engine_Off,$3,$0,$0
+14189,EngineSts,0 [2],Engine_Cranking,$3,$1,$1
+14189,EngineSts,0 [2],Engine_On,$3,$2,$2
+14189,EngineSts,0 [2],SNA,$3,$3,$3
+14462,Lock the BCM,2 [0],Not Locked,$FFFF,$0000,$55A9
+14462,Lock the BCM,2 [0],Locked,$FFFF,$55AA,$55AA
+14462,Lock the BCM,2 [0],Not Locked,$FFFF,$55AB,$FFFF
+14620,_0False_1True_TC4460,0 [1],False,$1,$0,$0
+14620,_0False_1True_TC4460,0 [1],True,$1,$1,$1
+14626,_True__False_TC130,0 [1],False,$1,$0,$0
+14626,_True__False_TC130,0 [1],True,$1,$1,$1
+14713,Active / Not active,0 [1],Not active,$1,$0,$0
+14713,Active / Not active,0 [1],Active,$1,$1,$1
+16571,_On__Off_TC135,0 [1],Off,$1,$0,$0
+16571,_On__Off_TC135,0 [1],On,$1,$1,$1
+16655,_reserved_TC11756,0 [7],Reserved,$7F,$0,$0
+16800,_Not_Pressed__Pressed_TC4008,0 [1],Not Pressed,$1,$0,$0
+16800,_Not_Pressed__Pressed_TC4008,0 [1],Pressed,$1,$1,$1
+19243,Not_Active/Active,0 [1],Not_Active,$1,$0,$0
+19243,Not_Active/Active,0 [1],Active,$1,$1,$1
+19334,_offon_TC9801,0 [1],Off,$1,$0,$0
+19334,_offon_TC9801,0 [1],On,$1,$1,$1
+19697,KeyInIgnSts,0 [2],KEY_DEF,$3,$0,$0
+19697,KeyInIgnSts,0 [2],KEY_NOT_IN_IGN,$3,$1,$1
+19697,KeyInIgnSts,0 [2],KEY_IN_IGN,$3,$2,$2
+19697,KeyInIgnSts,0 [2],SNA,$3,$3,$3
+19864,TheftAlarmStatus,0 [3],VTA_DISARM,$7,$0,$0
+19864,TheftAlarmStatus,0 [3],VTA_PREARM,$7,$1,$1
+19864,TheftAlarmStatus,0 [3],VTA_ARM,$7,$2,$2
+19864,TheftAlarmStatus,0 [3],VTA_LGT,$7,$3,$3
+19864,TheftAlarmStatus,0 [3],VTA_LGT_HORN,$7,$4,$4
+19864,TheftAlarmStatus,0 [3],VTA_TAMP,$7,$5,$5
+19864,TheftAlarmStatus,0 [3],VTA_ITM_Alarm,$7,$6,$6
+19864,TheftAlarmStatus,0 [3],SNA,$7,$7,$7
+19904,CmdIgnSts,0 [3],Initialization,$7,$0,$0
+19904,CmdIgnSts,0 [3],IGN_LK,$7,$1,$1
+19904,CmdIgnSts,0 [3],ACC,$7,$3,$3
+19904,CmdIgnSts,0 [3],RUN,$7,$4,$4
+19904,CmdIgnSts,0 [3],START,$7,$5,$5
+19904,CmdIgnSts,0 [3],SNA,$7,$7,$7
+19905,InternalLightLevel,0 [4],Level_1,$F,$0,$0
+19905,InternalLightLevel,0 [4],Level_2,$F,$1,$1
+19905,InternalLightLevel,0 [4],Level_3,$F,$2,$2
+19905,InternalLightLevel,0 [4],Level_4,$F,$3,$3
+19905,InternalLightLevel,0 [4],Level_5,$F,$4,$4
+19905,InternalLightLevel,0 [4],Level_6,$F,$5,$5
+19905,InternalLightLevel,0 [4],Level_7,$F,$6,$6
+19905,InternalLightLevel,0 [4],Level_8,$F,$7,$7
+19905,InternalLightLevel,0 [4],Level_9,$F,$8,$8
+19905,InternalLightLevel,0 [4],Level_10,$F,$9,$9
+19905,InternalLightLevel,0 [4],Level_11,$F,$A,$A
+19905,InternalLightLevel,0 [4],Level_12,$F,$B,$B
+19905,InternalLightLevel,0 [4],Level_13,$F,$C,$C
+19905,InternalLightLevel,0 [4],Level_14,$F,$D,$D
+19905,InternalLightLevel,0 [4],Level_15,$F,$E,$E
+19905,InternalLightLevel,0 [4],Level_16,$F,$F,$F
+21954,Nose dive threshold,0 [4],Filter Off,$F,$0,$0
+21954,Nose dive threshold,0 [4],200 degrees,$F,$1,$1
+21954,Nose dive threshold,0 [4],220 degrees,$F,$2,$2
+21954,Nose dive threshold,0 [4],240 degrees,$F,$3,$3
+21954,Nose dive threshold,0 [4],260 degrees,$F,$4,$4
+21954,Nose dive threshold,0 [4],280 degrees,$F,$5,$5
+21954,Nose dive threshold,0 [4],300 degrees,$F,$6,$6
+21954,Nose dive threshold,0 [4],320 degrees,$F,$7,$7
+21954,Nose dive threshold,0 [4],340 degrees,$F,$8,$8
+21954,Nose dive threshold,0 [4],360 degrees,$F,$9,$9
+21954,Nose dive threshold,0 [4],380 degrees,$F,$A,$A
+21954,Nose dive threshold,0 [4],400 degrees,$F,$B,$B
+21954,Nose dive threshold,0 [4],420 degrees,$F,$C,$C
+21954,Nose dive threshold,0 [4],440 degrees,$F,$D,$D
+21954,Nose dive threshold,0 [4],460 degrees,$F,$E,$E
+21954,Nose dive threshold,0 [4],480 degrees,$F,$F,$F
+21955,Acceleration threshold,0 [4],Filter Off,$F,$0,$0
+21955,Acceleration threshold,0 [4],0.1 m/s2,$F,$1,$1
+21955,Acceleration threshold,0 [4],0.2 m/s2,$F,$2,$2
+21955,Acceleration threshold,0 [4],0.3 m/s2,$F,$3,$3
+21955,Acceleration threshold,0 [4],0.4 m/s2,$F,$4,$4
+21955,Acceleration threshold,0 [4],0.5 m/s2,$F,$5,$5
+21955,Acceleration threshold,0 [4],0.6 m/s2,$F,$6,$6
+21955,Acceleration threshold,0 [4],0.7 m/s2,$F,$7,$7
+21955,Acceleration threshold,0 [4],0.8 m/s2,$F,$8,$8
+21955,Acceleration threshold,0 [4],0.9 m/s2,$F,$9,$9
+21955,Acceleration threshold,0 [4],1.0 m/s2,$F,$A,$A
+21955,Acceleration threshold,0 [4],1.1 m/s2,$F,$B,$B
+21955,Acceleration threshold,0 [4],1.2 m/s2,$F,$C,$C
+21955,Acceleration threshold,0 [4],1.3 m/s2,$F,$D,$D
+21955,Acceleration threshold,0 [4],1.4 m/s2,$F,$E,$E
+21955,Acceleration threshold,0 [4],1.5 m/s2,$F,$F,$F
+22309,Immo Fail Reason,1 [0],Timeout,$FF,$00,$00
+22309,Immo Fail Reason,1 [0],Incorrect Code,$FF,$01,$01
+22309,Immo Fail Reason,1 [0],Negative Response,$FF,$02,$02
+22309,Immo Fail Reason,1 [0],Key not authenticated,$FF,$50,$50
+22309,Immo Fail Reason,1 [0],ESL not unlocked,$FF,$60,$60
+22309,Immo Fail Reason,1 [0],VTM blocked,$FF,$70,$70
+22309,Immo Fail Reason,1 [0],SNA,$FF,$FF,$FF
+60564,Yes/No (1 Bit),0 [1],no,$1,$0,$0
+60564,Yes/No (1 Bit),0 [1],yes,$1,$1,$1
+68516,On/Off (1bit),0 [1],OFF,$1,$0,$0
+68516,On/Off (1bit),0 [1],ON,$1,$1,$1
+69218,Supp/not supp (1bit),0 [1],Not supported,$1,$0,$0
+69218,Supp/not supp (1bit),0 [1],Supported,$1,$1,$1
+78613,Unlocked/Locked,0 [1],Unlocked,$1,$0,$0
+78613,Unlocked/Locked,0 [1],Locked,$1,$1,$1
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],Reserved,$FF,$00,$3F
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],CS.00102 Change Level -,$FF,$40,$40
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],CS.00102 Change Level A,$FF,$41,$41
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],CS.00102 Change Level B,$FF,$42,$42
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],CS.00102 Change Level C,$FF,$43,$43
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],CS.00102 Change Level D,$FF,$44,$44
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],CS.00102 Change Level E,$FF,$45,$45
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],CS.00102 Change Level F,$FF,$46,$46
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],Reserved,$FF,$47,$FE
+79609,_Diagnostic_Specification_Information__Standard_Diagnostic_Data_UDS_Version_TC76064,1 [0],Not Supported,$FF,$FF,$FF
+79613,_Running_in_Boot_Application_TC76173,0 [1],Running in Boot,$1,$0,$0
+79613,_Running_in_Boot_Application_TC76173,0 [1],Running in Application,$1,$1,$1
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],Reserved,$FF,$00,$4F
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],CS.00099 Change Level -,$FF,$50,$50
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],CS.00099 Change Level A,$FF,$51,$51
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],CS.00099 Change Level B,$FF,$52,$52
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],CS.00099 Change Level C,$FF,$53,$53
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],CS.00099 Change Level D,$FF,$54,$54
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],CS.00099 Change Level E,$FF,$55,$55
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],CS.00099 Change Level F,$FF,$56,$56
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],Reserved,$FF,$57,$FE
+79617,_Diagnostic_Specification_Information__Diagnostic_Requirements_Standard_Version_TC77121,1 [0],Not Supported,$FF,$FF,$FF
+79621,_0Not_Valid_1Valid_TC76169,0 [1],Not Valid,$1,$0,$0
+79621,_0Not_Valid_1Valid_TC76169,0 [1],Valid,$1,$1,$1
+79625,_Reserved_Special_Conversion_TC11699,0 [1],Reserved,$1,$1,$1
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],Reserved,$FF,$00,$00
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],Reserved,$FF,$01,$8F
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],CS.00100 Change Level -,$FF,$90,$90
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],CS.00100 Change Level A,$FF,$91,$91
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],CS.00100 Change Level B,$FF,$92,$92
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],CS.00100 Change Level C,$FF,$93,$93
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],CS.00100 Change Level D,$FF,$94,$94
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],CS.00100 Change Level E,$FF,$95,$95
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],Reserved,$FF,$96,$FE
+79629,_Diagnostic_Protocol_UDS_Version_TC76056,1 [0],Not Supported,$FF,$FF,$FF
+79633,_Erase_Verification_TC76165,1 [0],Erase Completed Successfully,$FF,$00,$00
+79633,_Erase_Verification_TC76165,1 [0],Erase Failed - General Failure,$FF,$01,$01
+79633,_Erase_Verification_TC76165,1 [0],Erase Failed - Voltage too High,$FF,$02,$02
+79633,_Erase_Verification_TC76165,1 [0],Erase Failed - Voltage too Low,$FF,$03,$03
+79633,_Erase_Verification_TC76165,1 [0],Erase Failed - Microprocessor Temperature to High,$FF,$04,$04
+79633,_Erase_Verification_TC76165,1 [0],Erase Failed - Microprocessor Temperature to Low,$FF,$05,$05
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],Reserved,$FF,$00,$2F
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],CS.00101 Change Level -,$FF,$30,$30
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],CS.00101 Change Level A,$FF,$31,$31
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],CS.00101 Change Level B,$FF,$32,$32
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],CS.00101 Change Level C,$FF,$33,$33
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],CS.00101 Change Level D,$FF,$34,$34
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],CS.00101 Change Level E,$FF,$35,$35
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],CS.00101 Change Level F,$FF,$36,$36
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],Reserved,$FF,$37,$FE
+79637,_ECU_Flash_Reprogramming_Requirements_Version_TC76060,1 [0],Not Supported,$FF,$FF,$FF
+79645,_RoELight_Activation_State_TC76129,1 [0],enabled,$FF,$00,$00
+79645,_RoELight_Activation_State_TC76129,1 [0],disabled,$FF,$01,$01
+79649,_VIN_Lock_State_TC18584,1 [0],Not Locked,$FF,$00,$00
+79649,_VIN_Lock_State_TC18584,1 [0],Locked by external tool,$FF,$01,$01
+79649,_VIN_Lock_State_TC18584,1 [0],Locked by odometer,$FF,$02,$02
+81845,Pass_Fail,0 [1],Pass,$1,$0,$0
+81845,Pass_Fail,0 [1],Fail,$1,$1,$1
+81853,Test Failed(1),0 [1],false,$1,$0,$0
+81853,Test Failed(1),0 [1],true,$1,$1,$1
+83773,_0_ECU_is_a_Not_a_Slave_1_ECU_is_a_Slave_TC81993,0 [1],ECU is a Not a Slave,$1,$0,$0
+83773,_0_ECU_is_a_Not_a_Slave_1_ECU_is_a_Slave_TC81993,0 [1],ECU is a Slave,$1,$1,$1
+83777,_reserved_1_TC81997,0 [1],Reserved,$1,$0,$0
+83785,_0_ECU_is_a_Not_Gateway_1_ECU_is_a_Gateway_TC81989,0 [1],ECU is a Not Gateway,$1,$0,$0
+83785,_0_ECU_is_a_Not_Gateway_1_ECU_is_a_Gateway_TC81989,0 [1],ECU is a Gateway,$1,$1,$1
+83805,_VIN_Locked_TC37484,1 [0],Not Locked by odometer,$FF,$00,$00
+83805,_VIN_Locked_TC37484,1 [0],Reserved,$FF,$01,$FE
+83805,_VIN_Locked_TC37484,1 [0],Locked by odometer,$FF,$FF,$FF
+83809,_reserved_5_TC33900,0 [1],Reserved,$1,$0,$0
+83833,_reserved_4_TC33904,0 [1],Reserved,$1,$0,$0
+83849,_reserved_2_TC82005,0 [1],Reserved,$1,$0,$0
+83853,_reserved_3_TC33896,0 [1],Reserved,$1,$0,$0
+85582,Remote Start Mode,1 [0],Off Inhibit,$FF,$00,$00
+85582,Remote Start Mode,1 [0],Off,$FF,$01,$01
+85582,Remote Start Mode,1 [0],Pre Start Wait,$FF,$02,$02
+85582,Remote Start Mode,1 [0],Start,$FF,$03,$03
+85582,Remote Start Mode,1 [0],Run,$FF,$04,$04
+85582,Remote Start Mode,1 [0],Customer Access,$FF,$05,$05
+85582,Remote Start Mode,1 [0],Not Programmed,$FF,$FF,$FF
+86054,Immo Ecu,1 [0],BCM,$FF,$00,$00
+86054,Immo Ecu,1 [0],RFHM,$FF,$01,$01
+86054,Immo Ecu,1 [0],Reserved,$FF,$02,$02
+86054,Immo Ecu,1 [0],ECM,$FF,$03,$03
+86054,Immo Ecu,1 [0],HCP,$FF,$04,$04
+86054,Immo Ecu,1 [0],ESL,$FF,$05,$05
+86054,Immo Ecu,1 [0],SNA,$FF,$FF,$FF
+86062,Passed/Failed (2 bit),0 [2],Failed,$3,$0,$0
+86062,Passed/Failed (2 bit),0 [2],Passed,$3,$1,$1
+86062,Passed/Failed (2 bit),0 [2],SNA,$3,$2,$2
+86066,VTA Status (VMM 515),1 [0],Disarmed,$FF,$00,$00
+86066,VTA Status (VMM 515),1 [0],Pre-Armed,$FF,$01,$01
+86066,VTA Status (VMM 515),1 [0],Armed,$FF,$02,$02
+86066,VTA Status (VMM 515),1 [0],Alarm - Lights Only,$FF,$03,$03
+86066,VTA Status (VMM 515),1 [0],Alarm - Lights and Horn,$FF,$04,$04
+86066,VTA Status (VMM 515),1 [0],Tamper Alert,$FF,$05,$05
+86066,VTA Status (VMM 515),1 [0],VTA ITM Alarm,$FF,$06,$06
+86066,VTA Status (VMM 515),1 [0],SNA,$FF,$07,$07
+86066,VTA Status (VMM 515),1 [0],SNA / Not Programmed,$FF,$FF,$FF
+86070,No / Yes (1Bit),0 [1],No,$1,$0,$0
+86070,No / Yes (1Bit),0 [1],Yes,$1,$1,$1
+86074,Desired State (Off/On/Toggle),1 [0],ON,$FF,$00,$00
+86074,Desired State (Off/On/Toggle),1 [0],OFF,$FF,$01,$01
+86074,Desired State (Off/On/Toggle),1 [0],Toggle,$FF,$02,$02
+86082,Routine Request,1 [0],ECU Reset,$FF,$01,$01
+86086,Locked/Unlocked,1 [0],Unlocked,$FF,$00,$00
+86086,Locked/Unlocked,1 [0],Locked,$FF,$01,$01
+87326,_VTA_Triggers_TC10646,1 [0],Unknown,$FF,$00,$00
+87326,_VTA_Triggers_TC10646,1 [0],Front Driver Door,$FF,$01,$01
+87326,_VTA_Triggers_TC10646,1 [0],Front Passenger Door,$FF,$02,$02
+87326,_VTA_Triggers_TC10646,1 [0],Left Rear Door,$FF,$03,$03
+87326,_VTA_Triggers_TC10646,1 [0],Right Rear Door,$FF,$04,$04
+87326,_VTA_Triggers_TC10646,1 [0],Rear Door,$FF,$05,$05
+87326,_VTA_Triggers_TC10646,1 [0],Hood,$FF,$06,$06
+87326,_VTA_Triggers_TC10646,1 [0],Ignition State Run/Start,$FF,$07,$07
+87326,_VTA_Triggers_TC10646,1 [0],ITM Motion Sensed,$FF,$08,$08
+87326,_VTA_Triggers_TC10646,1 [0],ITM Fault,$FF,$09,$09
+87326,_VTA_Triggers_TC10646,1 [0],Tilt,$FF,$0A,$0A
+87326,_VTA_Triggers_TC10646,1 [0],Spare,$FF,$0B,$0B
+87326,_VTA_Triggers_TC10646,1 [0],Not Programmed,$FF,$FF,$FF
+91014,_OnOff_TC9302,1 [0],Off,$FF,$00,$00
+91014,_OnOff_TC9302,1 [0],on,$FF,$FF,$FF
+91022,_Not_ShortShort_TC13396,0 [1],Not Short,$1,$0,$0
+91022,_Not_ShortShort_TC13396,0 [1],Short,$1,$1,$1
+91026,_Fluid_Levels_TC719,1 [0],Normal,$FF,$00,$00
+91026,_Fluid_Levels_TC719,1 [0],Low,$FF,$01,$01
+91026,_Fluid_Levels_TC719,1 [0],Not Connected,$FF,$02,$02
+91026,_Fluid_Levels_TC719,1 [0],Not Connected,$FF,$FF,$FF
+91030,_Parked__Not_Parked_TC7130,0 [1],Not Parked,$1,$0,$0
+91030,_Parked__Not_Parked_TC7130,0 [1],Parked,$1,$1,$1
+91042,Debugger Mode,1 [0],Mode Off,$FF,$00,$00
+91042,Debugger Mode,1 [0],Debugger Mode 1,$FF,$01,$01
+91042,Debugger Mode,1 [0],Debugger Mode 2,$FF,$02,$02
+91042,Debugger Mode,1 [0],Debugger Mode 3,$FF,$03,$03
+91042,Debugger Mode,1 [0],Debugger Mode 4,$FF,$04,$04
+91042,Debugger Mode,1 [0],Debugger Mode 5,$FF,$05,$05
+91042,Debugger Mode,1 [0],Debugger Mode 6,$FF,$06,$06
+91042,Debugger Mode,1 [0],Debugger Mode 7,$FF,$07,$07
+91042,Debugger Mode,1 [0],Debugger Mode 8,$FF,$FF,$FF
+91046,_ON_OFF_TC13606,1 [0],Off,$FF,$00,$00
+91046,_ON_OFF_TC13606,1 [0],ON,$FF,$FF,$FF
+94318,SRC Mask,2 [0],C-CAN1,$FFFF,$0001,$0001
+94318,SRC Mask,2 [0],FD-CAN1,$FFFF,$0002,$0002
+94318,SRC Mask,2 [0],FD-CAN2,$FFFF,$0004,$0004
+94318,SRC Mask,2 [0],FD-CAN3,$FFFF,$0008,$0008
+94318,SRC Mask,2 [0],FD-CAN11,$FFFF,$0010,$0010
+94318,SRC Mask,2 [0],BH-CAN,$FFFF,$0020,$0020
+94318,SRC Mask,2 [0],FD-CAN6,$FFFF,$0040,$0040
+94318,SRC Mask,2 [0],FD-CAN8,$FFFF,$0100,$0100
+94318,SRC Mask,2 [0],All FD-CAN only,$FFFF,$015E,$015E
+94318,SRC Mask,2 [0],Reserved,$FFFF,$0200,$0200
+94318,SRC Mask,2 [0],Reserved,$FFFF,$0400,$0400
+94318,SRC Mask,2 [0],BH-CAN2,$FFFF,$0800,$0800
+94318,SRC Mask,2 [0],All Classic CAN only,$FFFF,$0821,$0821
+94318,SRC Mask,2 [0],FDCAN8 BHCAN2 North_Dirty,$FFFF,$0900,$0900
+94318,SRC Mask,2 [0],All CAN Busses,$FFFF,$097F,$097F
+100746,Ajar Levels,0 [4],Default,$F,$0,$0
+100746,Ajar Levels,0 [4],Short Circuit,$F,$1,$1
+100746,Ajar Levels,0 [4],Ajar,$F,$2,$2
+100746,Ajar Levels,0 [4],Not Ajar,$F,$3,$3
+100746,Ajar Levels,0 [4],Open Circuit,$F,$4,$4
+100746,Ajar Levels,0 [4],SNA,$F,$5,$5
+100746,Ajar Levels,0 [4],Reserved,$F,$6,$6
+100746,Ajar Levels,0 [4],Reserved,$F,$7,$7
+100746,Ajar Levels,0 [4],Reserved,$F,$8,$8
+100746,Ajar Levels,0 [4],Reserved,$F,$9,$9
+100746,Ajar Levels,0 [4],Reserved,$F,$A,$A
+100746,Ajar Levels,0 [4],Reserved,$F,$B,$B
+100746,Ajar Levels,0 [4],Reserved,$F,$C,$C
+100746,Ajar Levels,0 [4],Reserved,$F,$D,$D
+100746,Ajar Levels,0 [4],Reserved,$F,$E,$E
+100746,Ajar Levels,0 [4],Reserved,$F,$F,$F
+100754,SlaveResp_CRVMM,1 [0],"DIAGNOSTIC ADDRESS ""CRVMM""",$FF,$2C,$2C
+100758,Compass direction,0 [4],North / CMP_N,$F,$0,$0
+100758,Compass direction,0 [4],Northeast / CMP_N_E,$F,$1,$1
+100758,Compass direction,0 [4],East / CMP_E,$F,$2,$2
+100758,Compass direction,0 [4],Southeast / CMP_S_E,$F,$3,$3
+100758,Compass direction,0 [4],South / CMP_S,$F,$4,$4
+100758,Compass direction,0 [4],Southwest / CMP_S_W,$F,$5,$5
+100758,Compass direction,0 [4],West / CMP_W,$F,$6,$6
+100758,Compass direction,0 [4],Northwest / CMP_N_W,$F,$7,$7
+100758,Compass direction,0 [4],Compass not present / NONE,$F,$8,$8
+100758,Compass direction,0 [4],SNA,$F,$F,$F
+100762,Button Status,0 [2],NOT Pressed / NOT_PSD,$3,$0,$0
+100762,Button Status,0 [2],Pressed / PSD,$3,$1,$1
+100762,Button Status,0 [2],SNA,$3,$3,$3
+100766,EC_Mirror_status,0 [2],EC mirror off / OFF,$3,$0,$0
+100766,EC_Mirror_status,0 [2],EC mirror on / ON,$3,$1,$1
+100766,EC_Mirror_status,0 [2],Does not apply / DNA,$3,$2,$2
+100766,EC_Mirror_status,0 [2],SNA,$3,$3,$3
+100770,AHBM_aim test status result,0 [2],AHBM in factory aim mode / AHBM_FACT_AIM_MD,$3,$0,$0
+100770,AHBM_aim test status result,0 [2],AHBM unable to auto aim in field / AHBM_UNBL_AUTO_AIM,$3,$1,$1
+100770,AHBM_aim test status result,0 [2],AHBM factory aim test done but failed / AHBM_AIM_TST_FAILED,$3,$2,$2
+100770,AHBM_aim test status result,0 [2],AHBM not in factory aim mode / AHBM_NT_FACT_AIM_MD,$3,$3,$3
+100774,MasterReq,1 [0],SLEEP MODE COMMAND,$FF,$00,$00
+100774,MasterReq,1 [0],"DIAGNOSTIC ADDRESS ""IBS3"" (47h)",$FF,$47,$47
+100778,IBS3_Batt_Technology,0 [2],Lead acid flooded & enhanced flooded / FLOODED,$3,$0,$0
+100778,IBS3_Batt_Technology,0 [2],Lead acid AGM / AGM,$3,$1,$1
+100778,IBS3_Batt_Technology,0 [2],SNA,$3,$3,$3
+100782,IBS3_BatteryId_mode,0 [2],Use battery type / BATT_TYPE,$3,$0,$0
+100782,IBS3_BatteryId_mode,0 [2],Use battery parameters / BATT_PARA,$3,$1,$1
+100782,IBS3_BatteryId_mode,0 [2],Clustering / DETECT,$3,$2,$2
+100782,IBS3_BatteryId_mode,0 [2],No change of battery coding / No_Change,$3,$3,$3
+100786,SW_temp_sensor_fault,0 [2],Normal operation mode / OK,$3,$0,$0
+100786,SW_temp_sensor_fault,0 [2],Steering wheel temperature sensor short circuit / SHRT,$3,$1,$1
+100786,SW_temp_sensor_fault,0 [2],Steering wheel temperature sensor open circuit / OPN,$3,$2,$2
+100786,SW_temp_sensor_fault,0 [2],SNA,$3,$3,$3
+100790,MasterReq_1,1 [0],SLEEP MODE COMMAND,$FF,$00,$00
+100790,MasterReq_1,1 [0],"DIAGNOSTIC ADDRESS ""SWS"" (25h)",$FF,$25,$25
+100790,MasterReq_1,1 [0],"DIAGNOSTIC ADDRESS ""TSBM"" (27h)",$FF,$27,$27
+100790,MasterReq_1,1 [0],"DIAGNOSTIC ADDRESS ""WCPM"" (50h)",$FF,$50,$50
+100794,WiperSpeed,0 [3],Off / Off,$7,$0,$0
+100794,WiperSpeed,0 [3],Speed1 / Speed1,$7,$1,$1
+100794,WiperSpeed,0 [3],Speed2 / Speed2,$7,$2,$2
+100798,LED Status,0 [2],OFF,$3,$0,$0
+100798,LED Status,0 [2],CONT,$3,$1,$1
+100798,LED Status,0 [2],BLINK,$3,$2,$2
+100798,LED Status,0 [2],SNA,$3,$3,$3
+100802,Reserved,0 [1],Reserved,$0,$0,$0
+100806,Wakeup reason,0 [2],NO_WUP / NO_WUP,$3,$0,$0
+100806,Wakeup reason,0 [2],ACTIVE_WUP / ACTIVE_WUP,$3,$1,$1
+100806,Wakeup reason,0 [2],NDEF / NDEF,$3,$2,$2
+100806,Wakeup reason,0 [2],SNA,$3,$3,$3
+100810,FOB search request,0 [2],NO_ACTION,$3,$0,$0
+100810,FOB search request,0 [2],REQUEST_SEARCH,$3,$1,$1
+100810,FOB search request,0 [2],RESULT_RECEIVED,$3,$2,$2
+100810,FOB search request,0 [2],RESERVED,$3,$3,$3
+100814,Sliding door power off switch status,0 [2],Not pressed / NOT_PRSD,$3,$0,$0
+100814,Sliding door power off switch status,0 [2],Pressed without wake-up / PRSD_WO_WUP,$3,$1,$1
+100814,Sliding door power off switch status,0 [2],Pressed wake-up / PRSD_WUP,$3,$2,$2
+100814,Sliding door power off switch status,0 [2],SNA,$3,$3,$3
+100818,Commanded ignition switch status,0 [3],Ignition lock / IGN_LK,$7,$0,$0
+100818,Commanded ignition switch status,0 [3],Ign. off & acc. (4 position switch) / IGN_OFF_ACC,$7,$3,$3
+100818,Commanded ignition switch status,0 [3],Ignition run / IGN_RUN,$7,$4,$4
+100818,Commanded ignition switch status,0 [3],Ignition start / IGN_START,$7,$5,$5
+100818,Commanded ignition switch status,0 [3],SNA,$7,$7,$7
+100822,SlaveResp_HRLS,1 [0],"DIAGNOSTIC ADDRESS ""HRLS""",$FF,$22,$22
+100826,Reserved (5 bytes)(1),4 [0],Reserved,$FFFFFFFF,$00000000,$00000000
+100830,Dome switch status,0 [2],DOOR / DOOR,$3,$0,$0
+100830,Dome switch status,0 [2],DOME ON / DOME_ON,$3,$1,$1
+100830,Dome switch status,0 [2],DOME DEFEAT / DOME_DEFEAT,$3,$2,$2
+100830,Dome switch status,0 [2],SNA,$3,$3,$3
+100838,Button Stuck,0 [1],Not Stuck / NOT_STUCK,$1,$0,$0
+100838,Button Stuck,0 [1],Stuck / STUCK,$1,$1,$1
+100842,Internal_Fault,0 [1],No Fault / No_Fault,$1,$0,$0
+100842,Internal_Fault,0 [1],Internal Fault / Internal_Fault,$1,$1,$1
+100846,SlaveResp_OHC,1 [0],"DIAGNOSTIC ADDRESS ""OHC""",$FF,$33,$33
+100850,Battery Status,0 [1],Normal Battery Status,$1,$0,$0
+100850,Battery Status,0 [1],Critical Battery Status,$1,$1,$1
+100854,Reserved(3 bits),0 [3],Reserved,$7,$0,$0
+100866,Reserved(2 bits),0 [2],Reserved,$3,$0,$0
+100870,SlaveResp_RVDM,1 [0],"DIAGNOSTIC ADDRESS ""RVDM""",$FF,$66,$66
+100874,EC_Mirror_sts,0 [2],Normal Mode / Normal_Mode,$3,$0,$0
+100874,EC_Mirror_sts,0 [2],Digital Mode / Digital_Mode,$3,$1,$1
+100874,EC_Mirror_sts,0 [2],Tow Mode / Tow_Mode,$3,$2,$2
+100874,EC_Mirror_sts,0 [2],SNA,$3,$3,$3
+100878,Comm Fault,0 [1],No Fault / No_Fault,$1,$0,$0
+100878,Comm Fault,0 [1],Comm Fault / Comm_Fault,$1,$1,$1
+100882,Reserved(6 bits),0 [6],Reserved,$3F,$0,$0
+100886,Ignition Status (2),1 [0],LOCK Position,$FF,$00,$00
+100886,Ignition Status (2),1 [0],OFF Position,$FF,$01,$01
+100886,Ignition Status (2),1 [0],RUN Position,$FF,$04,$04
+100886,Ignition Status (2),1 [0],START Position,$FF,$05,$05
+100886,Ignition Status (2),1 [0],SNA,$FF,$07,$07
+100886,Ignition Status (2),1 [0],SNA / Not Programmed,$FF,$FF,$FF
+100894,Heater_Presence,0 [2],No_heater / No_heater,$3,$0,$0
+100894,Heater_Presence,0 [2],heater / heater,$3,$1,$1
+100894,Heater_Presence,0 [2],Not_Used / Not_Used,$3,$2,$2
+100894,Heater_Presence,0 [2],SNA,$3,$3,$3
+100898,Steering_Wheel_Type,0 [4],LEATHER_STANDARD / LEATHER_STANDARD,$F,$0,$0
+100898,Steering_Wheel_Type,0 [4],LEATHER_WOOD_STANDARD / LEATHER_WOOD_STANDARD,$F,$1,$1
+100898,Steering_Wheel_Type,0 [4],LEATHER_SPORT / LEATHER_SPORT,$F,$2,$2
+100898,Steering_Wheel_Type,0 [4],CARBON_SPORT / CARBON_SPORT,$F,$3,$3
+100898,Steering_Wheel_Type,0 [4],Not_Used / Not_Used,$F,$4,$4
+100898,Steering_Wheel_Type,0 [4],SNA,$F,$F,$F
+100902,CTR_HOFF_RCOG,0 [2],Sleep Mode Request / SLEEP_MODE_REQUEST,$3,$0,$0
+100902,CTR_HOFF_RCOG,0 [2],Normal Mode Request / NORMAL_MODE_REQUEST,$3,$1,$1
+100902,CTR_HOFF_RCOG,0 [2],SNA,$3,$3,$3
+100906,IGN_STAT,0 [3],IGN_LK / IGN_LK,$7,$0,$0
+100906,IGN_STAT,0 [3],IGN_OFF_ACC / IGN_OFF_ACC,$7,$3,$3
+100906,IGN_STAT,0 [3],IGN_RUN / IGN_RUN,$7,$4,$4
+100906,IGN_STAT,0 [3],IGN_START / IGN_START,$7,$5,$5
+100906,IGN_STAT,0 [3],SNA,$7,$7,$7
+100910,Night/Day,0 [1],Night,$1,$0,$0
+100910,Night/Day,0 [1],Day,$1,$1,$1
+100914,SlaveResp_WSMRL,1 [0],"DIAGNOSTIC ADDRESS ""WSMRL""",$FF,$0C,$0C
+100918,SlaveResp_WSMRR,1 [0],"DIAGNOSTIC ADDRESS ""WSMRR""",$FF,$0D,$0D
+100926,Vehicle Package Content,0 [3],None,$7,$0,$0
+100926,Vehicle Package Content,0 [3],Type_1,$7,$1,$1
+100926,Vehicle Package Content,0 [3],Type_2,$7,$2,$2
+100926,Vehicle Package Content,0 [3],Type_3,$7,$3,$3
+100926,Vehicle Package Content,0 [3],Type_4,$7,$4,$4
+100926,Vehicle Package Content,0 [3],Type_5,$7,$5,$5
+100926,Vehicle Package Content,0 [3],Type_6,$7,$6,$6
+100926,Vehicle Package Content,0 [3],Type_7,$7,$7,$7
+100938,Configuration messages status 1,0 [2],Not allowed / NA,$3,$0,$0
+100938,Configuration messages status 1,0 [2],Programmed / PROGAMMED,$3,$1,$1
+100938,Configuration messages status 1,0 [2],Request for data / REQUEST_DATA,$3,$2,$2
+100938,Configuration messages status 1,0 [2],SNA,$3,$3,$3
+100942,Air suspension status,0 [4],No message / NO_MESS,$F,$0,$0
+100942,Air suspension status,0 [4],Trailer dump /DUMP,$F,$1,$1
+100942,Air suspension status,0 [4],Park mode / PARK,$F,$2,$2
+100942,Air suspension status,0 [4],AERO,$F,$3,$3
+100942,Air suspension status,0 [4],Normal vehicle level / NVL,$F,$4,$4
+100942,Air suspension status,0 [4],Offroad Level 1 / OR1,$F,$5,$5
+100942,Air suspension status,0 [4],Offroad Level 2 (high speed aero) / ORL2,$F,$6,$6
+100942,Air suspension status,0 [4],Entry/Exit (Park) height unavailable / EEHNA,$F,$7,$7
+100942,Air suspension status,0 [4],Raising / RAISE,$F,$8,$8
+100942,Air suspension status,0 [4],Lowering / LOWER,$F,$9,$9
+100942,Air suspension status,0 [4],Raising/Lowering interrupted / RL_INT,$F,$A,$A
+100942,Air suspension status,0 [4],Service Air Suspension / SRVS,$F,$B,$B
+100942,Air suspension status,0 [4],Aero 2 level / AERO2,$F,$C,$C
+100942,Air suspension status,0 [4],SNA,$F,$F,$F
+100946,PRND Status,0 [3],"Lever in position ""P"" / LVR_P",$7,$0,$0
+100946,PRND Status,0 [3],"Lever in position ""R"" / LVR_R",$7,$1,$1
+100946,PRND Status,0 [3],"Lever in position ""N"" / LVR_N",$7,$2,$2
+100946,PRND Status,0 [3],"Lever in position ""D"" / LVR_D",$7,$4,$4
+100946,PRND Status,0 [3],Not reverse (manual trans. Only) / NOT_R,$7,$5,$5
+100946,PRND Status,0 [3],SNA,$7,$7,$7
+100950,SlaveResp_HFRM,1 [0],"DIAGNOSTIC ADDRESS ""HFRM""",$FF,$30,$30
+100954,Window status,0 [3],Open,$7,$0,$0
+100954,Window status,0 [3],Closed,$7,$1,$1
+100954,Window status,0 [3],Closed Stopped in Intermediate Position,$7,$2,$2
+100954,Window status,0 [3],Running Up,$7,$3,$3
+100954,Window status,0 [3],Running Down,$7,$4,$4
+100954,Window status,0 [3],Reverse,$7,$5,$5
+100954,Window status,0 [3],Short Drop,$7,$6,$6
+100954,Window status,0 [3],Soft Stop Position,$7,$7,$7
+100958,SlaveResp_WCPM,1 [0],"DIAGNOSTIC ADDRESS ""WCPM""",$FF,$50,$50
+100962,Unlock/Lock out,0 [1],Unlock,$1,$0,$0
+100962,Unlock/Lock out,0 [1],Lock out,$1,$1,$1
+100966,Power window adjustment,0 [3],NPSD,$7,$0,$0
+100966,Power window adjustment,0 [3],MANOPN,$7,$1,$1
+100966,Power window adjustment,0 [3],MANCLS,$7,$2,$2
+100966,Power window adjustment,0 [3],AUTOOPN,$7,$5,$5
+100966,Power window adjustment,0 [3],AUTOCLS,$7,$6,$6
+100966,Power window adjustment,0 [3],IMPL,$7,$7,$7
+100978,Vehicle line,1 [0],NONE,$FF,$00,$00
+100978,Vehicle line,1 [0],WK,$FF,$01,$01
+100978,Vehicle line,1 [0],LX,$FF,$02,$02
+100978,Vehicle line,1 [0],JC,$FF,$16,$16
+100978,Vehicle line,1 [0],DS,$FF,$1D,$1D
+100978,Vehicle line,1 [0],D2,$FF,$1F,$1F
+100978,Vehicle line,1 [0],DD,$FF,$20,$20
+100978,Vehicle line,1 [0],DP,$FF,$21,$21
+100978,Vehicle line,1 [0],DJ,$FF,$22,$22
+100978,Vehicle line,1 [0],WD,$FF,$23,$23
+100978,Vehicle line,1 [0],DX,$FF,$27,$27
+100978,Vehicle line,1 [0],LD,$FF,$29,$29
+100978,Vehicle line,1 [0],M156,$FF,$2A,$2A
+100978,Vehicle line,1 [0],ZD,$FF,$2B,$2B
+100978,Vehicle line,1 [0],LA,$FF,$2C,$2C
+100978,Vehicle line,1 [0],RU,$FF,$2D,$2D
+100978,Vehicle line,1 [0],M161,$FF,$2E,$2E
+100978,Vehicle line,1 [0],WS,$FF,$2F,$2F
+100978,Vehicle line,1 [0],DF,$FF,$30,$30
+100978,Vehicle line,1 [0],JL,$FF,$31,$31
+100978,Vehicle line,1 [0],M157,$FF,$32,$32
+100978,Vehicle line,1 [0],RA,$FF,$33,$33
+100978,Vehicle line,1 [0],WL,$FF,$34,$34
+100978,Vehicle line,1 [0],DT,$FF,$35,$35
+100978,Vehicle line,1 [0],DU,$FF,$36,$36
+100978,Vehicle line,1 [0],JT,$FF,$37,$37
+100978,Vehicle line,1 [0],PF,$FF,$50,$50
+100978,Vehicle line,1 [0],KL,$FF,$51,$51
+100978,Vehicle line,1 [0],UF,$FF,$52,$52
+100978,Vehicle line,1 [0],UT,$FF,$53,$53
+100978,Vehicle line,1 [0],M145,$FF,$54,$54
+100978,Vehicle line,1 [0],M145BD,$FF,$55,$55
+100978,Vehicle line,1 [0],K8,$FF,$56,$56
+100978,Vehicle line,1 [0],FF,$FF,$57,$57
+100978,Vehicle line,1 [0],FF_Abarth,$FF,$58,$58
+100978,Vehicle line,1 [0],SNA,$FF,$FF,$FF
+100982,Deck lid state,0 [3],NDEF0,$7,$0,$0
+100982,Deck lid state,0 [3],DL_IS_CLS,$7,$1,$1
+100982,Deck lid state,0 [3],DL_IS_OPN,$7,$2,$2
+100982,Deck lid state,0 [3],DL_OPN_STATE,$7,$3,$3
+100982,Deck lid state,0 [3],DL_IP_STATE,$7,$4,$4
+100982,Deck lid state,0 [3],DL_CLS_STATE,$7,$5,$5
+100982,Deck lid state,0 [3],DL_KICK_CLS,$7,$6,$6
+100982,Deck lid state,0 [3],DL_KICK_OPN,$7,$7,$7
+100986,Steering wheel switch status,0 [2],NOT Pressed / NOT_PSD,$3,$0,$0
+100986,Steering wheel switch status,0 [2],Pressed / PSD,$3,$1,$1
+100986,Steering wheel switch status,0 [2],SNA,$3,$3,$3
+100994,Terrain switch status,0 [3],Not Activated / Not_Activated,$7,$0,$0
+100994,Terrain switch status,0 [3],Left/Up Activated / Left_Up_Activated,$7,$1,$1
+100994,Terrain switch status,0 [3],Right/Down Activated / Right_Down_Activated,$7,$2,$2
+100994,Terrain switch status,0 [3],Reserved / Reserved1,$7,$3,$3
+100994,Terrain switch status,0 [3],Reserved / Reserved2,$7,$4,$4
+100994,Terrain switch status,0 [3],Short to Ground Fault / Short_to_Ground_Fault,$7,$5,$5
+100994,Terrain switch status,0 [3],Open/Short to Power Fault / Open_Short_to_Power_Fault,$7,$6,$6
+100994,Terrain switch status,0 [3],Reserved / Reserved3,$7,$7,$7
+100998,SlaveResp_TSBM,1 [0],"DIAGNOSTIC ADDRESS ""TSBM""",$FF,$27,$27
+101002,Int_temp_sensors_fail,0 [1],no fail,$1,$0,$0
+101002,Int_temp_sensors_fail,0 [1],fail/No temperature,$1,$1,$1
+101010,SPI_CommFault,0 [1],no fault,$1,$0,$0
+101010,SPI_CommFault,0 [1],fault,$1,$1,$1
+101014,Connected/Disconnected,0 [1],Connected,$1,$0,$0
+101014,Connected/Disconnected,0 [1],Disconnected,$1,$1,$1
+101018,Reserved(7 bits),0 [7],Reserved,$7F,$0,$0
+101022,Country Code,0 [5],Rest of world / ROW,$1F,$0,$0
+101022,Country Code,0 [5],USA / USA,$1F,$2,$2
+101022,Country Code,0 [5],Europe / EU,$1F,$3,$3
+101022,Country Code,0 [5],Canada / CND,$1F,$4,$4
+101022,Country Code,0 [5],England / GB,$1F,$5,$5
+101022,Country Code,0 [5],Japan / JPN,$1F,$6,$6
+101022,Country Code,0 [5],Germany / GER,$1F,$7,$7
+101022,Country Code,0 [5],Switzerland / SWISS,$1F,$8,$8
+101022,Country Code,0 [5],Malaysia / MLY,$1F,$9,$9
+101022,Country Code,0 [5],Australia / AUS,$1F,$A,$A
+101022,Country Code,0 [5],Indonesia / IND,$1F,$B,$B
+101022,Country Code,0 [5],Gulf coast countries / GULF,$1F,$C,$C
+101022,Country Code,0 [5],Venezuela / VEN,$1F,$D,$D
+101022,Country Code,0 [5],Mexico / MEX,$1F,$E,$E
+101022,Country Code,0 [5],Brazil / BRZ,$1F,$F,$F
+101022,Country Code,0 [5],China / CHINA,$1F,$10,$10
+101022,Country Code,0 [5],Egypt / EGYPT,$1F,$11,$11
+101022,Country Code,0 [5],South Korea / S_KOR,$1F,$14,$14
+101022,Country Code,0 [5],ECE Countries / ECE,$1F,$15,$15
+101022,Country Code,0 [5],Not programmed / COUNTRY_SNA,$1F,$1F,$1F
+101026,Reserved (5 Bits),0 [5],Reserved,$1F,$0,$0
+101030,Compass mounting orientation,0 [1],RIGHTSIDE_UP / RIGHTSIDE_UP,$1,$0,$0
+101030,Compass mounting orientation,0 [1],UPSIDE_DOWN / UPSIDE_DOWN,$1,$1,$1
+101034,Compass Configuration,0 [2],Default / CFG_CMP_NONE,$3,$0,$0
+101034,Compass Configuration,0 [2],Calibrate compass / CFG_CMP_CAL,$3,$1,$1
+101034,Compass Configuration,0 [2],Compass variance / CFG_CMP_VAR,$3,$2,$2
+101038,Camera Blocked,0 [1],Not blocked,$1,$0,$0
+101038,Camera Blocked,0 [1],Blocked,$1,$1,$1
+101042,MasterReq_3,1 [0],SLEEP MODE COMMAND,$FF,$00,$00
+101042,MasterReq_3,1 [0],"DIAGNOSTIC ADDRESS ""HRLS""",$FF,$22,$22
+101042,MasterReq_3,1 [0],"DIAGNOSTIC ADDRESS ""CRVMM""",$FF,$2C,$2C
+101042,MasterReq_3,1 [0],"DIAGNOSTIC ADDRESS ""OHC""",$FF,$33,$33
+101042,MasterReq_3,1 [0],"DIAGNOSTIC ADDRESS ""RVDM""",$FF,$66,$66
+101046,IBS3_StandbyTime,0 [4],0 <= ET < 10min / ET_10min,$F,$0,$0
+101046,IBS3_StandbyTime,0 [4],10min <= ET < 20min / ET_10min_20min,$F,$1,$1
+101046,IBS3_StandbyTime,0 [4],20min <= ET < 60min / ET_20min_60min,$F,$2,$2
+101046,IBS3_StandbyTime,0 [4],60min <= ET < 4h / ET_60min_4h,$F,$3,$3
+101046,IBS3_StandbyTime,0 [4],4h <= ET < 8h / ET_4h_8h,$F,$4,$4
+101046,IBS3_StandbyTime,0 [4],8h <= ET < 24h / ET_8h_24h,$F,$5,$5
+101046,IBS3_StandbyTime,0 [4],24h <= ET < 36h / ET_24h_36h,$F,$6,$6
+101046,IBS3_StandbyTime,0 [4],36h <=  ET < 48h (2dd) / ET_36h_48h,$F,$7,$7
+101046,IBS3_StandbyTime,0 [4],2dd <=  ET < 5dd / ET_2dd_5dd,$F,$8,$8
+101046,IBS3_StandbyTime,0 [4],5dd <=  ET < 10dd / ET_5dd_10dd,$F,$9,$9
+101046,IBS3_StandbyTime,0 [4],10dd <=  ET < 15dd / ET_10dd_15dd,$F,$A,$A
+101046,IBS3_StandbyTime,0 [4],15dd <=  ET < 20dd / ET_15dd_20dd,$F,$B,$B
+101046,IBS3_StandbyTime,0 [4],20dd <=  ET < 30dd / ET_20dd_30dd,$F,$C,$C
+101046,IBS3_StandbyTime,0 [4],30dd <=  ET < 40dd / ET_30dd_40dd,$F,$D,$D
+101046,IBS3_StandbyTime,0 [4],40dd <  ET / ET_More,$F,$E,$E
+101046,IBS3_StandbyTime,0 [4],SNA,$F,$F,$F
+101050,Reserved(2 bytes),2 [0],Reserved,$FFFF,$0000,$0000
+101054,Indicator_status,0 [3],Off / OFF,$7,$0,$0
+101054,Indicator_status,0 [3],Continuous light green / CONT_G,$7,$1,$1
+101054,Indicator_status,0 [3],Blinking light green / BLINK_G,$7,$2,$2
+101054,Indicator_status,0 [3],Continuous light red / CONT_R,$7,$3,$3
+101054,Indicator_status,0 [3],Blinking light red / BLINK_R,$7,$4,$4
+101054,Indicator_status,0 [3],SNA,$7,$7,$7
+101058,Inaccurate / accurate,0 [1],Inaccurate / Inaccurate,$1,$0,$0
+101058,Inaccurate / accurate,0 [1],Accurate / Accurate,$1,$1,$1
+101062,LED_Status_1,0 [3],OFF / OFF,$7,$0,$0
+101062,LED_Status_1,0 [3],Green Continuous light / G_CONT,$7,$1,$1
+101062,LED_Status_1,0 [3],Green Blinking light / G_BLINK,$7,$2,$2
+101062,LED_Status_1,0 [3],Red Continuous light / R_CONT,$7,$3,$3
+101062,LED_Status_1,0 [3],Red Blinking light / R_BLINK,$7,$4,$4
+101062,LED_Status_1,0 [3],SNA,$7,$5,$5
+101066,Close / Open,0 [1],Close / CLS,$1,$0,$0
+101066,Close / Open,0 [1],Open / OPN,$1,$1,$1
+101070,LED_Control_status,0 [3],OFF / OFF,$7,$0,$0
+101070,LED_Control_status,0 [3],RED SOLID / R_CONT,$7,$1,$1
+101070,LED_Control_status,0 [3],RED BLINK / R_BLINK,$7,$2,$2
+101070,LED_Control_status,0 [3],GREEN FAST BLINK / G_FAST_BLINK,$7,$3,$3
+101070,LED_Control_status,0 [3],GREEN SLOW BLINK / G_SLOW_BLINK,$7,$4,$4
+101070,LED_Control_status,0 [3],GREEN SOLID / G_CONT,$7,$5,$5
+101070,LED_Control_status,0 [3],SNA,$7,$6,$6
+101074,Fail not present / Fail present,0 [1],Fail not present / Fail_not_present,$1,$0,$0
+101074,Fail not present / Fail present,0 [1],Fail present / Fail_present,$1,$1,$1
+101078,Reserved(4 Bytes),4 [0],Reserved,$FFFFFFFF,$00000000,$00000000
+101082,Left/right hand drive,0 [2],Not assigned / NA,$3,$0,$0
+101082,Left/right hand drive,0 [2],Left hand drive / LHD,$3,$1,$1
+101082,Left/right hand drive,0 [2],Right hand drive / RHD,$3,$2,$2
+101082,Left/right hand drive,0 [2],SNA,$3,$3,$3
+101090,High beam lever state,0 [2],High beam lever not pressed / IDLE,$3,$0,$0
+101090,High beam lever state,0 [2],High beam on pushed / HIBM_ON_PSD,$3,$1,$1
+101090,High beam lever state,0 [2],High beam flasher on pulled / HIBM_FLSH_ON_PSD,$3,$2,$2
+101094,discharge/charge,0 [1],charge mode,$1,$0,$0
+101094,discharge/charge,0 [1],discharge mode,$1,$1,$1
+101098,Reserved(1 bit),0 [1],Reserved,$1,$0,$0
+101102,Reserved(1 Byte),1 [0],Reserved,$FF,$00,$00
+101106,Reserved (10 bits),1 [2],Reserved,$3FF,$00,$00
+101110,Reserved(4 bits),0 [4],Reserved,$F,$0,$0
+101114,LED_sts,0 [2],Off / OFF,$3,$0,$0
+101114,LED_sts,0 [2],Light On / ON,$3,$1,$1
+101114,LED_sts,0 [2],Blinking light / BLINK,$3,$2,$2
+101114,LED_sts,0 [2],SNA,$3,$3,$3
+101118,ignition switch status,0 [3],Ignition lock / IGN_LK,$7,$0,$0
+101118,ignition switch status,0 [3],Ign. off & acc. (4 position switch) / IGN_OFF_ACC,$7,$3,$3
+101118,ignition switch status,0 [3],Ignition run / IGN_RUN,$7,$4,$4
+101118,ignition switch status,0 [3],Ignition start / IGN_START,$7,$5,$5
+101118,ignition switch status,0 [3],SNA,$7,$7,$7
+101122,Wiper in park,0 [1],In Park,$1,$0,$0
+101122,Wiper in park,0 [1],Not in park,$1,$1,$1
+101126,SelectedSensitivityR,0 [3],Level0,$7,$0,$0
+101126,SelectedSensitivityR,0 [3],Level1,$7,$1,$1
+101126,SelectedSensitivityR,0 [3],Level2,$7,$2,$2
+101126,SelectedSensitivityR,0 [3],Level3,$7,$3,$3
+101126,SelectedSensitivityR,0 [3],Level4,$7,$4,$4
+101126,SelectedSensitivityR,0 [3],Level5,$7,$5,$5
+101126,SelectedSensitivityR,0 [3],Level6,$7,$6,$6
+101130,SelectedSensitivityL,0 [3],Level0 / Level0,$7,$0,$0
+101130,SelectedSensitivityL,0 [3],Level1 / Level1,$7,$1,$1
+101130,SelectedSensitivityL,0 [3],Level2 / Level2,$7,$2,$2
+101134,Load shed status,0 [1],Not completed,$1,$0,$0
+101134,Load shed status,0 [1],Completed,$1,$1,$1
+101138,Reserved(3 bytes),3 [0],Reserved,$FFFFFF,$000000,$000000
+101142,WindshieldLightVariant,0 [1],Type 1,$1,$0,$0
+101142,WindshieldLightVariant,0 [1],Type 2,$1,$1,$1
+101146,IBS3_Ibatt_Keyoff_Dsch,0 [2],Ibatt quiescent current >= 0 (Charge) / CHARGE,$3,$0,$0
+101146,IBS3_Ibatt_Keyoff_Dsch,0 [2],Ibatt quiescent current < 0 (Disharge) / DISCHARGE,$3,$1,$1
+101146,IBS3_Ibatt_Keyoff_Dsch,0 [2],Quiescent state not reached / UNKNOWN,$3,$2,$2
+101146,IBS3_Ibatt_Keyoff_Dsch,0 [2],SNA,$3,$3,$3
+101150,IBS3_MasterWkRs,0 [3],Charge current limt detected / CURR_LT,$7,$0,$0
+101150,IBS3_MasterWkRs,0 [3],Below minimal charge limit / CHRG_LT,$7,$1,$1
+101150,IBS3_MasterWkRs,0 [3],Above quiscent current limit / QUIS_LT,$7,$2,$2
+101150,IBS3_MasterWkRs,0 [3],Below voltage limit / VOLT_LT,$7,$4,$4
+101150,IBS3_MasterWkRs,0 [3],SNA,$7,$7,$7
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],0mA <= Q < 5mA / QUIES_5mA,$F,$0,$0
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],5mA <= Q < 10mA / QUIES_5mA_10mA,$F,$1,$1
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],10mA <= Q < 15mA / QUIES_10mA_15mA,$F,$2,$2
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],15mA <= Q < 20mA / QUIES_15mA_20mA,$F,$3,$3
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],20mA <= Q < 35mA / QUIES_20mA_35mA,$F,$4,$4
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],35mA <= Q < 50mA / QUIES_35mA_50mA,$F,$5,$5
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],50mA <= Q < 100mA / QUIES_50mA_100mA,$F,$6,$6
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],100mA <= Q < 150mA / QUIES_100mA_150mA,$F,$7,$7
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],150mA <= Q < 250mA / QUIES_150mA_250mA,$F,$8,$8
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],250mA <= Q < 500mA / QUIES_250mA_500mA,$F,$9,$9
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],500mA <= Q < 1000mA / QUIES_500mA_1000mA,$F,$A,$A
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],1000mA <= Q < 1500mA / QUIES_1000mA_1500mA,$F,$B,$B
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],1500mA <= Q < 2000mA / QUIES_1500mA_2000mA,$F,$C,$C
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],2000mA <= Q < 3000mA / QUIES_2000mA_3000mA,$F,$D,$D
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],3000mA <= Q / QUIES_More,$F,$E,$E
+101154,IBS3_Ibatt_Keyoff_Value,0 [4],SNA,$F,$F,$F
+101158,No_Disconnect/ Disconnect,0 [1],No disconnect since last key cycle / No_Disconnect,$1,$0,$0
+101158,No_Disconnect/ Disconnect,0 [1],Battery disconnected since last key cycle / Disconnect,$1,$1,$1
+101166,Plausible / Implausible,0 [1],Plausible State,$1,$0,$0
+101166,Plausible / Implausible,0 [1],Implausible State,$1,$1,$1
+101174,Day light mode,0 [1],Night,$1,$0,$0
+101174,Day light mode,0 [1],Day,$1,$1,$1
+101186,HOFF_RCOG_SEN,0 [4],Hands off detected / HANDS_OFF_DETECTED,$F,$0,$0
+101186,HOFF_RCOG_SEN,0 [4],Energy Saving Mode / ENERGY_SAVING_MODE,$F,$1,$1
+101186,HOFF_RCOG_SEN,0 [4],Hands off not detected / HANDS_OFF_NOT_DETECTED,$F,$2,$2
+101186,HOFF_RCOG_SEN,0 [4],Hands Not Available / HANDS_NOT_AVAILABLE,$F,$3,$3
+101186,HOFF_RCOG_SEN,0 [4],Hands Off Error / HANDS_OFF_ERROR,$F,$4,$4
+101186,HOFF_RCOG_SEN,0 [4],SNA,$F,$F,$F
+101190,ERR_ST_HOD,0 [4],No Error / NO_ERROR,$F,$0,$0
+101190,ERR_ST_HOD,0 [4],HOD_EEPROM_ERROR / HOD_EEPROM_ERROR,$F,$1,$1
+101190,ERR_ST_HOD,0 [4],HOD_ROM_ERROR / HOD_ROM_ERROR,$F,$2,$2
+101190,ERR_ST_HOD,0 [4],HOD_WATCHDOG_ERROR / HOD_WATCHDOG_ERROR,$F,$3,$3
+101190,ERR_ST_HOD,0 [4],HOD_CPU_ERROR / HOD_CPU_ERROR,$F,$4,$4
+101190,ERR_ST_HOD,0 [4],HOD_GUARD_INTERRUPTION_ERROR / HOD_GUARD_INTERRUPTION_ERROR,$F,$5,$5
+101190,ERR_ST_HOD,0 [4],HOD_SENSE_INTERRUPTION_ERROR / HOD_SENSE_INTERRUPTION_ERROR,$F,$6,$6
+101190,ERR_ST_HOD,0 [4],HOD_CPU_DEFECT_OR_MAT_SHORTAGE / HOD_CPU_DEFECT_OR_MAT_SHORTAGE,$F,$7,$7
+101190,ERR_ST_HOD,0 [4],UNDERVOLTAGE_ERROR / UNDERVOLTAGE_ERROR,$F,$8,$8
+101190,ERR_ST_HOD,0 [4],OVERVOLTAGE_ERROR / OVERVOLTAGE_ERROR,$F,$9,$9
+101190,ERR_ST_HOD,0 [4],HOD_CODING_ERROR / HOD_CODING_ERROR,$F,$A,$A
+101190,ERR_ST_HOD,0 [4],HOD_GENERIC_SYSTEM_ERROR / HOD_GENERIC_SYSTEM_ERROR,$F,$B,$B
+101190,ERR_ST_HOD,0 [4],SNA,$F,$F,$F
+101194,Indicator_Sts,0 [2],Off / OFF,$3,$0,$0
+101194,Indicator_Sts,0 [2],Continuous light / CONT,$3,$1,$1
+101194,Indicator_Sts,0 [2],Blinking light / BLINK,$3,$2,$2
+101194,Indicator_Sts,0 [2],SNA,$3,$3,$3
+112053,RFReq,0 [3],REQUESTOR_DEFAULT,$7,$0,$0
+112053,RFReq,0 [3],REQUESTOR_RKE,$7,$1,$1
+112053,RFReq,0 [3],REQUESTOR_PE,$7,$2,$2
+112053,RFReq,0 [3],REQUESTOR_REMOTESTART,$7,$3,$3
+112053,RFReq,0 [3],REQUESTOR_UCONNECT,$7,$4,$4
+112053,RFReq,0 [3],REQUESTOR_PE_HANDSFREE,$7,$5,$5
+112053,RFReq,0 [3],SNA,$7,$7,$7
+112057,SLMSts,0 [2],No_Fault,$3,$0,$0
+112057,SLMSts,0 [2],Fault,$3,$1,$1
+112057,SLMSts,0 [2],SNA,$3,$3,$3
+112061,Not_Action/Action,0 [1],Not_Action,$1,$0,$0
+112061,Not_Action/Action,0 [1],Action,$1,$1,$1
+112065,Desired State (front/rear/off),1 [0],FRONT,$FF,$00,$00
+112065,Desired State (front/rear/off),1 [0],REAR,$FF,$01,$01
+112065,Desired State (front/rear/off),1 [0],OFF,$FF,$02,$02
+112069,Desired State (lock/unlock/off),1 [0],LOCK,$FF,$00,$00
+112069,Desired State (lock/unlock/off),1 [0],UNLOCK,$FF,$01,$01
+112069,Desired State (lock/unlock/off),1 [0],OFF,$FF,$02,$02
+112073,OK/Low_level,0 [1],OK,$1,$0,$0
+112073,OK/Low_level,0 [1],Low_level,$1,$1,$1
+112081,FronWasherSts,0 [1],None,$1,$0,$0
+112081,FronWasherSts,0 [1],Wash Request,$1,$1,$1
+112085,Stop/Moving,0 [1],Stop,$1,$0,$0
+112085,Stop/Moving,0 [1],Moving,$1,$1,$1
+112089,FrontWiperReq,0 [4],OFF,$F,$0,$0
+112089,FrontWiperReq,0 [4],INT,$F,$1,$1
+112089,FrontWiperReq,0 [4],LOW,$F,$2,$2
+112089,FrontWiperReq,0 [4],HIGH,$F,$3,$3
+112089,FrontWiperReq,0 [4],AUTO,$F,$4,$4
+112089,FrontWiperReq,0 [4],MIST,$F,$5,$5
+112093,FrontFogLightCmd,0 [2],Off,$3,$0,$0
+112093,FrontFogLightCmd,0 [2],Right,$3,$1,$1
+112093,FrontFogLightCmd,0 [2],Left,$3,$2,$2
+112093,FrontFogLightCmd,0 [2],Both,$3,$3,$3
+112097,Set/ Not Set,0 [1],Not_Set,$1,$0,$0
+112097,Set/ Not Set,0 [1],Set,$1,$1,$1
+112101,ESS_ENG_ST,0 [4],ENS Stopped,$F,$1,$1
+112101,ESS_ENG_ST,0 [4],ENS Request Start,$F,$2,$2
+112101,ESS_ENG_ST,0 [4],ENS Running,$F,$3,$3
+112101,ESS_ENG_ST,0 [4],ENS Stop Pending,$F,$4,$4
+112101,ESS_ENG_ST,0 [4],ENS Start protection,$F,$5,$5
+112101,ESS_ENG_ST,0 [4],ENS Start inhibit,$F,$6,$6
+112101,ESS_ENG_ST,0 [4],ENS disabled,$F,$7,$7
+112101,ESS_ENG_ST,0 [4],ENS_IHB_LATCH,$F,$8,$8
+112101,ESS_ENG_ST,0 [4],ENS Starting,$F,$9,$9
+112101,ESS_ENG_ST,0 [4],SNA,$F,$F,$F
+112105,BrkPdlStat,0 [2],UPSTOP,$3,$0,$0
+112105,BrkPdlStat,0 [2],PSD,$3,$1,$1
+112105,BrkPdlStat,0 [2],NDEF2,$3,$2,$2
+112105,BrkPdlStat,0 [2],SNA,$3,$3,$3
+112117,DRLCmd,0 [2],Off,$3,$0,$0
+112117,DRLCmd,0 [2],Right,$3,$1,$1
+112117,DRLCmd,0 [2],Left,$3,$2,$2
+112117,DRLCmd,0 [2],Both,$3,$3,$3
+112121,EBL_Stat,0 [2],OFF,$3,$0,$0
+112121,EBL_Stat,0 [2],ON,$3,$1,$1
+112121,EBL_Stat,0 [2],Blink,$3,$2,$2
+112121,EBL_Stat,0 [2],SNA,$3,$3,$3
+112125,EC_MirrStat,0 [2],OFF,$3,$0,$0
+112125,EC_MirrStat,0 [2],OFF,$3,$1,$1
+112125,EC_MirrStat,0 [2],DNA,$3,$2,$2
+112125,EC_MirrStat,0 [2],DNA,$3,$3,$3
+112129,CamWashRes,0 [2],OFF,$3,$0,$0
+112129,CamWashRes,0 [2],IN_PROGRESS,$3,$1,$1
+112129,CamWashRes,0 [2],ERROR,$3,$2,$2
+112133,ChkFuelLevelSts,0 [3],Fault_Not_Present,$7,$0,$0
+112133,ChkFuelLevelSts,0 [3],Chk_Code_1,$7,$1,$1
+112133,ChkFuelLevelSts,0 [3],Chk_Code_2,$7,$2,$2
+112133,ChkFuelLevelSts,0 [3],Chk_Code_3,$7,$3,$3
+112133,ChkFuelLevelSts,0 [3],Chk_Code_4,$7,$4,$4
+112133,ChkFuelLevelSts,0 [3],Not_Used,$7,$5,$5
+112133,ChkFuelLevelSts,0 [3],Not_Used,$7,$6,$6
+112133,ChkFuelLevelSts,0 [3],Not_Used,$7,$7,$7
+112137,DoorLockSts,0 [2],Locked,$3,$0,$0
+112137,DoorLockSts,0 [2],Driver_Door_Unlocked,$3,$1,$1
+112137,DoorLockSts,0 [2],All_Door_Unlocked,$3,$2,$2
+112137,DoorLockSts,0 [2],SNA,$3,$3,$3
+112141,Remote Start Not Active/Remote Start Active,0 [1],Remote Start Not Active,$1,$0,$0
+112141,Remote Start Not Active/Remote Start Active,0 [1],Remote Start Active,$1,$1,$1
+112145,SideMarkerCmd,0 [2],Off,$3,$0,$0
+112145,SideMarkerCmd,0 [2],Right,$3,$1,$1
+112145,SideMarkerCmd,0 [2],Left,$3,$2,$2
+112145,SideMarkerCmd,0 [2],Both,$3,$3,$3
+112149,PositionLampsCmd,0 [2],Off,$3,$0,$0
+112149,PositionLampsCmd,0 [2],Right,$3,$1,$1
+112149,PositionLampsCmd,0 [2],Left,$3,$2,$2
+112149,PositionLampsCmd,0 [2],Both,$3,$3,$3
+112153,PowerModeSts,0 [2],Standard_Power,$3,$0,$0
+112153,PowerModeSts,0 [2],Logistic_Mode_ON,$3,$1,$1
+112153,PowerModeSts,0 [2],Logistic_Mode_PR,$3,$2,$2
+112153,PowerModeSts,0 [2],Not_Used,$3,$3,$3
+112157,TurnSignalCmd,0 [2],Off,$3,$0,$0
+112157,TurnSignalCmd,0 [2],Right,$3,$1,$1
+112157,TurnSignalCmd,0 [2],Left,$3,$2,$2
+112157,TurnSignalCmd,0 [2],Both,$3,$3,$3
+112161,TurnIndicatorSts,0 [2],Center,$3,$0,$0
+112161,TurnIndicatorSts,0 [2],Right,$3,$1,$1
+112161,TurnIndicatorSts,0 [2],Left,$3,$2,$2
+112161,TurnIndicatorSts,0 [2],SNA,$3,$3,$3
+112165,WprSw6Posn,0 [4],OFF,$F,$0,$0
+112165,WprSw6Posn,0 [4],INTERVAL1,$F,$1,$1
+112165,WprSw6Posn,0 [4],INTERVAL2,$F,$2,$2
+112165,WprSw6Posn,0 [4],INTERVAL3,$F,$3,$3
+112165,WprSw6Posn,0 [4],INTERVAL4,$F,$4,$4
+112165,WprSw6Posn,0 [4],INTERVAL5,$F,$5,$5
+112165,WprSw6Posn,0 [4],INTERVAL6,$F,$6,$6
+112165,WprSw6Posn,0 [4],WPR_LOW,$F,$D,$D
+112165,WprSw6Posn,0 [4],WPR_HI,$F,$E,$E
+112165,WprSw6Posn,0 [4],SNA,$F,$F,$F
+112169,HiBmLvr_Stat,0 [2],Idle,$3,$0,$0
+112169,HiBmLvr_Stat,0 [2],HIBM_ON_PSD,$3,$1,$1
+112169,HiBmLvr_Stat,0 [2],HIBM_FLASH_ON_PSD,$3,$2,$2
+112173,HighBeamCmd,0 [2],Off,$3,$0,$0
+112173,HighBeamCmd,0 [2],Right,$3,$1,$1
+112173,HighBeamCmd,0 [2],Left,$3,$2,$2
+112173,HighBeamCmd,0 [2],Both,$3,$3,$3
+112177,HLSPosition,0 [3],Off_DRL,$7,$0,$0
+112177,HLSPosition,0 [3],Position Lamps,$7,$1,$1
+112177,HLSPosition,0 [3],Low Beam,$7,$2,$2
+112177,HLSPosition,0 [3],Auto,$7,$3,$3
+112177,HLSPosition,0 [3],Short Circuit,$7,$4,$4
+112177,HLSPosition,0 [3],Open Circuit,$7,$5,$5
+112177,HLSPosition,0 [3],SNA,$7,$7,$7
+112181,LowBeamCmd,0 [2],Off,$3,$0,$0
+112181,LowBeamCmd,0 [2],Right,$3,$1,$1
+112181,LowBeamCmd,0 [2],Left,$3,$2,$2
+112181,LowBeamCmd,0 [2],Both,$3,$3,$3
+112185,OperationalModeSts,0 [4],Initialization,$F,$0,$0
+112185,OperationalModeSts,0 [4],Ignition_Off_WithoutKey,$F,$1,$1
+112185,OperationalModeSts,0 [4],Ignition_Off,$F,$2,$2
+112185,OperationalModeSts,0 [4],Ignition_Acc,$F,$3,$3
+112185,OperationalModeSts,0 [4],Ignition_On,$F,$4,$4
+112185,OperationalModeSts,0 [4],Ignition_Pre_Start,$F,$5,$5
+112185,OperationalModeSts,0 [4],Ignition_Start,$F,$6,$6
+112185,OperationalModeSts,0 [4],Ignition_Cranking,$F,$7,$7
+112185,OperationalModeSts,0 [4],Ignition_On_EngOn,$F,$8,$8
+112185,OperationalModeSts,0 [4],Ignition_Pre_Acc,$F,$9,$9
+112185,OperationalModeSts,0 [4],Ignition_Pre_Off,$F,$A,$A
+112185,OperationalModeSts,0 [4],Automatic_Cranking,$F,$B,$B
+112185,OperationalModeSts,0 [4],Automatic_Stop,$F,$C,$C
+112185,OperationalModeSts,0 [4],Key_Authenticated,$F,$D,$D
+112185,OperationalModeSts,0 [4],Not_Used,$F,$E,$E
+112185,OperationalModeSts,0 [4],SNA,$F,$F,$F
+112189,AmbientLightingLevel,0 [4],Level_1,$F,$0,$0
+112189,AmbientLightingLevel,0 [4],Level_2,$F,$1,$1
+112189,AmbientLightingLevel,0 [4],Level_3,$F,$2,$2
+112189,AmbientLightingLevel,0 [4],Level_4,$F,$3,$3
+112189,AmbientLightingLevel,0 [4],Level_5,$F,$4,$4
+112189,AmbientLightingLevel,0 [4],Level_6,$F,$5,$5
+112189,AmbientLightingLevel,0 [4],Level_7,$F,$6,$6
+112189,AmbientLightingLevel,0 [4],Level_8,$F,$7,$7
+112189,AmbientLightingLevel,0 [4],Level_9,$F,$8,$8
+112189,AmbientLightingLevel,0 [4],Level_10,$F,$9,$9
+112189,AmbientLightingLevel,0 [4],Level_11,$F,$A,$A
+112189,AmbientLightingLevel,0 [4],Level_12,$F,$B,$B
+112189,AmbientLightingLevel,0 [4],Level_13,$F,$C,$C
+112189,AmbientLightingLevel,0 [4],Level_14,$F,$D,$D
+112189,AmbientLightingLevel,0 [4],Level_15,$F,$E,$E
+112189,AmbientLightingLevel,0 [4],Level_16,$F,$F,$F
+112193,CustKeyInIgnSts,0 [2],CUST_KEY_DEFAULT,$3,$0,$0
+112193,CustKeyInIgnSts,0 [2],CUST_KEY_NOT_IN_IGNITION,$3,$1,$1
+112193,CustKeyInIgnSts,0 [2],CUST_KEY_IN_IGNITION,$3,$2,$2
+112193,CustKeyInIgnSts,0 [2],SNA,$3,$3,$3
+112197,DRLSts,0 [2],Off,$3,$0,$0
+112197,DRLSts,0 [2],On,$3,$1,$1
+112197,DRLSts,0 [2],Fault,$3,$2,$2
+112197,DRLSts,0 [2],SNA,$3,$3,$3
+112201,WprWash_R_Sw_Posn_V3,0 [2],OFF,$3,$0,$0
+112201,WprWash_R_Sw_Posn_V3,0 [2],INTERMITTENT,$3,$1,$1
+112201,WprWash_R_Sw_Posn_V3,0 [2],WASH,$3,$2,$2
+112201,WprWash_R_Sw_Posn_V3,0 [2],CONSTANT,$3,$3,$3
+112205,RFFuncReq,0 [5],NO_BASIC_REQUEST,$1F,$0,$0
+112205,RFFuncReq,0 [5],LOCK_REQUEST,$1F,$1,$1
+112205,RFFuncReq,0 [5],RELOCK_REQUEST,$1F,$2,$2
+112205,RFFuncReq,0 [5],DRIVER_UNLOCK_REQUEST,$1F,$3,$3
+112205,RFFuncReq,0 [5],ALL_UNLOCK_REQUEST,$1F,$4,$4
+112205,RFFuncReq,0 [5],TRUNK_PLG_TOGGLE_REQUEST,$1F,$5,$5
+112205,RFFuncReq,0 [5],LEFT_SLIDER_TOGGLE_REQUEST,$1F,$6,$6
+112205,RFFuncReq,0 [5],RIGHT_SLIDER_TOGGLE_REQUEST,$1F,$7,$7
+112205,RFFuncReq,0 [5],FLIPPER_GLASS_REQUEST,$1F,$8,$8
+112205,RFFuncReq,0 [5],REMOTE_START_ON,$1F,$9,$9
+112205,RFFuncReq,0 [5],REMOTE_START_OFF,$1F,$A,$A
+112205,RFFuncReq,0 [5],GLOBAL_WINDOW_DOWN_REQUEST,$1F,$B,$B
+112205,RFFuncReq,0 [5],OPEN_CONVERTIBLE_TOP,$1F,$C,$C
+112205,RFFuncReq,0 [5],CLOSE_CONVERTIBLE_TOP,$1F,$D,$D
+112205,RFFuncReq,0 [5],PANIC_TOGGLE_REQUEST,$1F,$E,$E
+112205,RFFuncReq,0 [5],DEAD_LOCK_REQUEST,$1F,$F,$F
+112205,RFFuncReq,0 [5],GLOBAL_WINDOWS_UP_REQUEST,$1F,$10,$10
+112205,RFFuncReq,0 [5],HEADLIGHTS_OFF_DELAY,$1F,$11,$11
+112205,RFFuncReq,0 [5],SNA,$1F,$1F,$1F
+112213,GearEngaged,0 [4],Neutral,$F,$0,$0
+112213,GearEngaged,0 [4],ForwardGear_1,$F,$1,$1
+112213,GearEngaged,0 [4],ForwardGear_2,$F,$2,$2
+112213,GearEngaged,0 [4],ForwardGear_3,$F,$3,$3
+112213,GearEngaged,0 [4],ForwardGear_4,$F,$4,$4
+112213,GearEngaged,0 [4],ForwardGear_5,$F,$5,$5
+112213,GearEngaged,0 [4],ForwardGear_6,$F,$6,$6
+112213,GearEngaged,0 [4],ForwardGear_7,$F,$7,$7
+112213,GearEngaged,0 [4],ForwardGear_8,$F,$8,$8
+112213,GearEngaged,0 [4],ForwardGear_9,$F,$9,$9
+112213,GearEngaged,0 [4],Parking,$F,$D,$D
+112213,GearEngaged,0 [4],ReverseGear,$F,$E,$E
+112213,GearEngaged,0 [4],SNA,$F,$F,$F
+112217,Off/Active,0 [1],Off,$1,$0,$0
+112217,Off/Active,0 [1],Active,$1,$1,$1
+112221,IgnPosSts,0 [3],Initialization,$7,$0,$0
+112221,IgnPosSts,0 [3],IGN_LK,$7,$1,$1
+112221,IgnPosSts,0 [3],ACC,$7,$3,$3
+112221,IgnPosSts,0 [3],RUN,$7,$4,$4
+112221,IgnPosSts,0 [3],START,$7,$5,$5
+112221,IgnPosSts,0 [3],SNA,$7,$7,$7
+113369,Car_Shape_Configuration,1 [0],Invalid,$FF,$00,$00
+113369,Car_Shape_Configuration,1 [0],Sedan,$FF,$01,$01
+113369,Car_Shape_Configuration,1 [0],Station Wagon,$FF,$02,$02
+113369,Car_Shape_Configuration,1 [0],Cargo,$FF,$03,$03
+113369,Car_Shape_Configuration,1 [0],Combi,$FF,$04,$04
+113369,Car_Shape_Configuration,1 [0],Panorama,$FF,$05,$05
+113369,Car_Shape_Configuration,1 [0],Cabrio,$FF,$06,$06
+113369,Car_Shape_Configuration,1 [0],Hatch,$FF,$07,$07
+113369,Car_Shape_Configuration,1 [0],SUV,$FF,$08,$08
+113369,Car_Shape_Configuration,1 [0],CUV,$FF,$09,$09
+113369,Car_Shape_Configuration,1 [0],Truck,$FF,$0A,$0A
+113369,Car_Shape_Configuration,1 [0],Reserved,$FF,$0B,$FF
+113445,Contry_Code,1 [0],WORLD,$FF,$00,$00
+113445,Contry_Code,1 [0],AFGAHANISTAN,$FF,$01,$01
+113445,Contry_Code,1 [0],United States of America,$FF,$02,$02
+113445,Contry_Code,1 [0],ALGERIA,$FF,$03,$03
+113445,Contry_Code,1 [0],CANADA,$FF,$04,$04
+113445,Contry_Code,1 [0],UNITED KINGDOM,$FF,$05,$05
+113445,Contry_Code,1 [0],JAPAN,$FF,$06,$06
+113445,Contry_Code,1 [0],GERMANY,$FF,$07,$07
+113445,Contry_Code,1 [0],SWITZERLAND,$FF,$08,$08
+113445,Contry_Code,1 [0],MALAYSIA,$FF,$09,$09
+113445,Contry_Code,1 [0],AUSTRALIA,$FF,$0A,$0A
+113445,Contry_Code,1 [0],INDONESIA,$FF,$0B,$0B
+113445,Contry_Code,1 [0],ARUBA (Barbados),$FF,$0C,$0C
+113445,Contry_Code,1 [0],VENEZUELA,$FF,$0D,$0D
+113445,Contry_Code,1 [0],MEXICO,$FF,$0E,$0E
+113445,Contry_Code,1 [0],BRAZIL,$FF,$0F,$0F
+113445,Contry_Code,1 [0],CHINA MAINLAND,$FF,$10,$10
+113445,Contry_Code,1 [0],EGYPT,$FF,$11,$11
+113445,Contry_Code,1 [0],BAHRAIN,$FF,$12,$12
+113445,Contry_Code,1 [0],BARBADOS & ISLANDS,$FF,$13,$13
+113445,Contry_Code,1 [0],BELARUS (Ukraine),$FF,$14,$14
+113445,Contry_Code,1 [0],BELGIUM,$FF,$15,$15
+113445,Contry_Code,1 [0],BELIZE (Barbados),$FF,$16,$16
+113445,Contry_Code,1 [0],BENIN (Ivory Coast),$FF,$17,$17
+113445,Contry_Code,1 [0],BERMUDA (Barbados),$FF,$18,$18
+113445,Contry_Code,1 [0],BOLIVIA,$FF,$19,$19
+113445,Contry_Code,1 [0],BOSNIA-HERZEGOVINA (Serbia),$FF,$1A,$1A
+113445,Contry_Code,1 [0],BOTSWANA (South Africa),$FF,$1B,$1B
+113445,Contry_Code,1 [0],AZERBAIJAN,$FF,$1C,$1C
+113445,Contry_Code,1 [0],BRITISH INDIA OCEAN,$FF,$1D,$1D
+113445,Contry_Code,1 [0],BRITISH VIRGIN ISLANDS (Barbados),$FF,$1E,$1E
+113445,Contry_Code,1 [0],BRUNEI,$FF,$1F,$1F
+113445,Contry_Code,1 [0],BULGARIA,$FF,$20,$20
+113445,Contry_Code,1 [0],BURKINA FASO (Ivory Coast),$FF,$21,$21
+113445,Contry_Code,1 [0],BURMA,$FF,$22,$22
+113445,Contry_Code,1 [0],BURUNDI,$FF,$23,$23
+113445,Contry_Code,1 [0],BHUTAN,$FF,$24,$24
+113445,Contry_Code,1 [0],CAMBODIA/KAMPUCHEA,$FF,$25,$25
+113445,Contry_Code,1 [0],CAMEROON,$FF,$26,$26
+113445,Contry_Code,1 [0],AMERICAN SAMOA,$FF,$27,$27
+113445,Contry_Code,1 [0],CANARY ISLANDS,$FF,$28,$28
+113445,Contry_Code,1 [0],CAPE VERDE,$FF,$29,$29
+113445,Contry_Code,1 [0],CAYMAN ISLANDS,$FF,$2A,$2A
+113445,Contry_Code,1 [0],CENTRAL AFRICAN REPUBLIC,$FF,$2B,$2B
+113445,Contry_Code,1 [0],CHAD,$FF,$2C,$2C
+113445,Contry_Code,1 [0],CHILE,$FF,$2D,$2D
+113445,Contry_Code,1 [0],AZORES (Portugal),$FF,$2E,$2E
+113445,Contry_Code,1 [0],COLOMBIA,$FF,$2F,$2F
+113445,Contry_Code,1 [0],COMOROS,$FF,$30,$30
+113445,Contry_Code,1 [0],CONGO,$FF,$31,$31
+113445,Contry_Code,1 [0],COSTA RICA,$FF,$32,$32
+113445,Contry_Code,1 [0],CROATIA,$FF,$33,$33
+113445,Contry_Code,1 [0],CUBA,$FF,$34,$34
+113445,Contry_Code,1 [0],CUETA,$FF,$35,$35
+113445,Contry_Code,1 [0],CYPRUS,$FF,$36,$36
+113445,Contry_Code,1 [0],CZECH. REPUBLIC,$FF,$37,$37
+113445,Contry_Code,1 [0],DENMARK,$FF,$38,$38
+113445,Contry_Code,1 [0],DJIBOUTI,$FF,$39,$39
+113445,Contry_Code,1 [0],DOMINICA,$FF,$3A,$3A
+113445,Contry_Code,1 [0],DOMINICAN REPUBLIC,$FF,$3B,$3B
+113445,Contry_Code,1 [0],ECUADOR,$FF,$3C,$3C
+113445,Contry_Code,1 [0],BAHAMAS (Barbados),$FF,$3D,$3D
+113445,Contry_Code,1 [0],EL SALVADOR,$FF,$3E,$3E
+113445,Contry_Code,1 [0],EQUATORIAL GUINEA,$FF,$3F,$3F
+113445,Contry_Code,1 [0],ERITREA,$FF,$40,$40
+113445,Contry_Code,1 [0],ESTONIA,$FF,$41,$41
+113445,Contry_Code,1 [0],ETHOPIA,$FF,$42,$42
+113445,Contry_Code,1 [0],FAEROE ISLANDS,$FF,$43,$43
+113445,Contry_Code,1 [0],FAUKLAND ISLANDS,$FF,$44,$44
+113445,Contry_Code,1 [0],FIJI,$FF,$45,$45
+113445,Contry_Code,1 [0],FINLAND,$FF,$46,$46
+113445,Contry_Code,1 [0],FRANCE,$FF,$47,$47
+113445,Contry_Code,1 [0],FRENCH GUIANA,$FF,$48,$48
+113445,Contry_Code,1 [0],FRENCH POLYNESIA / TAHITI,$FF,$49,$49
+113445,Contry_Code,1 [0],GABON,$FF,$4A,$4A
+113445,Contry_Code,1 [0],GAMBIA,$FF,$4B,$4B
+113445,Contry_Code,1 [0],GEORGIA,$FF,$4C,$4C
+113445,Contry_Code,1 [0],ANGUILLA (Barbados),$FF,$4D,$4D
+113445,Contry_Code,1 [0],GHANA,$FF,$4E,$4E
+113445,Contry_Code,1 [0],GIBRALTAR,$FF,$4F,$4F
+113445,Contry_Code,1 [0],GREECE,$FF,$50,$50
+113445,Contry_Code,1 [0],GREENLAND,$FF,$51,$51
+113445,Contry_Code,1 [0],GRENADA,$FF,$52,$52
+113445,Contry_Code,1 [0],GUADELOUPE,$FF,$53,$53
+113445,Contry_Code,1 [0],GUAM,$FF,$54,$54
+113445,Contry_Code,1 [0],GUATEMALA,$FF,$55,$55
+113445,Contry_Code,1 [0],GUINEA,$FF,$56,$56
+113445,Contry_Code,1 [0],GUINEA - BISSAU,$FF,$57,$57
+113445,Contry_Code,1 [0],GUYANA,$FF,$58,$58
+113445,Contry_Code,1 [0],HAITI,$FF,$59,$59
+113445,Contry_Code,1 [0],HONDURAS,$FF,$5A,$5A
+113445,Contry_Code,1 [0],HONG KONG,$FF,$5B,$5B
+113445,Contry_Code,1 [0],HUNGARY,$FF,$5C,$5C
+113445,Contry_Code,1 [0],ICELAND,$FF,$5D,$5D
+113445,Contry_Code,1 [0],INDIA,$FF,$5E,$5E
+113445,Contry_Code,1 [0],ARMENIA,$FF,$5F,$5F
+113445,Contry_Code,1 [0],IRAN,$FF,$60,$60
+113445,Contry_Code,1 [0],IRAQ,$FF,$61,$61
+113445,Contry_Code,1 [0],IRELAND,$FF,$62,$62
+113445,Contry_Code,1 [0],ISRAEL,$FF,$63,$63
+113445,Contry_Code,1 [0],ITALY,$FF,$64,$64
+113445,Contry_Code,1 [0],IVORY COAST,$FF,$65,$65
+113445,Contry_Code,1 [0],JAMACIA,$FF,$66,$66
+113445,Contry_Code,1 [0],ANGOLA,$FF,$67,$67
+113445,Contry_Code,1 [0],JORDAN,$FF,$68,$68
+113445,Contry_Code,1 [0],KAZAKSTAN,$FF,$69,$69
+113445,Contry_Code,1 [0],KENYA (South Africa),$FF,$6A,$6A
+113445,Contry_Code,1 [0],KIRIBATI/GILBERT,$FF,$6B,$6B
+113445,Contry_Code,1 [0],KUWAIT,$FF,$6C,$6C
+113445,Contry_Code,1 [0],KYRGHYSTAN,$FF,$6D,$6D
+113445,Contry_Code,1 [0],LAOS,$FF,$6E,$6E
+113445,Contry_Code,1 [0],LATVIA,$FF,$6F,$6F
+113445,Contry_Code,1 [0],LEBANON,$FF,$70,$70
+113445,Contry_Code,1 [0],LESOTHO (South Africa),$FF,$71,$71
+113445,Contry_Code,1 [0],LIBERIA,$FF,$72,$72
+113445,Contry_Code,1 [0],LIBYA,$FF,$73,$73
+113445,Contry_Code,1 [0],LITHUANIA,$FF,$74,$74
+113445,Contry_Code,1 [0],MACAO,$FF,$75,$75
+113445,Contry_Code,1 [0],MALAGASY/MADASGAR,$FF,$76,$76
+113445,Contry_Code,1 [0],MALAWI (South Africa),$FF,$77,$77
+113445,Contry_Code,1 [0],ANTIGUA (Barbados),$FF,$78,$78
+113445,Contry_Code,1 [0],MALDIVES,$FF,$79,$79
+113445,Contry_Code,1 [0],MALI,$FF,$7A,$7A
+113445,Contry_Code,1 [0],MALTA & GOZO,$FF,$7B,$7B
+113445,Contry_Code,1 [0],MARSHALL ISLANDS,$FF,$7C,$7C
+113445,Contry_Code,1 [0],MARTINIQUE,$FF,$7D,$7D
+113445,Contry_Code,1 [0],MAURITANIA,$FF,$7E,$7E
+113445,Contry_Code,1 [0],MAURITIUS (South Africa),$FF,$7F,$7F
+113445,Contry_Code,1 [0],MAYOTTE,$FF,$80,$80
+113445,Contry_Code,1 [0],AUSTRIA,$FF,$81,$81
+113445,Contry_Code,1 [0],MICRONESIA,$FF,$82,$82
+113445,Contry_Code,1 [0],MOLDOVA,$FF,$84,$84
+113445,Contry_Code,1 [0],MONACO,$FF,$85,$85
+113445,Contry_Code,1 [0],MONGOLIA,$FF,$86,$86
+113445,Contry_Code,1 [0],MOROCCO,$FF,$87,$87
+113445,Contry_Code,1 [0],MOZAMBIQUE (South Africa),$FF,$88,$88
+113445,Contry_Code,1 [0],NAMBIA (South Africa),$FF,$89,$89
+113445,Contry_Code,1 [0],NAURU,$FF,$8A,$8A
+113445,Contry_Code,1 [0],NEPAL,$FF,$8B,$8B
+113445,Contry_Code,1 [0],NETHERLANDS,$FF,$8C,$8C
+113445,Contry_Code,1 [0],NETHERLANDS ANTILLES/CURACOA,$FF,$8D,$8D
+113445,Contry_Code,1 [0],NEW CALEDONIA,$FF,$8E,$8E
+113445,Contry_Code,1 [0],NEW ZEALAND,$FF,$8F,$8F
+113445,Contry_Code,1 [0],NICARAGUA,$FF,$90,$90
+113445,Contry_Code,1 [0],NIGER,$FF,$91,$91
+113445,Contry_Code,1 [0],NIGERIA,$FF,$92,$92
+113445,Contry_Code,1 [0],NORTH KOREA,$FF,$93,$93
+113445,Contry_Code,1 [0],NORWAY,$FF,$94,$94
+113445,Contry_Code,1 [0],OMAN,$FF,$95,$95
+113445,Contry_Code,1 [0],PAKISTAN,$FF,$96,$96
+113445,Contry_Code,1 [0],PANAMA,$FF,$97,$97
+113445,Contry_Code,1 [0],PAPUA NEW GUINEA,$FF,$98,$98
+113445,Contry_Code,1 [0],PARAGUAY,$FF,$99,$99
+113445,Contry_Code,1 [0],PERU,$FF,$9A,$9A
+113445,Contry_Code,1 [0],PHILIPPINES,$FF,$9B,$9B
+113445,Contry_Code,1 [0],PITCAIRN ISLANDS,$FF,$9C,$9C
+113445,Contry_Code,1 [0],POLAND,$FF,$9D,$9D
+113445,Contry_Code,1 [0],PORTUGAL,$FF,$9E,$9E
+113445,Contry_Code,1 [0],PUERTO RICO,$FF,$9F,$9F
+113445,Contry_Code,1 [0],QATAR,$FF,$A0,$A0
+113445,Contry_Code,1 [0],ROMANIA,$FF,$A1,$A1
+113445,Contry_Code,1 [0],RUSSIA,$FF,$A2,$A2
+113445,Contry_Code,1 [0],RWANDA,$FF,$A3,$A3
+113445,Contry_Code,1 [0],SAO TOME,$FF,$A4,$A4
+113445,Contry_Code,1 [0],SAUDI ARABIA,$FF,$A5,$A5
+113445,Contry_Code,1 [0],SENEGAL,$FF,$A6,$A6
+113445,Contry_Code,1 [0],SERBIA,$FF,$A7,$A7
+113445,Contry_Code,1 [0],SEYCHELLES,$FF,$A8,$A8
+113445,Contry_Code,1 [0],SIERRA LEONE,$FF,$A9,$A9
+113445,Contry_Code,1 [0],SINGAPORE,$FF,$AA,$AA
+113445,Contry_Code,1 [0],SLOVAKIA,$FF,$AB,$AB
+113445,Contry_Code,1 [0],SLOVENIA,$FF,$AC,$AC
+113445,Contry_Code,1 [0],SOLOMAN ISLANDS,$FF,$AD,$AD
+113445,Contry_Code,1 [0],SOMALIA,$FF,$AE,$AE
+113445,Contry_Code,1 [0],SOUTH AFRICA,$FF,$AF,$AF
+113445,Contry_Code,1 [0],SOUTH KOREA,$FF,$B0,$B0
+113445,Contry_Code,1 [0],SPAIN,$FF,$B1,$B1
+113445,Contry_Code,1 [0],SRI LANKA,$FF,$B2,$B2
+113445,Contry_Code,1 [0],ST. KITTS AND NEVIS,$FF,$B3,$B3
+113445,Contry_Code,1 [0],ST. LUCIA,$FF,$B4,$B4
+113445,Contry_Code,1 [0],ST. PIERRE & MIQUELON,$FF,$B5,$B5
+113445,Contry_Code,1 [0],ST. THOMAS & U.S. VIRGIN ISLANDS,$FF,$B6,$B6
+113445,Contry_Code,1 [0],ST. VINCENT,$FF,$B7,$B7
+113445,Contry_Code,1 [0],SUDAN,$FF,$B8,$B8
+113445,Contry_Code,1 [0],SURINAME,$FF,$B9,$B9
+113445,Contry_Code,1 [0],SWAZILAND,$FF,$BA,$BA
+113445,Contry_Code,1 [0],SWEDEN,$FF,$BB,$BB
+113445,Contry_Code,1 [0],ANTARCTICA,$FF,$BC,$BC
+113445,Contry_Code,1 [0],SYRIA,$FF,$BD,$BD
+113445,Contry_Code,1 [0],TAIWAN,$FF,$BE,$BE
+113445,Contry_Code,1 [0],TAJIKISTAN,$FF,$BF,$BF
+113445,Contry_Code,1 [0],TANZANIA (South Africa),$FF,$C0,$C0
+113445,Contry_Code,1 [0],THAILAND,$FF,$C1,$C1
+113445,Contry_Code,1 [0],TOGO,$FF,$C2,$C2
+113445,Contry_Code,1 [0],TONGA,$FF,$C3,$C3
+113445,Contry_Code,1 [0],TRINIDAD & TOBAGO,$FF,$C4,$C4
+113445,Contry_Code,1 [0],TUNISIA,$FF,$C5,$C5
+113445,Contry_Code,1 [0],TURKEY,$FF,$C6,$C6
+113445,Contry_Code,1 [0],TURKMENISTAN,$FF,$C7,$C7
+113445,Contry_Code,1 [0],TURKS & CAICAO ISLAND,$FF,$C8,$C8
+113445,Contry_Code,1 [0],TUVALU,$FF,$C9,$C9
+113445,Contry_Code,1 [0],UGANDA (South Africa),$FF,$CA,$CA
+113445,Contry_Code,1 [0],UKRAINE,$FF,$CB,$CB
+113445,Contry_Code,1 [0],UNITED ARAB EMIRATES,$FF,$CC,$CC
+113445,Contry_Code,1 [0],ANDORRA (Spain),$FF,$CD,$CD
+113445,Contry_Code,1 [0],ALBANIA,$FF,$CE,$CE
+113445,Contry_Code,1 [0],URUGUAY,$FF,$CF,$CF
+113445,Contry_Code,1 [0],UZBEKISTAN,$FF,$D0,$D0
+113445,Contry_Code,1 [0],VANUATU,$FF,$D1,$D1
+113445,Contry_Code,1 [0],VATICAN CITY,$FF,$D2,$D2
+113445,Contry_Code,1 [0],ARGENTINA,$FF,$D3,$D3
+113445,Contry_Code,1 [0],VIETNAM,$FF,$D4,$D4
+113445,Contry_Code,1 [0],WALLIS & FUTUNA,$FF,$D5,$D5
+113445,Contry_Code,1 [0],WESTERN SAMOA,$FF,$D6,$D6
+113445,Contry_Code,1 [0],YEMEN,$FF,$D7,$D7
+113445,Contry_Code,1 [0],YUGOSLAVIA,$FF,$D8,$D8
+113445,Contry_Code,1 [0],ZAIRE,$FF,$D9,$D9
+113445,Contry_Code,1 [0],ZAMBIA (South Africa),$FF,$DA,$DA
+113445,Contry_Code,1 [0],ZIMBABWE (South Africa),$FF,$DB,$DB
+113445,Contry_Code,1 [0],LUXEMBOURG,$FF,$DC,$DC
+113445,Contry_Code,1 [0],REUNION,$FF,$DD,$DD
+113445,Contry_Code,1 [0],LIECHTENSTEIN,$FF,$DE,$DE
+113445,Contry_Code,1 [0],MACEDONIA,$FF,$DF,$DF
+113445,Contry_Code,1 [0],MONTENEGRO,$FF,$E0,$E0
+113445,Contry_Code,1 [0],MADAGASCAR,$FF,$E1,$E1
+113445,Contry_Code,1 [0],SOUTH SUDAN,$FF,$E2,$E2
+113445,Contry_Code,1 [0],Reserved,$FF,$E3,$FF
+114950,Dimmer Switch States (CS),1 [0],Off,$FF,$00,$00
+114950,Dimmer Switch States (CS),1 [0],Dome Defeat,$FF,$01,$01
+114950,Dimmer Switch States (CS),1 [0],1,$FF,$02,$02
+114950,Dimmer Switch States (CS),1 [0],2,$FF,$03,$03
+114950,Dimmer Switch States (CS),1 [0],3,$FF,$04,$04
+114950,Dimmer Switch States (CS),1 [0],4,$FF,$05,$05
+114950,Dimmer Switch States (CS),1 [0],5,$FF,$06,$06
+114950,Dimmer Switch States (CS),1 [0],6,$FF,$07,$07
+114950,Dimmer Switch States (CS),1 [0],Parade Mode,$FF,$08,$08
+114950,Dimmer Switch States (CS),1 [0],Dome On,$FF,$09,$09
+114950,Dimmer Switch States (CS),1 [0],Cargo Lamp,$FF,$0A,$0A
+114950,Dimmer Switch States (CS),1 [0],Open Circuit,$FF,$11,$11
+114950,Dimmer Switch States (CS),1 [0],Short Circuit,$FF,$22,$22
+114950,Dimmer Switch States (CS),1 [0],SNA / Not Programmed,$FF,$FF,$FF
+114954,Headlamp Switch Mode,1 [0],Off,$FF,$00,$00
+114954,Headlamp Switch Mode,1 [0],Parklamps,$FF,$01,$01
+114954,Headlamp Switch Mode,1 [0],Headlamps,$FF,$02,$02
+114954,Headlamp Switch Mode,1 [0],Auto,$FF,$03,$03
+114954,Headlamp Switch Mode,1 [0],Headlamps Default,$FF,$04,$04
+114954,Headlamp Switch Mode,1 [0],SNA,$FF,$05,$05
+114954,Headlamp Switch Mode,1 [0],Open Circuit,$FF,$06,$06
+114954,Headlamp Switch Mode,1 [0],Short Circuit,$FF,$07,$07
+117478,__SupplierList_00103_c1_TC117402,2 [0],Becker,$FFFF,$0001,$0001
+117478,__SupplierList_00103_c1_TC117402,2 [0],Blaupunkt,$FFFF,$0002,$0002
+117478,__SupplierList_00103_c1_TC117402,2 [0],Bosch,$FFFF,$0003,$0003
+117478,__SupplierList_00103_c1_TC117402,2 [0],MB / DCS,$FFFF,$0004,$0004
+117478,__SupplierList_00103_c1_TC117402,2 [0],HuF,$FFFF,$0005,$0005
+117478,__SupplierList_00103_c1_TC117402,2 [0],Kammerer,$FFFF,$0006,$0006
+117478,__SupplierList_00103_c1_TC117402,2 [0],Kostal,$FFFF,$0007,$0007
+117478,__SupplierList_00103_c1_TC117402,2 [0],Siemens,$FFFF,$0008,$0008
+117478,__SupplierList_00103_c1_TC117402,2 [0],Stribel,$FFFF,$0009,$0009
+117478,__SupplierList_00103_c1_TC117402,2 [0],MicroHeat,$FFFF,$000A,$000A
+117478,__SupplierList_00103_c1_TC117402,2 [0],JATCO,$FFFF,$000B,$000B
+117478,__SupplierList_00103_c1_TC117402,2 [0],Cummins,$FFFF,$000C,$000C
+117478,__SupplierList_00103_c1_TC117402,2 [0],ZF Lenksysteme,$FFFF,$000D,$000D
+117478,__SupplierList_00103_c1_TC117402,2 [0],SWF,$FFFF,$0010,$0010
+117478,__SupplierList_00103_c1_TC117402,2 [0],VDO,$FFFF,$0011,$0011
+117478,__SupplierList_00103_c1_TC117402,2 [0],Webasto,$FFFF,$0012,$0012
+117478,__SupplierList_00103_c1_TC117402,2 [0],Dornier,$FFFF,$0013,$0013
+117478,__SupplierList_00103_c1_TC117402,2 [0],TEG,$FFFF,$0014,$0014
+117478,__SupplierList_00103_c1_TC117402,2 [0],Hella,$FFFF,$0015,$0015
+117478,__SupplierList_00103_c1_TC117402,2 [0],Lucas,$FFFF,$0016,$0016
+117478,__SupplierList_00103_c1_TC117402,2 [0],GKR,$FFFF,$0017,$0017
+117478,__SupplierList_00103_c1_TC117402,2 [0],MBB,$FFFF,$0018,$0018
+117478,__SupplierList_00103_c1_TC117402,2 [0],Motometer,$FFFF,$0019,$0019
+117478,__SupplierList_00103_c1_TC117402,2 [0],Borg,$FFFF,$0020,$0020
+117478,__SupplierList_00103_c1_TC117402,2 [0],Temic,$FFFF,$0021,$0021
+117478,__SupplierList_00103_c1_TC117402,2 [0],Teves,$FFFF,$0022,$0022
+117478,__SupplierList_00103_c1_TC117402,2 [0],BorgWarner,$FFFF,$0023,$0023
+117478,__SupplierList_00103_c1_TC117402,2 [0],MED S.P.A,$FFFF,$0024,$0024
+117478,__SupplierList_00103_c1_TC117402,2 [0],DENSO,$FFFF,$0025,$0025
+117478,__SupplierList_00103_c1_TC117402,2 [0],ZF,$FFFF,$0026,$0026
+117478,__SupplierList_00103_c1_TC117402,2 [0],TRW,$FFFF,$0027,$0027
+117478,__SupplierList_00103_c1_TC117402,2 [0],Dunlop,$FFFF,$0028,$0028
+117478,__SupplierList_00103_c1_TC117402,2 [0],LUK,$FFFF,$0029,$0029
+117478,__SupplierList_00103_c1_TC117402,2 [0],Reserved,$FFFF,$002A,$002A
+117478,__SupplierList_00103_c1_TC117402,2 [0],Freightliner,$FFFF,$002B,$002B
+117478,__SupplierList_00103_c1_TC117402,2 [0],TAKATA-PETRI,$FFFF,$002C,$002C
+117478,__SupplierList_00103_c1_TC117402,2 [0],Haldex,$FFFF,$002D,$002D
+117478,__SupplierList_00103_c1_TC117402,2 [0],Hirschmann,$FFFF,$002E,$002E
+117478,__SupplierList_00103_c1_TC117402,2 [0],Reserved,$FFFF,$002F,$002F
+117478,__SupplierList_00103_c1_TC117402,2 [0],Magneti Marelli,$FFFF,$0030,$0030
+117478,__SupplierList_00103_c1_TC117402,2 [0],DODUCO,$FFFF,$0031,$0031
+117478,__SupplierList_00103_c1_TC117402,2 [0],Alpine,$FFFF,$0032,$0032
+117478,__SupplierList_00103_c1_TC117402,2 [0],AMC (AEG Mobile Com.),$FFFF,$0033,$0033
+117478,__SupplierList_00103_c1_TC117402,2 [0],Bose,$FFFF,$0034,$0034
+117478,__SupplierList_00103_c1_TC117402,2 [0],Dasa,$FFFF,$0035,$0035
+117478,__SupplierList_00103_c1_TC117402,2 [0],Motorola,$FFFF,$0036,$0036
+117478,__SupplierList_00103_c1_TC117402,2 [0],Nokia,$FFFF,$0037,$0037
+117478,__SupplierList_00103_c1_TC117402,2 [0],Panasonic,$FFFF,$0038,$0038
+117478,__SupplierList_00103_c1_TC117402,2 [0],APAG,$FFFF,$0039,$0039
+117478,__SupplierList_00103_c1_TC117402,2 [0],Rialtosoft,$FFFF,$003A,$003A
+117478,__SupplierList_00103_c1_TC117402,2 [0],Applicom,$FFFF,$003B,$003B
+117478,__SupplierList_00103_c1_TC117402,2 [0],Conti Temic,$FFFF,$003C,$003C
+117478,__SupplierList_00103_c1_TC117402,2 [0],Cherry,$FFFF,$003D,$003D
+117478,__SupplierList_00103_c1_TC117402,2 [0],TI Automotive,$FFFF,$003E,$003E
+117478,__SupplierList_00103_c1_TC117402,2 [0],Kongsberg Automotive,$FFFF,$003F,$003F
+117478,__SupplierList_00103_c1_TC117402,2 [0],Delphi,$FFFF,$0040,$0040
+117478,__SupplierList_00103_c1_TC117402,2 [0],Alfmeier,$FFFF,$0041,$0041
+117478,__SupplierList_00103_c1_TC117402,2 [0],Sidler,$FFFF,$0042,$0042
+117478,__SupplierList_00103_c1_TC117402,2 [0],Marquardt,$FFFF,$0043,$0043
+117478,__SupplierList_00103_c1_TC117402,2 [0],Wehrle,$FFFF,$0044,$0044
+117478,__SupplierList_00103_c1_TC117402,2 [0],megamos,$FFFF,$0045,$0045
+117478,__SupplierList_00103_c1_TC117402,2 [0],ADC,$FFFF,$0046,$0046
+117478,__SupplierList_00103_c1_TC117402,2 [0],BERU,$FFFF,$0047,$0047
+117478,__SupplierList_00103_c1_TC117402,2 [0],Valeo,$FFFF,$0048,$0048
+117478,__SupplierList_00103_c1_TC117402,2 [0],Magna,$FFFF,$0049,$0049
+117478,__SupplierList_00103_c1_TC117402,2 [0],Allison,$FFFF,$004A,$004A
+117478,__SupplierList_00103_c1_TC117402,2 [0],Isringhausen,$FFFF,$004B,$004B
+117478,__SupplierList_00103_c1_TC117402,2 [0],Grammer,$FFFF,$004C,$004C
+117478,__SupplierList_00103_c1_TC117402,2 [0],Funkwerk Dabendorf,$FFFF,$004D,$004D
+117478,__SupplierList_00103_c1_TC117402,2 [0],Hella-Behr,$FFFF,$004E,$004E
+117478,__SupplierList_00103_c1_TC117402,2 [0],Pollak,$FFFF,$004F,$004F
+117478,__SupplierList_00103_c1_TC117402,2 [0],AKG,$FFFF,$0050,$0050
+117478,__SupplierList_00103_c1_TC117402,2 [0],Automotive Lighting,$FFFF,$0051,$0051
+117478,__SupplierList_00103_c1_TC117402,2 [0],TAG,$FFFF,$0052,$0052
+117478,__SupplierList_00103_c1_TC117402,2 [0],UNITED PARTS,$FFFF,$0053,$0053
+117478,__SupplierList_00103_c1_TC117402,2 [0],catem,$FFFF,$0054,$0054
+117478,__SupplierList_00103_c1_TC117402,2 [0],Alge,$FFFF,$0055,$0055
+117478,__SupplierList_00103_c1_TC117402,2 [0],Pierburg,$FFFF,$0056,$0056
+117478,__SupplierList_00103_c1_TC117402,2 [0],Brusa,$FFFF,$0057,$0057
+117478,__SupplierList_00103_c1_TC117402,2 [0],Ecostar,$FFFF,$0058,$0058
+117478,__SupplierList_00103_c1_TC117402,2 [0],Xcellsis,$FFFF,$0059,$0059
+117478,__SupplierList_00103_c1_TC117402,2 [0],Wabco Automotive,$FFFF,$005A,$005A
+117478,__SupplierList_00103_c1_TC117402,2 [0],Voith,$FFFF,$005B,$005B
+117478,__SupplierList_00103_c1_TC117402,2 [0],Knorr,$FFFF,$005C,$005C
+117478,__SupplierList_00103_c1_TC117402,2 [0],TVI,$FFFF,$005D,$005D
+117478,__SupplierList_00103_c1_TC117402,2 [0],Stoneridge,$FFFF,$005E,$005E
+117478,__SupplierList_00103_c1_TC117402,2 [0],Telma,$FFFF,$005F,$005F
+117478,__SupplierList_00103_c1_TC117402,2 [0],STW,$FFFF,$0060,$0060
+117478,__SupplierList_00103_c1_TC117402,2 [0],Koyo,$FFFF,$0061,$0061
+117478,__SupplierList_00103_c1_TC117402,2 [0],Eberspächer,$FFFF,$0062,$0062
+117478,__SupplierList_00103_c1_TC117402,2 [0],ADVICS,$FFFF,$0063,$0063
+117478,__SupplierList_00103_c1_TC117402,2 [0],OMRON,$FFFF,$0064,$0064
+117478,__SupplierList_00103_c1_TC117402,2 [0],Mitsubishi Heavy Industry,$FFFF,$0065,$0065
+117478,__SupplierList_00103_c1_TC117402,2 [0],Methode,$FFFF,$0066,$0066
+117478,__SupplierList_00103_c1_TC117402,2 [0],UNISIAJECS,$FFFF,$0067,$0067
+117478,__SupplierList_00103_c1_TC117402,2 [0],UNISIA JKC Steering Systems,$FFFF,$0068,$0068
+117478,__SupplierList_00103_c1_TC117402,2 [0],AISIN,$FFFF,$0069,$0069
+117478,__SupplierList_00103_c1_TC117402,2 [0],Zexel Valeo,$FFFF,$006A,$006A
+117478,__SupplierList_00103_c1_TC117402,2 [0],Schrader,$FFFF,$006B,$006B
+117478,__SupplierList_00103_c1_TC117402,2 [0],Ballard,$FFFF,$006C,$006C
+117478,__SupplierList_00103_c1_TC117402,2 [0],Alcoa Fujikura,$FFFF,$006D,$006D
+117478,__SupplierList_00103_c1_TC117402,2 [0],Transtron,$FFFF,$006E,$006E
+117478,__SupplierList_00103_c1_TC117402,2 [0],Iteris,$FFFF,$006F,$006F
+117478,__SupplierList_00103_c1_TC117402,2 [0],SFT,$FFFF,$0070,$0070
+117478,__SupplierList_00103_c1_TC117402,2 [0],Kieckert AG,$FFFF,$0071,$0071
+117478,__SupplierList_00103_c1_TC117402,2 [0],Behr,$FFFF,$0072,$0072
+117478,__SupplierList_00103_c1_TC117402,2 [0],MB Lenkungen,$FFFF,$0073,$0073
+117478,__SupplierList_00103_c1_TC117402,2 [0],Peiker,$FFFF,$0075,$0075
+117478,__SupplierList_00103_c1_TC117402,2 [0],Petri,$FFFF,$0076,$0076
+117478,__SupplierList_00103_c1_TC117402,2 [0],Autoliv,$FFFF,$0077,$0077
+117478,__SupplierList_00103_c1_TC117402,2 [0],Thien Electronic,$FFFF,$0078,$0078
+117478,__SupplierList_00103_c1_TC117402,2 [0],Siemens VDO,$FFFF,$0079,$0079
+117478,__SupplierList_00103_c1_TC117402,2 [0],Dornier Consulting GmbH,$FFFF,$007A,$007A
+117478,__SupplierList_00103_c1_TC117402,2 [0],Alps,$FFFF,$007B,$007B
+117478,__SupplierList_00103_c1_TC117402,2 [0],PREH,$FFFF,$007C,$007C
+117478,__SupplierList_00103_c1_TC117402,2 [0],Hitachi Unisia,$FFFF,$007D,$007D
+117478,__SupplierList_00103_c1_TC117402,2 [0],Hitachi,$FFFF,$007E,$007E
+117478,__SupplierList_00103_c1_TC117402,2 [0],Reserved,$FFFF,$007F,$007F
+117478,__SupplierList_00103_c1_TC117402,2 [0],Huntsville,$FFFF,$0080,$0080
+117478,__SupplierList_00103_c1_TC117402,2 [0],Yazaki,$FFFF,$0081,$0081
+117478,__SupplierList_00103_c1_TC117402,2 [0],Lear,$FFFF,$0082,$0082
+117478,__SupplierList_00103_c1_TC117402,2 [0],Johnson Controls,$FFFF,$0083,$0083
+117478,__SupplierList_00103_c1_TC117402,2 [0],Harman,$FFFF,$0084,$0084
+117478,__SupplierList_00103_c1_TC117402,2 [0],Mitsubishi Electric,$FFFF,$0085,$0085
+117478,__SupplierList_00103_c1_TC117402,2 [0],Tokico USA Inc.,$FFFF,$0086,$0086
+117478,__SupplierList_00103_c1_TC117402,2 [0],Nippon Seiki (NS Intl),$FFFF,$0087,$0087
+117478,__SupplierList_00103_c1_TC117402,2 [0],Inalfa,$FFFF,$0088,$0088
+117478,__SupplierList_00103_c1_TC117402,2 [0],Nippon Seiki ( UK ),$FFFF,$0089,$0089
+117478,__SupplierList_00103_c1_TC117402,2 [0],GHSP,$FFFF,$008A,$008A
+117478,__SupplierList_00103_c1_TC117402,2 [0],Vector,$FFFF,$008B,$008B
+117478,__SupplierList_00103_c1_TC117402,2 [0],Gentex,$FFFF,$008C,$008C
+117478,__SupplierList_00103_c1_TC117402,2 [0],Visteon,$FFFF,$008D,$008D
+117478,__SupplierList_00103_c1_TC117402,2 [0],Tochigi Fuji,$FFFF,$008E,$008E
+117478,__SupplierList_00103_c1_TC117402,2 [0],DCA,$FFFF,$008F,$008F
+117478,__SupplierList_00103_c1_TC117402,2 [0],May and Scofield,$FFFF,$0090,$0090
+117478,__SupplierList_00103_c1_TC117402,2 [0],Reserved,$FFFF,$0091,$0091
+117478,__SupplierList_00103_c1_TC117402,2 [0],AISIN AW,$FFFF,$0092,$0092
+117478,__SupplierList_00103_c1_TC117402,2 [0],TOYODA MACHINE WORKS,$FFFF,$0093,$0093
+117478,__SupplierList_00103_c1_TC117402,2 [0],Solectron-Invotronics,$FFFF,$0094,$0094
+117478,__SupplierList_00103_c1_TC117402,2 [0],Kicker,$FFFF,$0095,$0095
+117478,__SupplierList_00103_c1_TC117402,2 [0],American Axle Company,$FFFF,$0096,$0096
+117478,__SupplierList_00103_c1_TC117402,2 [0],GETRAG,$FFFF,$0097,$0097
+117478,__SupplierList_00103_c1_TC117402,2 [0],Promate,$FFFF,$0098,$0098
+117478,__SupplierList_00103_c1_TC117402,2 [0],ArvinMeritor,$FFFF,$0099,$0099
+117478,__SupplierList_00103_c1_TC117402,2 [0],Autometer,$FFFF,$009A,$009A
+117478,__SupplierList_00103_c1_TC117402,2 [0],Valeo Sylvania,$FFFF,$009B,$009B
+117478,__SupplierList_00103_c1_TC117402,2 [0],Cobasys,$FFFF,$009C,$009C
+117478,__SupplierList_00103_c1_TC117402,2 [0],FUSO,$FFFF,$00A2,$00A2
+117478,__SupplierList_00103_c1_TC117402,2 [0],M/A-COM,$FFFF,$00B0,$00B0
+117478,__SupplierList_00103_c1_TC117402,2 [0],TBK (Tokai Bussan Corp),$FFFF,$00B1,$00B1
+117478,__SupplierList_00103_c1_TC117402,2 [0],DDC,$FFFF,$00B2,$00B2
+117478,__SupplierList_00103_c1_TC117402,2 [0],3SOFT,$FFFF,$00B3,$00B3
+117478,__SupplierList_00103_c1_TC117402,2 [0],MB-Tech,$FFFF,$00B4,$00B4
+117478,__SupplierList_00103_c1_TC117402,2 [0],E-T-A,$FFFF,$00B5,$00B5
+117478,__SupplierList_00103_c1_TC117402,2 [0],Ssangyong,$FFFF,$00B6,$00B6
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - IBOX,$FFFF,$00B7,$00B7
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - Production Line,$FFFF,$00B8,$00B8
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - EDT2,$FFFF,$00B9,$00B9
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - Unknown,$FFFF,$00BA,$00BA
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - StarSCAN,$FFFF,$00BB,$00BB
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - StarMOBILE,$FFFF,$00BC,$00BC
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - Vector HW,$FFFF,$00BD,$00BD
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - MPVCI,$FFFF,$00BE,$00BE
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - J2534 Blue Streak,$FFFF,$00BF,$00BF
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - J2534 Actia,$FFFF,$00C0,$00C0
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - J2534 DrewTech,$FFFF,$00C1,$00C1
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - J2534 Other,$FFFF,$00C2,$00C2
+117478,__SupplierList_00103_c1_TC117402,2 [0],BHTC,$FFFF,$00C3,$00C3
+117478,__SupplierList_00103_c1_TC117402,2 [0],HUGHES,$FFFF,$00C4,$00C4
+117478,__SupplierList_00103_c1_TC117402,2 [0],KDAC,$FFFF,$00C5,$00C5
+117478,__SupplierList_00103_c1_TC117402,2 [0],Continental,$FFFF,$00C6,$00C6
+117478,__SupplierList_00103_c1_TC117402,2 [0],Gigatronik,$FFFF,$00C7,$00C7
+117478,__SupplierList_00103_c1_TC117402,2 [0],Chrysler - Onboard Flash Tool,$FFFF,$00C8,$00C8
+117478,__SupplierList_00103_c1_TC117402,2 [0],Mobis,$FFFF,$00C9,$00C9
+117478,__SupplierList_00103_c1_TC117402,2 [0],Flextronics,$FFFF,$00CA,$00CA
+117478,__SupplierList_00103_c1_TC117402,2 [0],JTEKT,$FFFF,$00CB,$00CB
+117478,__SupplierList_00103_c1_TC117402,2 [0],Nartron,$FFFF,$00CC,$00CC
+117478,__SupplierList_00103_c1_TC117402,2 [0],Whetron Electronics,$FFFF,$00CD,$00CD
+117478,__SupplierList_00103_c1_TC117402,2 [0],PI-Shurlok,$FFFF,$00CE,$00CE
+117478,__SupplierList_00103_c1_TC117402,2 [0],BrightStar,$FFFF,$00CF,$00CF
+117478,__SupplierList_00103_c1_TC117402,2 [0],Electrovaya,$FFFF,$00D0,$00D0
+117478,__SupplierList_00103_c1_TC117402,2 [0],Eetrex,$FFFF,$00D1,$00D1
+117478,__SupplierList_00103_c1_TC117402,2 [0],Nexteer,$FFFF,$00D2,$00D2
+117478,__SupplierList_00103_c1_TC117402,2 [0],Inergy,$FFFF,$00D3,$00D3
+117478,__SupplierList_00103_c1_TC117402,2 [0],Kuster,$FFFF,$00D4,$00D4
+117478,__SupplierList_00103_c1_TC117402,2 [0],MHICC - Mitsubishi Heavy Industries Climate Control,$FFFF,$00D5,$00D5
+117478,__SupplierList_00103_c1_TC117402,2 [0],Delta Electronics,$FFFF,$00D6,$00D6
+117478,__SupplierList_00103_c1_TC117402,2 [0],Hyundai PowerTech (HPT) ,$FFFF,$00D7,$00D7
+117478,__SupplierList_00103_c1_TC117402,2 [0],Dura Automotive Systems,$FFFF,$00D8,$00D8
+117478,__SupplierList_00103_c1_TC117402,2 [0],TRAMA,$FFFF,$00D9,$00D9
+117478,__SupplierList_00103_c1_TC117402,2 [0],Mayco,$FFFF,$00DA,$00DA
+117478,__SupplierList_00103_c1_TC117402,2 [0],Beijing West Industries,$FFFF,$00DB,$00DB
+117478,__SupplierList_00103_c1_TC117402,2 [0],Daesung,$FFFF,$00DC,$00DC
+117478,__SupplierList_00103_c1_TC117402,2 [0],LG-CPI,$FFFF,$00DD,$00DD
+117478,__SupplierList_00103_c1_TC117402,2 [0],Parrot,$FFFF,$00DE,$00DE
+117478,__SupplierList_00103_c1_TC117402,2 [0],Strattec,$FFFF,$00DF,$00DF
+117478,__SupplierList_00103_c1_TC117402,2 [0],Maserati,$FFFF,$00E0,$00E0
+117478,__SupplierList_00103_c1_TC117402,2 [0],AVL,$FFFF,$00E1,$00E1
+117478,__SupplierList_00103_c1_TC117402,2 [0],China Automotive Systems Inc,$FFFF,$00E2,$00E2
+117478,__SupplierList_00103_c1_TC117402,2 [0],Brose,$FFFF,$00E3,$00E3
+117478,__SupplierList_00103_c1_TC117402,2 [0],SK Continental E-Motion,$FFFF,$00E4,$00E4
+117478,__SupplierList_00103_c1_TC117402,2 [0],Bitron,$FFFF,$00E5,$00E5
+117478,__SupplierList_00103_c1_TC117402,2 [0],GKN,$FFFF,$00E6,$00E6
+117478,__SupplierList_00103_c1_TC117402,2 [0],DGE,$FFFF,$00E7,$00E7
+117478,__SupplierList_00103_c1_TC117402,2 [0],IEE Sensing,$FFFF,$00E8,$00E8
+117478,__SupplierList_00103_c1_TC117402,2 [0],Samsung SDI Battery Systems,$FFFF,$00E9,$00E9
+117478,__SupplierList_00103_c1_TC117402,2 [0],FCA,$FFFF,$00EA,$00EA
+117478,__SupplierList_00103_c1_TC117402,2 [0],Hutchinson,$FFFF,$00EB,$00EB
+117478,__SupplierList_00103_c1_TC117402,2 [0],Google,$FFFF,$00EC,$00EC
+117478,__SupplierList_00103_c1_TC117402,2 [0],Mobileye,$FFFF,$00ED,$00ED
+117478,__SupplierList_00103_c1_TC117402,2 [0],CATL,$FFFF,$00EE,$00EE
+117478,__SupplierList_00103_c1_TC117402,2 [0],HALLA,$FFFF,$00EF,$00EF
+117478,__SupplierList_00103_c1_TC117402,2 [0],LG-E,$FFFF,$00F0,$00F0
+117478,__SupplierList_00103_c1_TC117402,2 [0],Veoneer,$FFFF,$00F1,$00F1
+117478,__SupplierList_00103_c1_TC117402,2 [0],ED,$FFFF,$00F2,$00F2
+117478,__SupplierList_00103_c1_TC117402,2 [0],Earth Electronic,$FFFF,$00F3,$00F3
+117478,__SupplierList_00103_c1_TC117402,2 [0],Aptiv,$FFFF,$00F4,$00F4
+117478,__SupplierList_00103_c1_TC117402,2 [0],Stabilus,$FFFF,$00F5,$00F5
+117478,__SupplierList_00103_c1_TC117402,2 [0],erae,$FFFF,$00F6,$00F6
+117478,__SupplierList_00103_c1_TC117402,2 [0],Faurecia,$FFFF,$00F7,$00F7
+117478,__SupplierList_00103_c1_TC117402,2 [0],Hanon Systems,$FFFF,$00F8,$00F8
+117478,__SupplierList_00103_c1_TC117402,2 [0],Meta System,$FFFF,$00F9,$00F9
+117478,__SupplierList_00103_c1_TC117402,2 [0],After Market Supplier,$FFFF,$EFFE,$EFFE
+117478,__SupplierList_00103_c1_TC117402,2 [0],Unidentified,$FFFF,$EFFF,$EFFF
+117478,__SupplierList_00103_c1_TC117402,2 [0],Reserved,$FFFF,$F000,$FFFF
+124726,Ignition ON,1 [0],Ignition OFF,$FF,$00,$00
+124726,Ignition ON,1 [0],Ignition ON,$FF,$FF,$FF
+128210,Window Actions,0 [3],Open,$7,$0,$0
+128210,Window Actions,0 [3],Close,$7,$1,$1
+128210,Window Actions,0 [3],Closed Stopped in Intermediate Position,$7,$2,$2
+128210,Window Actions,0 [3],Running Up,$7,$3,$3
+128210,Window Actions,0 [3],Running Down,$7,$4,$4
+128210,Window Actions,0 [3],Reverse,$7,$5,$5
+128210,Window Actions,0 [3],Short Drop,$7,$6,$6
+128210,Window Actions,0 [3],Soft Stop Position,$7,$7,$7
+128214,_Desired State (Off/On/Toggle),1 [0],Off,$FF,$00,$00
+128214,_Desired State (Off/On/Toggle),1 [0],On,$FF,$01,$01
+128214,_Desired State (Off/On/Toggle),1 [0],Toggle,$FF,$02,$02
+134985,Not Used,0 [7],Not Used,$7F,$0,$0
+134985,Not Used,0 [7],Invalid,$7F,$1,$7F
+135045,Not Used,0 [1],Not Used,$1,$0,$0
+135045,Not Used,0 [1],Invalid,$1,$1,$1
+135109,Not Used,0 [4],Not Used,$F,$0,$0
+135109,Not Used,0 [4],Invalid,$F,$1,$F
+135181,Not Used,0 [5],Not Used,$1F,$0,$0
+135181,Not Used,0 [5],Invalid,$1F,$1,$1F
+135201,Not Used,0 [3],Not Used,$7,$0,$0
+135201,Not Used,0 [3],Invalid,$7,$1,$7
+135245,Not Used,0 [6],Not Used,$3F,$0,$0
+135245,Not Used,0 [6],Invalid,$3F,$1,$3F
+135277,Not Used,1 [0],Not Used,$FF,$00,$00
+135277,Not Used,1 [0],Invalid,$FF,$01,$FF
+135369,Not Used,0 [2],Not Used,$3,$0,$0
+135369,Not Used,0 [2],Invalid,$3,$1,$3
+137885,Wiper Status,0 [3],Depressed Park / DEPRESS,$7,$0,$0
+137885,Wiper Status,0 [3],Parking (park/depressed park) / PARKING,$7,$1,$1
+137885,Wiper Status,0 [3],Parked / PARKED,$7,$2,$2
+137885,Wiper Status,0 [3],Low wipe / LOW,$7,$3,$3
+137885,Wiper Status,0 [3],High wipe / HIGH,$7,$4,$4
+137885,Wiper Status,0 [3],Stop / STOP,$7,$5,$5
+137885,Wiper Status,0 [3],Service wiper (out wipe) / SERVICE,$7,$6,$6
+137885,Wiper Status,0 [3],Unkown / UNKNOWN,$7,$7,$7
+137889,Initialized/Not_Initialized,0 [1],Not Initialized / Not_Initialized,$1,$0,$0
+137889,Initialized/Not_Initialized,0 [1],Initialized / Initialized,$1,$1,$1
+137893,PARALELL ASSIST PAD,0 [3],Not selected / Not_Selected,$7,$0,$0
+137893,PARALELL ASSIST PAD,0 [3],Sw1 Activated (selected) / Sw1_Activated,$7,$1,$1
+137893,PARALELL ASSIST PAD,0 [3],Sw2 Activated (if used)   Not used for 1 switch buttons / Sw2_Activated,$7,$2,$2
+137893,PARALELL ASSIST PAD,0 [3],Sw1 AND Sw2 Activated (if used) -Not used for 1 switch buttons / Sw1_and_Sw2_Activated,$7,$3,$3
+137893,PARALELL ASSIST PAD,0 [3],Invalid State / Invalid_State,$7,$4,$4
+137893,PARALELL ASSIST PAD,0 [3],Faulted - Short to Ground / Short_to_Ground,$7,$5,$5
+137893,PARALELL ASSIST PAD,0 [3],Faulted - Short to Power  / Short_to_Power,$7,$6,$6
+137893,PARALELL ASSIST PAD,0 [3],Not used / Not_Used,$7,$7,$7
+137897,SlaveResp_SBMRR,1 [0],"DIAGNOSTIC ADDRESS ""SBMRR"" (6Ch)",$FF,$6C,$6C
+137901,SlaveResp_SBMRL,1 [0],"DIAGNOSTIC ADDRESS ""SBMRL"" (6Bh)",$FF,$6B,$6B
+137909,TowSwitch_Rq_LIN,0 [3],Not Pressed / Not_Pressed,$7,$0,$0
+137909,TowSwitch_Rq_LIN,0 [3],Pressed / Pressed,$7,$1,$1
+137909,TowSwitch_Rq_LIN,0 [3],Reserved / Reserved,$7,$2,$2
+137909,TowSwitch_Rq_LIN,0 [3],Reserved1 / Reserved1,$7,$3,$3
+137909,TowSwitch_Rq_LIN,0 [3],Reserved2/ Reserved2,$7,$4,$4
+137909,TowSwitch_Rq_LIN,0 [3],Short to Ground Fault / Short_to_Ground_Fault,$7,$5,$5
+137909,TowSwitch_Rq_LIN,0 [3],Open/Short to Power Fault / Open_Short_to_Power_Fault,$7,$6,$6
+137909,TowSwitch_Rq_LIN,0 [3],Reserved3 / Reserved3,$7,$7,$7
+137913,Door Lock Switch,0 [2],NO_RQ / NO_RQ,$3,$0,$0
+137913,Door Lock Switch,0 [2],LK_RQ / LK_RQ,$3,$1,$1
+137913,Door Lock Switch,0 [2],UNLK_RQ / UNLK_RQ,$3,$2,$2
+137913,Door Lock Switch,0 [2],SNA,$3,$3,$3
+137925,SportSwitch_Rq_LIN,0 [3],Not Pressed / Not_Pressed,$7,$0,$0
+137925,SportSwitch_Rq_LIN,0 [3],Pressed / Pressed,$7,$1,$1
+137925,SportSwitch_Rq_LIN,0 [3],Reserved / Reserved,$7,$2,$2
+137925,SportSwitch_Rq_LIN,0 [3],Reserved1 / Reserved1,$7,$3,$3
+137925,SportSwitch_Rq_LIN,0 [3],Reserved2 / Reserved2,$7,$4,$4
+137925,SportSwitch_Rq_LIN,0 [3],Short to Ground Fault / Short_to_Ground_Fault,$7,$5,$5
+137925,SportSwitch_Rq_LIN,0 [3],Open/Short to Power Fault / Open_Short_to_Power_Fault,$7,$6,$6
+137925,SportSwitch_Rq_LIN,0 [3],Reserved3 / Reserved3,$7,$7,$7
+137929,AVHSwitchSts,0 [3],Not Pressed / Not_Pressed,$7,$0,$0
+137929,AVHSwitchSts,0 [3],Pressesd / Pressed,$7,$1,$1
+137929,AVHSwitchSts,0 [3],Reserved1 / Reserved1,$7,$2,$2
+137929,AVHSwitchSts,0 [3],Reserved2 / Reserved2,$7,$3,$3
+137929,AVHSwitchSts,0 [3],Reserved3 / Reserved3,$7,$4,$4
+137929,AVHSwitchSts,0 [3],Short to Ground Fault / Short_to_Ground,$7,$5,$5
+137929,AVHSwitchSts,0 [3],Open/Short to Power Fault / Short_to_Power,$7,$6,$6
+137929,AVHSwitchSts,0 [3],SNA,$7,$7,$7
+137933,Switch1_Rq,0 [2],Not Pressed / NOT_PSD,$3,$0,$0
+137933,Switch1_Rq,0 [2],Pressed / PSD,$3,$1,$1
+137933,Switch1_Rq,0 [2],Not Defined / Not_Defined,$3,$2,$2
+137933,Switch1_Rq,0 [2],SNA,$3,$3,$3
+137945,Switch2_Rq,0 [2],Not Pressed / NOT_PSD,$3,$0,$0
+137945,Switch2_Rq,0 [2],Pressed / PSD,$3,$1,$1
+137945,Switch2_Rq,0 [2],Not Defined / Not_Defined,$3,$2,$2
+137945,Switch2_Rq,0 [2],SNA,$3,$3,$3
+137949,SwayBarBtnRq,0 [2],Default or not pressed / NOT_PRESSED,$3,$0,$0
+137949,SwayBarBtnRq,0 [2],Switch pressed / PRESSED,$3,$1,$1
+137949,SwayBarBtnRq,0 [2],Switch stuck / STUCK,$3,$2,$2
+137949,SwayBarBtnRq,0 [2],SNA,$3,$3,$3
+137957,Masterreq,1 [0],SLEEP MODE COMMAND,$FF,$00,$00
+137957,Masterreq,1 [0],"DIAGNOSTIC ADDRESS ""ASBM"" (1Dh)",$FF,$1D,$1D
+137957,Masterreq,1 [0],"DIAGNOSTIC ADDRESS ""ASBM2"" (1Fh)",$FF,$1F,$1F
+137957,Masterreq,1 [0],"DIAGNOSTIC ADDRESS ""RHSM"" (36h)",$FF,$36,$36
+137957,Masterreq,1 [0],"DIAGNOSTIC ADDRESS ""ASBM3"" (58h)",$FF,$58,$58
+137961,Signal/No_Signal,0 [1],No_Signal=[0],$1,$0,$0
+137961,Signal/No_Signal,0 [1],Signal=[1],$1,$1,$1
+137965,Detected/Not_Detected Stalled,0 [1],Not_Detected=[0],$1,$0,$0
+137965,Detected/Not_Detected Stalled,0 [1],Detected=[1],$1,$1,$1
+137969,Request/Not_Request,0 [1],Not_Request=[0],$1,$0,$0
+137969,Request/Not_Request,0 [1],Request=[1],$1,$1,$1
+137973,No error / Error,0 [1],No error / NO_ERROR,$1,$0,$0
+137973,No error / Error,0 [1],Internal_Error / Internal_Error,$1,$1,$1
+137977,Reverse/Not_Reverse,0 [1],Not_Reverse=[0],$1,$0,$0
+137977,Reverse/Not_Reverse,0 [1],Reverse=[1],$1,$1,$1
+137981,Configured/UnConfigured,0 [1],Configured=[0],$1,$0,$0
+137981,Configured/UnConfigured,0 [1],Unconfigured=[1],$1,$1,$1
+137985,System Status,0 [3],No detected fault / NONE,$7,$0,$0
+137985,System Status,0 [3],Reset / RESET,$7,$1,$1
+137985,System Status,0 [3],UNUSED,$7,$2,$2
+137985,System Status,0 [3],UNUSED,$7,$3,$3
+137985,System Status,0 [3],Tx bit error / TX,$7,$4,$4
+137985,System Status,0 [3],Checksum error / CHECK,$7,$5,$5
+137985,System Status,0 [3],Byte field framing error / BYTE,$7,$6,$6
+137985,System Status,0 [3],ID parity error / ID,$7,$7,$7
+137993,swaybarLED,0 [2],Off / OFF,$3,$0,$0
+137993,swaybarLED,0 [2],Continuous light / CONT,$3,$1,$1
+137993,swaybarLED,0 [2],Blinking light / BLINK,$3,$2,$2
+137993,swaybarLED,0 [2],SNA,$3,$3,$3
+137997,HDC_SSC_LED_Cmd,0 [2],Off / OFF,$3,$0,$0
+137997,HDC_SSC_LED_Cmd,0 [2],Continuous light / CONT,$3,$1,$1
+137997,HDC_SSC_LED_Cmd,0 [2],Blinking light / BLINK,$3,$2,$2
+137997,HDC_SSC_LED_Cmd,0 [2],SNA,$3,$3,$3
+138001,AVH_LED_sts,0 [2],Off / OFF,$3,$0,$0
+138001,AVH_LED_sts,0 [2],Light On / ON,$3,$1,$1
+138001,AVH_LED_sts,0 [2],Blinking light / BLINK,$3,$2,$2
+138001,AVH_LED_sts,0 [2],SNA,$3,$3,$3
+138005,ignitionswstat,0 [3],Ignition lock / IGN_LK,$7,$0,$0
+138005,ignitionswstat,0 [3],UNUSED,$7,$1,$1
+138005,ignitionswstat,0 [3],UNUSED,$7,$2,$2
+138005,ignitionswstat,0 [3],Ign. off & acc. (4 position switch) / IGN_OFF_ACC,$7,$3,$3
+138005,ignitionswstat,0 [3],Ignition run / IGN_RUN,$7,$4,$4
+138005,ignitionswstat,0 [3],Ignition start / IGN_START,$7,$5,$5
+138005,ignitionswstat,0 [3],UNUSED,$7,$6,$6
+138005,ignitionswstat,0 [3],SNA,$7,$7,$7
+138013,MasterReqA,1 [0],SLEEP MODE COMMAND,$FF,$00,$00
+138013,MasterReqA,1 [0],"DIAGNOSTIC ADDRESS ""DBSM2"" (10h)",$FF,$10,$10
+138013,MasterReqA,1 [0],"DIAGNOSTIC ADDRESS ""IBS3_2"" (48h)",$FF,$48,$48
+138017,IBS3_Current Flow Direction,0 [2],Ibatt quiescent current >= 0 (Charge) / CHARGE,$3,$0,$0
+138017,IBS3_Current Flow Direction,0 [2],Ibatt quiescent current < 0 (Disharge) / DISCHARGE,$3,$1,$1
+138017,IBS3_Current Flow Direction,0 [2],Quiescent state not reached / UNKNOWN,$3,$2,$2
+138017,IBS3_Current Flow Direction,0 [2],SNA,$3,$3,$3
+138025,IBS3_Current Status,0 [4],0mA <= Q < 5mA / QUIES_5mA,$F,$0,$0
+138025,IBS3_Current Status,0 [4],5mA <= Q < 10mA / QUIES_5mA_10mA,$F,$1,$1
+138025,IBS3_Current Status,0 [4],10mA <= Q < 15mA / QUIES_10mA_15mA,$F,$2,$2
+138025,IBS3_Current Status,0 [4],15mA <= Q < 20mA / QUIES_15mA_20mA,$F,$3,$3
+138025,IBS3_Current Status,0 [4],20mA <= Q < 35mA / QUIES_20mA_35mA,$F,$4,$4
+138025,IBS3_Current Status,0 [4],35mA <= Q < 50mA / QUIES_35mA_50mA,$F,$5,$5
+138025,IBS3_Current Status,0 [4],50mA <= Q < 100mA / QUIES_50mA_100mA,$F,$6,$6
+138025,IBS3_Current Status,0 [4],100mA <= Q < 150mA / QUIES_100mA_150mA,$F,$7,$7
+138025,IBS3_Current Status,0 [4],150mA <= Q < 250mA / QUIES_150mA_250mA,$F,$8,$8
+138025,IBS3_Current Status,0 [4],250mA <= Q < 500mA / QUIES_250mA_500mA,$F,$9,$9
+138025,IBS3_Current Status,0 [4],500mA <= Q < 1000mA / QUIES_500mA_1000mA,$F,$A,$A
+138025,IBS3_Current Status,0 [4],1000mA <= Q < 1500mA / QUIES_1000mA_1500mA,$F,$B,$B
+138025,IBS3_Current Status,0 [4],1500mA <= Q < 2000mA / QUIES_1500mA_2000mA,$F,$C,$C
+138025,IBS3_Current Status,0 [4],2000mA <= Q < 3000mA / QUIES_2000mA_3000mA,$F,$D,$D
+138025,IBS3_Current Status,0 [4],3000mA <= Q / QUIES_More,$F,$E,$E
+138025,IBS3_Current Status,0 [4],SNA,$F,$F,$F
+138029,Accurate/Inaccurate,0 [1],Inaccurate / Inaccurate,$1,$0,$0
+138029,Accurate/Inaccurate,0 [1],Accurate / Accurate,$1,$1,$1
+138033,nofault/fault,0 [1],No Fault / No_Fault,$1,$0,$0
+138033,nofault/fault,0 [1],Over Current / Over_Current,$1,$1,$1
+138037,Inactive / Activel2plus,0 [1],Inactive / Inactive,$1,$0,$0
+138037,Inactive / Activel2plus,0 [1],L2plus mode active / L2plus_mode_active,$1,$1,$1
+138041,nofault/faultunvol,0 [1],No Fault / No_Fault,$1,$0,$0
+138041,nofault/faultunvol,0 [1],Under_Voltage / Under_Voltage,$1,$1,$1
+138045,RsErr_ASBM,0 [1],No error,$1,$0,$0
+138045,RsErr_ASBM,0 [1],error,$1,$1,$1
+138049,parametrized type of battery,0 [2],Lead acid flooded & enhanced flooded / FLOODED,$3,$0,$0
+138049,parametrized type of battery,0 [2],Lead acid AGM / AGM,$3,$1,$1
+138049,parametrized type of battery,0 [2],UNUSED,$3,$2,$2
+138049,parametrized type of battery,0 [2],SNA,$3,$3,$3
+138053,battery_id_mode2,0 [2],Use battery type / BATT_TYPE,$3,$0,$0
+138053,battery_id_mode2,0 [2],Use battery parameters / BATT_PARA,$3,$1,$1
+138053,battery_id_mode2,0 [2],Clustering / DETECT,$3,$2,$2
+138053,battery_id_mode2,0 [2],No change of battery coding / No_Cahange,$3,$3,$3
+138057,open/ignore,0 [1],Open / Open,$1,$0,$0
+138057,open/ignore,0 [1],Ignore / Ignore,$1,$1,$1
+138061,OPEN/CLOSE,0 [1],Open / Open,$1,$0,$0
+138061,OPEN/CLOSE,0 [1],Close / Close,$1,$1,$1
+138065,ESS AC/NONACK,0 [1],ESS_NotActivated / ESS_NotActivated,$1,$0,$0
+138065,ESS AC/NONACK,0 [1],ESS_Activated / ESS_Activated,$1,$1,$1
+138069,Illumination ON/OFF,0 [1],ON / ON,$1,$0,$0
+138069,Illumination ON/OFF,0 [1],OFF / OFF,$1,$1,$1
+138073,MasterReq (8 bits),1 [0],SLEEP MODE COMMAND,$FF,$00,$00
+138073,MasterReq (8 bits),1 [0],"DIAGNOSTIC ADDRESS ""WSMRL"" (Ch)",$FF,$0C,$0C
+138073,MasterReq (8 bits),1 [0],"DIAGNOSTIC ADDRESS ""WSMRR"" (Dh)",$FF,$0D,$0D
+138073,MasterReq (8 bits),1 [0],"DIAGNOSTIC ADDRESS ""HFRM"" (30h)",$FF,$30,$30
+138073,MasterReq (8 bits),1 [0],"DIAGNOSTIC ADDRESS ""WWSM"" (51h)",$FF,$51,$51
+138073,MasterReq (8 bits),1 [0],"DIAGNOSTIC ADDRESS ""QVPM2"" (56h)",$FF,$56,$56
+138073,MasterReq (8 bits),1 [0],"DIAGNOSTIC ADDRESS ""SBMRL"" (6Bh)",$FF,$6B,$6B
+138073,MasterReq (8 bits),1 [0],"DIAGNOSTIC ADDRESS ""SBMRR"" (6Ch)",$FF,$6C,$6C
+138077,LockLight,0 [2],Unlocked / Unlocked,$3,$0,$0
+138077,LockLight,0 [2],Locked / Locked,$3,$1,$1
+138077,LockLight,0 [2],Blink_RQ / Blink_RQ,$3,$2,$2
+138077,LockLight,0 [2],Unused / Unused,$3,$3,$3
+138081,SlaveResp_QVPM,1 [0],"DIAGNOSTIC ADDRESS ""QVPM2"" (56h)",$FF,$56,$56
+138085,Fail/Not Fail Present (2 bits),0 [2],No Fail / No_Fail,$3,$0,$0
+138085,Fail/Not Fail Present (2 bits),0 [2],Front Speaker Fail / Front_Speaker_Fail,$3,$1,$1
+138085,Fail/Not Fail Present (2 bits),0 [2],Rear Speaker Fail / Rear_Speake_Fail,$3,$2,$2
+138085,Fail/Not Fail Present (2 bits),0 [2],Both Speakers Fail / Both_Speakers_Fail,$3,$3,$3
+138093,Present/Not Present,0 [1],Not Present = [0],$1,$0,$0
+138093,Present/Not Present,0 [1],Present = [1],$1,$1,$1
+138097,Error/No-Error,0 [1],NoError=[0],$1,$0,$0
+138097,Error/No-Error,0 [1],Error=[1],$1,$1,$1
+138101,PRND Status_1,0 [3],"Lever in position ""P"" / LVR_P",$7,$0,$0
+138101,PRND Status_1,0 [3],"Lever in position ""R"" / LVR_R",$7,$1,$1
+138101,PRND Status_1,0 [3],"Lever in position ""N"" / LVR_N",$7,$2,$2
+138101,PRND Status_1,0 [3],Unused,$7,$3,$3
+138101,PRND Status_1,0 [3],"Lever in position ""D"" / LVR_D",$7,$4,$4
+138101,PRND Status_1,0 [3],Not reverse (manual trans. Only) / NOT_R,$7,$5,$5
+138101,PRND Status_1,0 [3],Unused,$7,$6,$6
+138101,PRND Status_1,0 [3],SNA,$7,$7,$7
+138105,Left / Right Side,0 [1],Left Side / Left_Side,$1,$0,$0
+138105,Left / Right Side,0 [1],Right Side / Right_Side,$1,$1,$1
+138109,Gear Position,0 [4],"Current gear ""N"" (or ParkNeutral) / N",$F,$0,$0
+138109,Gear Position,0 [4],"Current gear ""1"" / D1",$F,$1,$1
+138109,Gear Position,0 [4],"Current gear ""2"" / D2",$F,$2,$2
+138109,Gear Position,0 [4],"Current gear ""3"" / D3",$F,$3,$3
+138109,Gear Position,0 [4],"Current gear ""4 (62TE 4P)"" / D4",$F,$4,$4
+138109,Gear Position,0 [4],"Current gear ""5 (RFE 4P, 62TE 4)"" / D5",$F,$5,$5
+138109,Gear Position,0 [4],"Current gear ""6 (62TE 5)"" / D6",$F,$6,$6
+138109,Gear Position,0 [4],"Current gear ""7 (62TE 6)"" / D7",$F,$7,$7
+138109,Gear Position,0 [4],"Current gear ""8"" / D8",$F,$8,$8
+138109,Gear Position,0 [4],"Current gear ""2nd Prime"" / D2P",$F,$9,$9
+138109,Gear Position,0 [4],"Current gear ""9"" / D9",$F,$A,$A
+138109,Gear Position,0 [4],"Current gear ""R"" / R",$F,$B,$B
+138109,Gear Position,0 [4],"Current gear ""R2"" / R2",$F,$C,$C
+138109,Gear Position,0 [4],"Current gear ""P"" / P",$F,$D,$D
+138109,Gear Position,0 [4],Disengaged / KRAFTFREI,$F,$E,$E
+138109,Gear Position,0 [4],SNA,$F,$F,$F
+138113,Hybrid/EV Mode,0 [1],Hybrid mode = [0],$1,$0,$0
+138113,Hybrid/EV Mode,0 [1],EV Mode = [1],$1,$1,$1
+138117,FRONTWIPERCOMMAND,0 [3],Stop / STOP,$7,$0,$0
+138117,FRONTWIPERCOMMAND,0 [3],Depressed Park / DEPRESS,$7,$1,$1
+138117,FRONTWIPERCOMMAND,0 [3],Park / PARK,$7,$2,$2
+138117,FRONTWIPERCOMMAND,0 [3],Low wipe / LOW,$7,$3,$3
+138117,FRONTWIPERCOMMAND,0 [3],High wipe / HIGH,$7,$4,$4
+138117,FRONTWIPERCOMMAND,0 [3],Service wiper (out wipe) / SERVICE,$7,$5,$5
+138121,suspended/notsuspended,0 [1],Notsuspended,$1,$0,$0
+138121,suspended/notsuspended,0 [1],suspended,$1,$1,$1
+138169,Lock/Unlock/Off,1 [0],Lock,$FF,$00,$00
+138169,Lock/Unlock/Off,1 [0],Unlock,$FF,$01,$01
+138169,Lock/Unlock/Off,1 [0],Off,$FF,$02,$02
+140374,Fog Lamp Switch,1 [0],Off,$FF,$00,$00
+140374,Fog Lamp Switch,1 [0],Front On,$FF,$01,$01
+140374,Fog Lamp Switch,1 [0],Rear On,$FF,$02,$02
+140374,Fog Lamp Switch,1 [0],Both On,$FF,$03,$03
+140374,Fog Lamp Switch,1 [0],OpenCircuit,$FF,$04,$04
+140374,Fog Lamp Switch,1 [0],Short Circuit,$FF,$05,$05
+140374,Fog Lamp Switch,1 [0],SNA,$FF,$FF,$FF
+141890,_Reserved2_bits_TC100866,0 [2],Reserved,$3,$0,$0
+141917,_Reserved3_bits_TC100854,0 [3],Reserved,$7,$0,$0
+141923,_Reserved1_Byte_TC101102,1 [0],Reserved,$FF,$00,$00
+142277,__OnOff_TC9302_TC91014,1 [0],Off,$FF,$00,$00
+142277,__OnOff_TC9302_TC91014,1 [0],on,$FF,$FF,$FF
+142280,__reserved_TC11756_TC16655,0 [7],Reserved,$7F,$0,$0
+142283,__ON_OFF_TC13606_TC91046,1 [0],Off,$FF,$00,$00
+142283,__ON_OFF_TC13606_TC91046,1 [0],ON,$FF,$FF,$FF
+142286,_Lock__Unlock_TC8565,0 [1],Unlock,$1,$0,$0
+142286,_Lock__Unlock_TC8565,0 [1],Lock,$1,$1,$1
+142289,__Not_ShortShort_TC13396_TC91022,0 [1],Not Short,$1,$0,$0
+142289,__Not_ShortShort_TC13396_TC91022,0 [1],Short,$1,$1,$1
+142292,__Not_Pressed__Pressed_TC4008_TC16800,0 [1],Not Pressed,$1,$0,$0
+142292,__Not_Pressed__Pressed_TC4008_TC16800,0 [1],Pressed,$1,$1,$1
+142295,__Fluid_Levels_TC719_TC91026,1 [0],Normal,$FF,$00,$00
+142295,__Fluid_Levels_TC719_TC91026,1 [0],Low,$FF,$01,$01
+142295,__Fluid_Levels_TC719_TC91026,1 [0],Not Connected,$FF,$02,$02
+142295,__Fluid_Levels_TC719_TC91026,1 [0],Not Connected,$FF,$FF,$FF
+142298,__Parked__Not_Parked_TC7130_TC91030,0 [1],Not Parked,$1,$0,$0
+142298,__Parked__Not_Parked_TC7130_TC91030,0 [1],Parked,$1,$1,$1
+142301,_Ajar_Levels_TC100746,0 [4],Default,$F,$0,$0
+142301,_Ajar_Levels_TC100746,0 [4],Short Circuit,$F,$1,$1
+142301,_Ajar_Levels_TC100746,0 [4],Ajar,$F,$2,$2
+142301,_Ajar_Levels_TC100746,0 [4],Not Ajar,$F,$3,$3
+142301,_Ajar_Levels_TC100746,0 [4],Open Circuit,$F,$4,$4
+142301,_Ajar_Levels_TC100746,0 [4],SNA,$F,$5,$5
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$6,$6
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$7,$7
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$8,$8
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$9,$9
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$A,$A
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$B,$B
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$C,$C
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$D,$D
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$E,$E
+142301,_Ajar_Levels_TC100746,0 [4],Reserved,$F,$F,$F
+142304,__On__Off_TC135_TC16571,0 [1],Off,$1,$0,$0
+142304,__On__Off_TC135_TC16571,0 [1],On,$1,$1,$1
+142643,CBC LIN ECUs (WL),1 [0],ASU,$FF,$02,$02
+142643,CBC LIN ECUs (WL),1 [0],UAM,$FF,$03,$03
+142643,CBC LIN ECUs (WL),1 [0],Window Smart Motor Rear Left (WSMRL),$FF,$0C,$0C
+142643,CBC LIN ECUs (WL),1 [0],Window Smart Motor Rear Right (WSMRR),$FF,$0D,$0D
+142643,CBC LIN ECUs (WL),1 [0],DSBM2,$FF,$10,$10
+142643,CBC LIN ECUs (WL),1 [0],Cruise Control Steering Wheel Commands (CSWC),$FF,$19,$19
+142643,CBC LIN ECUs (WL),1 [0],Auxiliary Switch Bank (ASBM),$FF,$1D,$1D
+142643,CBC LIN ECUs (WL),1 [0],Auxiliary Switch Bank 2 (ASBM2),$FF,$1F,$1F
+142643,CBC LIN ECUs (WL),1 [0],Humidity Rain Light Sensor (HRLS),$FF,$22,$22
+142643,CBC LIN ECUs (WL),1 [0],Steering Wheel Sensor Module (SWSM),$FF,$24,$24
+142643,CBC LIN ECUs (WL),1 [0],EVIC Switch Module (SWS),$FF,$25,$25
+142643,CBC LIN ECUs (WL),1 [0],Terrain Switch Bank Module (TSBM),$FF,$27,$27
+142643,CBC LIN ECUs (WL),1 [0],Combined Rearview Mirror Module (CRVMM),$FF,$2C,$2C
+142643,CBC LIN ECUs (WL),1 [0],Hands Free Release Module (HFRM),$FF,$30,$30
+142643,CBC LIN ECUs (WL),1 [0],Overhead Console (OHC),$FF,$33,$33
+142643,CBC LIN ECUs (WL),1 [0],Ride Height Switch Module (RHSM),$FF,$36,$36
+142643,CBC LIN ECUs (WL),1 [0],Intelligent Battery Sensor (IBS),$FF,$47,$47
+142643,CBC LIN ECUs (WL),1 [0],IBS2,$FF,$48,$48
+142643,CBC LIN ECUs (WL),1 [0],Wireless Charging Pad Module (WCPM),$FF,$50,$50
+142643,CBC LIN ECUs (WL),1 [0],WWSM,$FF,$51,$51
+142643,CBC LIN ECUs (WL),1 [0],QVPM2,$FF,$56,$56
+142643,CBC LIN ECUs (WL),1 [0],ASBM3,$FF,$58,$58
+142643,CBC LIN ECUs (WL),1 [0],Rearview Display Mirror (RVDM),$FF,$66,$66
+142643,CBC LIN ECUs (WL),1 [0],SBMRL,$FF,$6B,$6B
+142643,CBC LIN ECUs (WL),1 [0],SBMRR,$FF,$6C,$6C
+142643,CBC LIN ECUs (WL),1 [0],SLMRL,$FF,$6D,$6D
+142643,CBC LIN ECUs (WL),1 [0],SLMRR,$FF,$6E,$6E
+142643,CBC LIN ECUs (WL),1 [0],Infrared Lighting Module 1 (ILM1),$FF,$74,$74
+142643,CBC LIN ECUs (WL),1 [0],SLMC1,$FF,$78,$78
+142643,CBC LIN ECUs (WL),1 [0],SLMC2,$FF,$79,$79
+142676,Vehicle_Line_Configuration,1 [0],Invalid,$FF,$00,$00
+142676,Vehicle_Line_Configuration,1 [0],343,$FF,$33,$33
+142676,Vehicle_Line_Configuration,1 [0],327FL (34 Hex),$FF,$34,$34
+142676,Vehicle_Line_Configuration,1 [0],226 (35 Hex),$FF,$35,$35
+142676,Vehicle_Line_Configuration,1 [0],PF (50 Hex),$FF,$50,$50
+142676,Vehicle_Line_Configuration,1 [0],KL/K4  (51 Hex),$FF,$51,$51
+142676,Vehicle_Line_Configuration,1 [0],UF (52 Hex),$FF,$52,$52
+142676,Vehicle_Line_Configuration,1 [0],UT (53 Hex),$FF,$53,$53
+142676,Vehicle_Line_Configuration,1 [0],334 (54 Hex),$FF,$54,$54
+142676,Vehicle_Line_Configuration,1 [0],520 (55 Hex),$FF,$55,$55
+142676,Vehicle_Line_Configuration,1 [0],551 /M1 (56 Hex),$FF,$56,$56
+142676,Vehicle_Line_Configuration,1 [0],338 (57 Hex),$FF,$57,$57
+142676,Vehicle_Line_Configuration,1 [0],521 (58 Hex),$FF,$58,$58
+142676,Vehicle_Line_Configuration,1 [0],636 VM (59 Hex),$FF,$59,$59
+142676,Vehicle_Line_Configuration,1 [0],356 (5A Hex),$FF,$5A,$5A
+142676,Vehicle_Line_Configuration,1 [0],952 (5B Hex),$FF,$5B,$5B
+142676,Vehicle_Line_Configuration,1 [0],341 (5C Hex),$FF,$5C,$5C
+142676,Vehicle_Line_Configuration,1 [0],552/MP (5D Hex),$FF,$5D,$5D
+142676,Vehicle_Line_Configuration,1 [0],949 (5E Hex),$FF,$5E,$5E
+142676,Vehicle_Line_Configuration,1 [0],523 (5F Hex),$FF,$5F,$5F
+142676,Vehicle_Line_Configuration,1 [0],358 (60 Hex),$FF,$60,$60
+142676,Vehicle_Line_Configuration,1 [0],359 (61 Hex),$FF,$61,$61
+142676,Vehicle_Line_Configuration,1 [0],553/M4 (62 Hex),$FF,$62,$62
+142676,Vehicle_Line_Configuration,1 [0],556/M6 (63 Hex),$FF,$63,$63
+142676,Vehicle_Line_Configuration,1 [0],K8 (64 Hex),$FF,$64,$64
+142676,Vehicle_Line_Configuration,1 [0],WL (65 Hex),$FF,$65,$65
+142676,Vehicle_Line_Configuration,1 [0],281 (66 Hex),$FF,$66,$66
+142676,Vehicle_Line_Configuration,1 [0],363 (67 Hex),$FF,$67,$67
+142676,Vehicle_Line_Configuration,1 [0],WS (68 Hex),$FF,$68,$68
+142676,Vehicle_Line_Configuration,1 [0],332 (69 Hex),$FF,$69,$69
+142676,Vehicle_Line_Configuration,1 [0],560 (6A Hex),$FF,$6A,$6A
+142676,Vehicle_Line_Configuration,1 [0],Reserved,$FF,$6B,$FF
+144428,Ignition Status (1 Byte ),1 [0],LOCK Position,$FF,$00,$00
+144428,Ignition Status (1 Byte ),1 [0],OFF Position,$FF,$01,$01
+144428,Ignition Status (1 Byte ),1 [0],ACC Position,$FF,$02,$02
+144428,Ignition Status (1 Byte ),1 [0],OFF/ACC Position,$FF,$03,$03
+144428,Ignition Status (1 Byte ),1 [0],RUN Position,$FF,$04,$04
+144428,Ignition Status (1 Byte ),1 [0],START Position,$FF,$05,$05
+144428,Ignition Status (1 Byte ),1 [0],SNA,$FF,$07,$07
+144428,Ignition Status (1 Byte ),1 [0],SNA / Not Programmed,$FF,$0F,$0F
+144431,Undefined,0 [1],Undefined,$1,$0,$0
+145910,Option 2,0 [1],Hasn't EOL,$1,$0,$0
+145910,Option 2,0 [1],Has EOL,$1,$1,$1
+145916,Option 3,0 [1],Left Side,$1,$0,$0
+145916,Option 3,0 [1],Right Side,$1,$1,$1
+145919,Option 4,0 [2],No Lights,$3,$0,$0
+145919,Option 4,0 [2],Two Lights,$3,$1,$1
+145919,Option 4,0 [2],One Right Light,$3,$2,$2
+145919,Option 4,0 [2],One Left Light,$3,$3,$3
+145928,Option 56,0 [2],Rear,$3,$0,$0
+145928,Option 56,0 [2],Front And Rear,$3,$1,$1
+145931,Option 55,0 [2],Mono Zone,$3,$0,$0
+145931,Option 55,0 [2],2 Zone,$3,$1,$1
+145931,Option 55,0 [2],3 Zone,$3,$2,$2
+145931,Option 55,0 [2],4 Zone,$3,$3,$3
+145940,Option 58,1 [0],Default Languages,$FF,$00,$00
+145940,Option 58,1 [0],01h,$FF,$01,$01
+145940,Option 58,1 [0],02h,$FF,$02,$02
+145940,Option 58,1 [0],04h,$FF,$03,$03
+145940,Option 58,1 [0],08h,$FF,$04,$04
+145940,Option 58,1 [0],10h,$FF,$05,$05
+145940,Option 58,1 [0],20h,$FF,$06,$06
+145940,Option 58,1 [0],40h,$FF,$07,$07
+145940,Option 58,1 [0],80h,$FF,$08,$08
+145943,Option 70,0 [1],False,$1,$0,$0
+145943,Option 70,0 [1],True,$1,$1,$1
+145949,Option 57,0 [2],Disabled,$3,$0,$0
+145949,Option 57,0 [2],Access_Only,$3,$1,$1
+145949,Option 57,0 [2],Alarm_Only,$3,$2,$2
+145949,Option 57,0 [2],Both_Access_Alarm,$3,$3,$3
+145961,Option 71,0 [4],Not Applicable,$F,$0,$0
+145961,Option 71,0 [4],Battery Electric Vehicle,$F,$1,$1
+145961,Option 71,0 [4],Hybrid Electric Vehicle,$F,$2,$2
+145961,Option 71,0 [4],Plugin Hybrid Electric Vehicle,$F,$3,$3
+145961,Option 71,0 [4],48V Belt Start Generator ,$F,$4,$4
+145961,Option 71,0 [4],12V Belt Start Generator,$F,$5,$5
+145964,Option 59,0 [2],Absent,$3,$0,$0
+145964,Option 59,0 [2],Present on VP,$3,$1,$1
+145964,Option 59,0 [2],Present on IPC,$3,$2,$2
+145964,Option 59,0 [2],Present on IPC and VP,$3,$3,$3
+145985,Option 60,0 [1],Passive,$1,$0,$0
+145985,Option 60,0 [1],Active,$1,$1,$1
+146000,Option 1,0 [1],Absent,$1,$0,$0
+146000,Option 1,0 [1],Present,$1,$1,$1
+146033,Option 46,0 [3],No Display Available,$7,$0,$0
+146033,Option 46,0 [3],Base Display,$7,$1,$1
+146033,Option 46,0 [3],Medium Display,$7,$2,$2
+146033,Option 46,0 [3],High Display,$7,$3,$3
+146033,Option 46,0 [3],TFT B/W Display,$7,$4,$4
+146033,Option 46,0 [3],TFT Color display,$7,$5,$5
+146069,Option 64,0 [3],Invalid,$7,$0,$0
+146069,Option 64,0 [3],2 modes,$7,$1,$1
+146069,Option 64,0 [3],3 modes,$7,$2,$2
+146069,Option 64,0 [3],4 modes,$7,$3,$3
+146069,Option 64,0 [3],5 modes,$7,$4,$4
+146075,Option 65,0 [5],Unbranded,$1F,$0,$0
+146075,Option 65,0 [5],Fiat,$1F,$1,$1
+146075,Option 65,0 [5],Lancia,$1F,$2,$2
+146075,Option 65,0 [5],Alfa Romeo,$1F,$3,$3
+146075,Option 65,0 [5],Fiat Professional,$1F,$4,$4
+146075,Option 65,0 [5],Abarth,$1F,$5,$5
+146075,Option 65,0 [5],Maserati,$1F,$6,$6
+146075,Option 65,0 [5],Ferrari,$1F,$7,$7
+146075,Option 65,0 [5],Chrysler,$1F,$8,$8
+146075,Option 65,0 [5],Dodge,$1F,$9,$9
+146075,Option 65,0 [5],Jeep,$1F,$A,$A
+146075,Option 65,0 [5],RAM,$1F,$B,$B
+146075,Option 65,0 [5],SRT,$1F,$C,$C
+146075,Option 65,0 [5],PSA (Citroen),$1F,$D,$D
+146075,Option 65,0 [5],PSA (Peugeot),$1F,$E,$E
+146075,Option 65,0 [5],Ford,$1F,$F,$F
+146087,Option 47,0 [3],Base,$7,$0,$0
+146087,Option 47,0 [3],Fiat Booster,$7,$1,$1
+146087,Option 47,0 [3],Premium CAN,$7,$2,$2
+146087,Option 47,0 [3],Beats,$7,$3,$3
+146099,Option 48,0 [1],Enabled,$1,$0,$0
+146099,Option 48,0 [1],Disabled,$1,$1,$1
+146102,Option 49,0 [2],Absent,$3,$0,$0
+146102,Option 49,0 [2],First Active,$3,$1,$1
+146102,Option 49,0 [2],Second Active,$3,$2,$2
+146102,Option 49,0 [2],Both Active,$3,$3,$3
+146108,Option 51,0 [4],Absent,$F,$0,$0
+146108,Option 51,0 [4],Mic Tuning set 1,$F,$1,$1
+146111,Option 67,0 [2],FGA Type,$3,$0,$0
+146111,Option 67,0 [2],CG Type,$3,$1,$1
+146126,Option 66,0 [2],Not_present,$3,$0,$0
+146126,Option 66,0 [2],GSI,$3,$1,$1
+146126,Option 66,0 [2],GSI II,$3,$2,$2
+146126,Option 66,0 [2],Enhanced GSI,$3,$3,$3
+146129,Option 53,0 [1],1 Microphone,$1,$0,$0
+146129,Option 53,0 [1],2 Microphones,$1,$1,$1
+146135,Option 52,0 [3],Absent,$7,$0,$0
+146135,Option 52,0 [3],Standard 6 Buttons,$7,$1,$1
+146135,Option 52,0 [3],Standard 8 Buttons,$7,$2,$2
+146135,Option 52,0 [3],Standrad 10 Buttons,$7,$3,$3
+146135,Option 52,0 [3],14_LIN_button_EMEA,$7,$4,$4
+146135,Option 52,0 [3],14_LIN_button_NAFTA,$7,$5,$5
+146141,Option 69,1 [0],No Audio Brand,$FF,$00,$00
+146141,Option 69,1 [0],Beats,$FF,$01,$01
+146141,Option 69,1 [0],Alpine,$FF,$02,$02
+146141,Option 69,1 [0],Harman,$FF,$03,$03
+146141,Option 69,1 [0],McIntosh,$FF,$04,$04
+146147,Option 54,0 [2],Peiker 300mV,$3,$0,$0
+146147,Option 54,0 [2],Type 2,$3,$1,$1
+146147,Option 54,0 [2],Type 3,$3,$2,$2
+146147,Option 54,0 [2],Type 4,$3,$3,$3
+146156,Option 68,1 [0],No Package / None,$FF,$00,$00
+146156,Option 68,1 [0],WL Sport,$FF,$3D,$3D
+146156,Option 68,1 [0],WL Default,$FF,$3E,$3E
+146156,Option 68,1 [0],WL Snow,$FF,$3F,$3F
+146156,Option 68,1 [0],WL Mud,$FF,$40,$40
+146156,Option 68,1 [0],WL Track,$FF,$41,$41
+146156,Option 68,1 [0],WL Auto,$FF,$4C,$4C
+146156,Option 68,1 [0],WL Rock,$FF,$4D,$4D
+146156,Option 68,1 [0],WL Tow,$FF,$4E,$4E
+146156,Option 68,1 [0],WL Sand,$FF,$4F,$4F
+146156,Option 68,1 [0],WL SRT TrackHawk,$FF,$A5,$A5
+146156,Option 68,1 [0],WL SRT Supercharged,$FF,$B2,$B2
+155401,_After_Market_ECM_Detected_TC13675,0 [2],Default,$3,$0,$0
+155401,_After_Market_ECM_Detected_TC13675,0 [2],Reserved,$3,$1,$1
+155401,_After_Market_ECM_Detected_TC13675,0 [2],After Market ECM Detected,$3,$2,$2
+155401,_After_Market_ECM_Detected_TC13675,0 [2],SNA,$3,$3,$3
+155458,Option 73,0 [3],Increasing_0,$7,$0,$0
+155458,Option 73,0 [3],Increasing_1,$7,$1,$1
+155458,Option 73,0 [3],Increasing_2,$7,$2,$2
+155458,Option 73,0 [3],Increasing_3,$7,$3,$3
+155458,Option 73,0 [3],Increasing_4,$7,$4,$4
+155458,Option 73,0 [3],Increasing_5,$7,$5,$5
+155458,Option 73,0 [3],Increasing_6,$7,$6,$6
+155458,Option 73,0 [3],Increasing_7,$7,$7,$7
+155461,Option 72,0 [2],Absent,$3,$0,$0
+155461,Option 72,0 [2],Type1 (Headlamp_without_OFF),$3,$1,$1
+155461,Option 72,0 [2],Type2 (Headlamp_with_OFF),$3,$2,$2
+155512,Option 74,0 [1],Without Direction (2  levels),$1,$0,$0
+155512,Option 74,0 [1],With Direction (3  levels),$1,$1,$1
+155515,Option 75,0 [3],Absent,$7,$0,$0
+155515,Option 75,0 [3],Type 1 (Present),$7,$1,$1
+155518,Option 76,0 [3],Absent,$7,$0,$0
+155518,Option 76,0 [3],1  USB,$7,$1,$1
+155518,Option 76,0 [3],2  USB,$7,$2,$2
+155518,Option 76,0 [3],3  USB,$7,$3,$3
+155518,Option 76,0 [3],4  USB,$7,$4,$4
+155518,Option 76,0 [3],5  USB,$7,$5,$5
+155518,Option 76,0 [3],6  USB,$7,$6,$6
+155518,Option 76,0 [3],7  USB,$7,$7,$7
+157927,_WakeUp_Reason_TC141848,1 [0],None,$FF,$00,$00
+157927,_WakeUp_Reason_TC141848,1 [0],"IgnRunStartSense.Info = ""Enable""",$FF,$01,$01
+157927,_WakeUp_Reason_TC141848,1 [0],CmdIgnSts from Initialization/IGN_LK to ACC/RUN/START,$FF,$02,$02
+157927,_WakeUp_Reason_TC141848,1 [0],HazardSwitch.Info = ON,$FF,$03,$03
+157927,_WakeUp_Reason_TC141848,1 [0],DrvDoorAjar.Switch Transition,$FF,$04,$04
+157927,_WakeUp_Reason_TC141848,1 [0],DrvDoor2Ajar.Switch Transition,$FF,$05,$05
+157927,_WakeUp_Reason_TC141848,1 [0],PsngrDoorAjar.Switch Transition,$FF,$06,$06
+157927,_WakeUp_Reason_TC141848,1 [0],LR_DoorAjar.Switch Transition,$FF,$07,$07
+157927,_WakeUp_Reason_TC141848,1 [0],RR_DoorAjar.Switch Transition,$FF,$08,$08
+157927,_WakeUp_Reason_TC141848,1 [0],TrunkAjar.Switch Transition,$FF,$09,$09
+157927,_WakeUp_Reason_TC141848,1 [0],BonnetAjar.Switch Transition,$FF,$0A,$0A
+157927,_WakeUp_Reason_TC141848,1 [0],RAPHandle.Req,$FF,$0B,$0B
+157927,_WakeUp_Reason_TC141848,1 [0],MainLightSelector.Req: OFF or AUTO to another position,$FF,$0C,$0C
+157927,_WakeUp_Reason_TC141848,1 [0],STEERING_COLUMN.HiBmLvr_Stat = HIBM_FLASH_ON_PSD,$FF,$0D,$0D
+157927,_WakeUp_Reason_TC141848,1 [0],LowBeamSts.Info -> SET,$FF,$0E,$0E
+157927,_WakeUp_Reason_TC141848,1 [0],ParkingLightSts.Info -> SET,$FF,$0F,$0F
+157927,_WakeUp_Reason_TC141848,1 [0],FlashToPass.Info -> SET,$FF,$10,$10
+157927,_WakeUp_Reason_TC141848,1 [0],RemStActvSts -> Remote Start Active,$FF,$11,$11
+157927,_WakeUp_Reason_TC141848,1 [0],Fuel Door Release Switch/Button,$FF,$12,$12
+157927,_WakeUp_Reason_TC141848,1 [0],ENGINE_FD_8.RefuelEvent = 1 (pending) or 2 (true),$FF,$13,$13
+157927,_WakeUp_Reason_TC141848,1 [0],OHC_1.Front_Int_LG_Sw = 1,$FF,$14,$14
+157927,_WakeUp_Reason_TC141848,1 [0],HFRM_1.RearKick,$FF,$15,$15
+157927,_WakeUp_Reason_TC141848,1 [0],LeakCheckTimerExpired,$FF,$16,$16
+157927,_WakeUp_Reason_TC141848,1 [0],"Horn.Req= ""Not Pressed"" -> ""Pressed""",$FF,$17,$17
+157927,_WakeUp_Reason_TC141848,1 [0],Comfort_Enable_Time not = 0,$FF,$18,$18
+157927,_WakeUp_Reason_TC141848,1 [0],CmdIgnSts = ACC/RUN/START,$FF,$19,$19
+157927,_WakeUp_Reason_TC141848,1 [0],ENGINE_FD_8.LeakTestSts = 1,$FF,$1A,$1A
+157927,_WakeUp_Reason_TC141848,1 [0],Non-Default Diagnostic Session,$FF,$1B,$1B
+157927,_WakeUp_Reason_TC141848,1 [0],SBMRL_A1.RL_Lk_Sw = LK_RQ or UNLK_RQ,$FF,$1C,$1C
+157927,_WakeUp_Reason_TC141848,1 [0],SBMRR_A1.RR_Lk_Sw = LK_RQ or UNLK_RQ,$FF,$1D,$1D
+157927,_WakeUp_Reason_TC141848,1 [0],FD-CAN1,$FF,$1E,$1E
+157927,_WakeUp_Reason_TC141848,1 [0],FD-CAN2,$FF,$1F,$1F
+157927,_WakeUp_Reason_TC141848,1 [0],FD-CAN3,$FF,$20,$20
+157927,_WakeUp_Reason_TC141848,1 [0],FD-CAN4,$FF,$21,$21
+157927,_WakeUp_Reason_TC141848,1 [0],BH-CAN,$FF,$22,$22
+157927,_WakeUp_Reason_TC141848,1 [0],C-CAN1,$FF,$23,$23
+157927,_WakeUp_Reason_TC141848,1 [0],EVAP_SWC,$FF,$24,$24
+157927,_WakeUp_Reason_TC141848,1 [0],FUEL_DR_REL_SWC,$FF,$25,$25
+157927,_WakeUp_Reason_TC141848,1 [0],Other Software Factory Software Component (SWC),$FF,$26,$26
+157927,_WakeUp_Reason_TC141848,1 [0],OHC_1.Front_Map_LGT_RT_Sw = pressed,$FF,$27,$27
+157927,_WakeUp_Reason_TC141848,1 [0],OHC_1.Front_Map_LGT_LT_Sw = pressed,$FF,$28,$28
+157927,_WakeUp_Reason_TC141848,1 [0],Fog Lights Signal,$FF,$29,$29
+157927,_WakeUp_Reason_TC141848,1 [0],OHC_1.OHC_DOME_STAT = DOME_ON OR DOME_DEFEAT,$FF,$30,$30
+157927,_WakeUp_Reason_TC141848,1 [0],ASBM2_A1.Screen_Open_Close = 1 (pressed),$FF,$31,$31
+157927,_WakeUp_Reason_TC141848,1 [0],Diagnostic Message Routing (DMR) Wake-Up Reason,$FF,$32,$32
+161446,Mirroring Table Coding,1 [0],FDCAN4-to-FDCAN1,$FF,$01,$01
+161446,Mirroring Table Coding,1 [0],RESERVED,$FF,$02,$02
+161446,Mirroring Table Coding,1 [0],RESERVED,$FF,$03,$03
+161446,Mirroring Table Coding,1 [0],RESERVED,$FF,$04,$04
+161446,Mirroring Table Coding,1 [0],RESERVED,$FF,$05,$05
+161446,Mirroring Table Coding,1 [0],RESERVED,$FF,$06,$06
+161446,Mirroring Table Coding,1 [0],RESERVED,$FF,$07,$07
+161446,Mirroring Table Coding,1 [0],RESERVED,$FF,$08,$08
+161446,Mirroring Table Coding,1 [0],RESERVED,$FF,$09,$09
+161446,Mirroring Table Coding,1 [0],Mirroring disabled,$FF,$FF,$FF
+161449,Routing Mirroring Status,2 [0],FDCAN4-to-FDCAN1,$FFFF,$030C,$030C
+161449,Routing Mirroring Status,2 [0],RESERVED,$FFFF,$0C04,$0C04
+161449,Routing Mirroring Status,2 [0],RESERVED,$FFFF,$43B0,$43B0
+161449,Routing Mirroring Status,2 [0],RESERVED,$FFFF,$43B1,$43B1
+161449,Routing Mirroring Status,2 [0],RESERVED,$FFFF,$43B2,$43B2
+161449,Routing Mirroring Status,2 [0],RESERVED,$FFFF,$43B3,$43B3
+161449,Routing Mirroring Status,2 [0],RESERVED,$FFFF,$43B4,$43B4
+161449,Routing Mirroring Status,2 [0],RESERVED,$FFFF,$43B5,$43B5
+161449,Routing Mirroring Status,2 [0],No mirroring configured,$FFFF,$FFFF,$FFFF
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],INHIBIT DEFAULT,$FF,$00,$00
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],TIME OUT RUN,$FF,$01,$01
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],TIME OUT CUST MODE,$FF,$02,$02
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],KEY IN RUN,$FF,$03,$03
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],ORV DOOR AJAR,$FF,$04,$04
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],PASS DOOR AJAR,$FF,$05,$05
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],LB DOOR AJAR,$FF,$06,$06
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],RR DOOR AJAR,$FF,$07,$07
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],START COUNTER,$FF,$08,$08
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],FAIL COUNTER,$FF,$09,$09
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],LOW RPM SHUTDOWN,$FF,$0A,$0A
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],KEY IN IGN,$FF,$0B,$0B
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],BRAKE PRESSED,$FF,$0C,$0C
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],HAZARD LAMP ON,$FF,$0D,$0D
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],NOT IN PARK,$FF,$0E,$0E
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],VEH SPEED HIGH,$FF,$0F,$0F
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],HOOD AJAR,$FF,$10,$10
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],TRUNK LIFTGATE,$FF,$11,$11
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],VTA ALARM,$FF,$12,$12
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Panic Mode,$FF,$13,$13
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Battery Voltage High,$FF,$14,$14
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Battery Voltage Low,$FF,$15,$15
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Power Loss,$FF,$16,$16
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],MIL On,$FF,$17,$17
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Oil Pressure Low,$FF,$18,$18
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Coolant Temp High,$FF,$19,$19
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],RPM Too High,$FF,$1A,$1A
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Crank No Start,$FF,$1B,$1B
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],RKE Off Message,$FF,$1C,$1C
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],RS DISABLED PREV,$FF,$1D,$1D
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Not Configured,$FF,$1E,$1E
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],No Hood Switch,$FF,$1F,$1F
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],No Auto Trans,$FF,$20,$20
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Not Enabled,$FF,$21,$21
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Invalid Key,$FF,$22,$22
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Ignition SNA,$FF,$23,$23
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Ignition Not In Lock,$FF,$24,$24
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Glow Plug Timeout,$FF,$25,$25
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],Low Fuel,$FF,$26,$26
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],ETC Lamp ON,$FF,$27,$27
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],LOGISTIC MODE,$FF,$28,$28
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],COLD START LAMP FLASH,$FF,$29,$29
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],ESL FAILURE,$FF,$2A,$2A
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],FAIL HCSS,$FF,$2C,$2C
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],FOTA INSTALL FAIL,$FF,$2D,$2D
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],EPB NO RESP,$FF,$3E,$3E
+161452,_Remote_Start_InhibitAbort_Cause,1 [0],SNA,$FF,$3F,$3F
+163616,Option 88,0 [1],Not Active,$1,$0,$0
+163616,Option 88,0 [1],Active,$1,$1,$1
+163619,Option 87,0 [2],None,$3,$0,$0
+163619,Option 87,0 [2],Welcome,$3,$1,$1
+163619,Option 87,0 [2],Welcome and Departure,$3,$2,$2
+163619,Option 87,0 [2],Not Used,$3,$3,$3
+163622,Option 61,0 [2],Invalid,$3,$0,$0
+163622,Option 61,0 [2],Type 1 (Leather),$3,$1,$1
+163622,Option 61,0 [2],Type  2 (Vinyl),$3,$2,$2
+163622,Option 61,0 [2],Type 3 (Wood),$3,$3,$3
+163628,Option 90,0 [2],Not Present,$3,$0,$0
+163628,Option 90,0 [2],Lane Departure Warning,$3,$1,$1
+163628,Option 90,0 [2],Lane Departure Warning + Lane Keep Assist,$3,$2,$2
+163628,Option 90,0 [2],Active Lane Management,$3,$3,$3
+163631,Option 77,0 [2],Absent,$3,$0,$0
+163631,Option 77,0 [2],Single Actuator,$3,$1,$1
+163631,Option 77,0 [2],Double Actuator,$3,$2,$2
+163634,Option 92,0 [2],Absent,$3,$0,$0
+163634,Option 92,0 [2],Hardwired,$3,$1,$1
+163634,Option 92,0 [2],Virtual (CAN/LIN),$3,$2,$2
+163634,Option 92,0 [2],Hardwire - only TBM call,$3,$3,$3
+163637,Option 78,0 [1],Digital,$1,$0,$0
+163637,Option 78,0 [1],Analog,$1,$1,$1
+163640,Option 91,0 [3],Absent,$7,$0,$0
+163640,Option 91,0 [3],Hard-wired – TBM direct handling,$7,$1,$1
+163640,Option 91,0 [3],Hard-wired – HU selection,$7,$2,$2
+163640,Option 91,0 [3],Remote – TBM direct handing,$7,$3,$3
+163640,Option 91,0 [3],Remote – HU selection,$7,$4,$4
+163643,Option 63,0 [4],Invalid,$F,$0,$0
+163643,Option 63,0 [4],"17"" NAFTA NAO Base (BRY)",$F,$1,$1
+163643,Option 63,0 [4],"17"" NAFTA NAO (BRF)",$F,$2,$2
+163643,Option 63,0 [4],"18"" NAFTA NAO Lightweight (BR1)",$F,$3,$3
+163643,Option 63,0 [4],"18"" NAO w/FNC (BR2)",$F,$4,$4
+163643,Option 63,0 [4],"20"" SRT (BR4)",$F,$5,$5
+163643,Option 63,0 [4],"20"" Low Met (BR8)",$F,$6,$6
+163646,Option 95,1 [0],Type 1,$FF,$00,$00
+163646,Option 95,1 [0],Type 2,$FF,$01,$01
+163652,Option 79,0 [3],None/Position DRL,$7,$0,$0
+163652,Option 79,0 [3],High Beam DRL,$7,$1,$1
+163652,Option 79,0 [3],Low Beam DRL,$7,$2,$2
+163652,Option 79,0 [3],Turn Signal DRL,$7,$3,$3
+163652,Option 79,0 [3],Fog Lamp DRL,$7,$4,$4
+163652,Option 79,0 [3],Dedicated DRL,$7,$5,$5
+163652,Option 79,0 [3],SRT Light Bar DRL,$7,$6,$6
+163652,Option 79,0 [3],Turn and Position DRL,$7,$7,$7
+163655,Option 80,0 [1],Low End Fog light,$1,$0,$0
+163655,Option 80,0 [1],High End Fog light,$1,$1,$1
+163658,Option 93,0 [1],Logic 1 (ADAS Normal Cruise Control Absent ),$1,$0,$0
+163658,Option 93,0 [1],Logic 2 (ADAS Normal Cruise Control  Present ),$1,$1,$1
+163661,Option 97,0 [1],Customer Selectable Setting,$1,$0,$0
+163661,Option 97,0 [1],Gear Position Based,$1,$1,$1
+163664,Option 96,0 [2],None,$3,$0,$0
+163664,Option 96,0 [2],Passive,$3,$1,$1
+163664,Option 96,0 [2],Active-Integrated,$3,$2,$2
+163664,Option 96,0 [2],Active-Standalone,$3,$3,$3
+163670,Option 98,0 [2],Absent,$3,$0,$0
+163670,Option 98,0 [2],Present Front,$3,$1,$1
+163670,Option 98,0 [2],Present Rear,$3,$2,$2
+163670,Option 98,0 [2],Present Front And Rear,$3,$3,$3
+163673,Option 83,0 [1],Not Set,$1,$0,$0
+163673,Option 83,0 [1],Set,$1,$1,$1
+163682,Option 86,0 [3],NAFTA,$7,$0,$0
+163682,Option 86,0 [3],EMEA,$7,$1,$1
+163682,Option 86,0 [3],LATAM,$7,$2,$2
+163682,Option 86,0 [3],APAC,$7,$3,$3
+163691,Option 85,0 [5],None,$1F,$0,$0
+163691,Option 85,0 [5],Theme 1,$1F,$1,$1
+163691,Option 85,0 [5],Theme 2,$1F,$2,$2
+163709,Option 89,0 [2],Disabled,$3,$0,$0
+163709,Option 89,0 [2],Type 1,$3,$1,$1
+163709,Option 89,0 [2],Type 2,$3,$2,$2
+163709,Option 89,0 [2],Type 3,$3,$3,$3
+164302,Type_Of_Vehicle,1 [0],M161_M156_M157 / M161_M156_M157,$FF,$01,$01
+164302,Type_Of_Vehicle,1 [0],Alfa / Alfa,$FF,$02,$02
+164302,Type_Of_Vehicle,1 [0],FF / FF,$FF,$03,$03
+164302,Type_Of_Vehicle,1 [0],WL / WL,$FF,$04,$04
+164302,Type_Of_Vehicle,1 [0],WS / WS,$FF,$05,$05
+164302,Type_Of_Vehicle,1 [0],MP / MP,$FF,$06,$06
+164302,Type_Of_Vehicle,1 [0],MASAH / MASAH,$FF,$07,$07
+164302,Type_Of_Vehicle,1 [0],SNA,$FF,$FF,$FF
+164303,ASBM,0 [2],NOT Pressed / NOT_PSD,$3,$0,$0
+164303,ASBM,0 [2],Pressed / PSD,$3,$1,$1
+164303,ASBM,0 [2],SNA,$3,$3,$3
+164304,TRAC_RQ,0 [2],NOT Pressed / NOT_PSD,$3,$0,$0
+164304,TRAC_RQ,0 [2],Pressed / PSD,$3,$1,$1
+164304,TRAC_RQ,0 [2],SNA,$3,$3,$3
+167647,Overheated,0 [1],No_Fault,$1,$0,$0
+167647,Overheated,0 [1],Over_Temp,$1,$1,$1
+167865,Option 111,0 [4],Absent,$F,$0,$0
+167865,Option 111,0 [4],"7"" 1280x768",$F,$1,$1
+167865,Option 111,0 [4],"8.4"" 1024x768",$F,$2,$2
+167865,Option 111,0 [4],"10.1"" 1920x1200",$F,$3,$3
+167865,Option 111,0 [4],"10.1"" 1200x1920",$F,$4,$4
+167865,Option 111,0 [4],"10.25"" 1920x720",$F,$5,$5
+167865,Option 111,0 [4],"12"" 1920x1200",$F,$6,$6
+167865,Option 111,0 [4],"12"" 1200x1920",$F,$7,$7
+167865,Option 111,0 [4],"12.3"" 1920x720",$F,$8,$8
+167871,Option 110,0 [2],Absent,$3,$0,$0
+167871,Option 110,0 [2],Horizontal without Memory,$3,$1,$1
+167871,Option 110,0 [2],Horizontal and Vertical without Memory,$3,$2,$2
+167871,Option 110,0 [2],Horizontal and Vertical with Memory,$3,$3,$3
+167873,Option 109,0 [4],Absent,$F,$0,$0
+167873,Option 109,0 [4],"cushion, height, and backrest adjustment",$F,$1,$1
+167873,Option 109,0 [4],"cushion, height, and tilt adjustment",$F,$2,$2
+167873,Option 109,0 [4],"cushion, height, tilt, and backrest adjustment",$F,$3,$3
+167873,Option 109,0 [4],"cushion, height, tilt, backrest, cushion ext., and back bolsters adjustment",$F,$4,$4
+167873,Option 109,0 [4],"cushion, height, tilt, backrest, cushion ext., cushion bolsters, and horizontal and vertical headrest adjustment",$F,$5,$5
+167873,Option 109,0 [4],"cushion, height, tilt, backrest, cushion ext., cushion and back bolsters, horizontal and vertical headrest adjustment",$F,$6,$6
+167874,Option 99,0 [4],Type 1 (Suede),$F,$1,$1
+167874,Option 99,0 [4],Type 2 (Leather),$F,$2,$2
+167874,Option 99,0 [4],Type 3 (Perf Suede),$F,$3,$3
+167874,Option 99,0 [4],Type 4 (Perf Leather),$F,$4,$4
+167874,Option 99,0 [4],Type 5 (Premium Perf Leather),$F,$5,$5
+167874,Option 99,0 [4],(Reserved),$F,$6,$6
+167874,Option 99,0 [4],(Reserved,$F,$7,$7
+167875,Option 101,0 [2],1  Level,$3,$0,$0
+167875,Option 101,0 [2],2 Levels,$3,$1,$1
+167875,Option 101,0 [2],3 Levels,$3,$2,$2
+167876,Option 100,0 [4],Absent,$F,$0,$0
+167876,Option 100,0 [4],Type 1 (Suede),$F,$1,$1
+167876,Option 100,0 [4],Type 2 (Leather),$F,$2,$2
+167876,Option 100,0 [4],Type 3 (Perf Suede),$F,$3,$3
+167876,Option 100,0 [4],Type 4 (Perf Leather),$F,$4,$4
+167876,Option 100,0 [4],Type 5 (Premium Perf Leather),$F,$5,$5
+167876,Option 100,0 [4],(Reserved),$F,$6,$6
+167876,Option 100,0 [4],(Reserved,$F,$7,$7
+167877,Option 102,0 [3],None/Level 1,$7,$0,$0
+167877,Option 102,0 [3],Level 2,$7,$1,$1
+167877,Option 102,0 [3],Level 2 Plus,$7,$2,$2
+167878,Option 104,0 [2],Absent,$3,$0,$0
+167878,Option 104,0 [2],Power Non Memory,$3,$1,$1
+167878,Option 104,0 [2],Power Memory,$3,$2,$2
+167879,Option 112,0 [2],Absent,$3,$0,$0
+167879,Option 112,0 [2],Type1,$3,$1,$1
+167879,Option 112,0 [2],Type2,$3,$2,$2
+167879,Option 112,0 [2],Type3,$3,$3,$3
+167880,Option 105,0 [3],Logic 1 NHTSA Enable Warning,$7,$0,$0
+167880,Option 105,0 [3],Logic 2 NAFTA Disable Warning,$7,$1,$1
+167880,Option 105,0 [3],Logic 3 ECE Enable Warning,$7,$2,$2
+167880,Option 105,0 [3],Logic 4 Other Disable Warning,$7,$3,$3
+167880,Option 105,0 [3],Logic 5 CHINA Enable Warning,$7,$4,$4
+167881,Option 103,0 [4],None,$F,$0,$0
+167881,Option 103,0 [4],Type 1,$F,$1,$1
+167881,Option 103,0 [4],Type 2,$F,$2,$2
+167881,Option 103,0 [4],Type 3,$F,$3,$3
+167881,Option 103,0 [4],Type 4,$F,$4,$4
+167881,Option 103,0 [4],Type 5,$F,$5,$5
+167881,Option 103,0 [4],Type 6,$F,$6,$6
+167881,Option 103,0 [4],Type 7,$F,$7,$7
+167881,Option 103,0 [4],Type 8,$F,$8,$8
+167881,Option 103,0 [4],Type 9,$F,$9,$9
+167881,Option 103,0 [4],Type 10,$F,$A,$A
+167881,Option 103,0 [4],Type 11,$F,$B,$B
+167881,Option 103,0 [4],Type 12,$F,$C,$C
+167882,Option 108,0 [1],2_Doors_PE,$1,$0,$0
+167882,Option 108,0 [1],4_Doors_PE,$1,$1,$1
+167883,Option 107,0 [1],Unlock Doors after Vehicle Speed,$1,$0,$0
+167883,Option 107,0 [1],Unlock Doors Immediately below 512kph,$1,$1,$1
+167884,Option 113,0 [3],Absent,$7,$0,$0
+167884,Option 113,0 [3],NA,$7,$1,$1
+167884,Option 113,0 [3],EMEA,$7,$2,$2
+167884,Option 113,0 [3],LATAM,$7,$3,$3
+167884,Option 113,0 [3],APAC,$7,$4,$4
+168924,Not Used,2 [0],Not Used,$FFFF,$0000,$0000
+168924,Not Used,2 [0],Invalid,$FFFF,$0001,$FFFF
+168925,Option 94,0 [3],Absent,$7,$0,$0
+168925,Option 94,0 [3],"Type1  - SGW, TBM,CADM, CADM2",$7,$1,$1
+168925,Option 94,0 [3],"Type 2  - Big Target(ETHERNET) SGW, TBM , CADM, CADM2. Small target (CAN_FD) ECM, TCM, EPS, BSM, ORC, HCP, AHCP, BPCM, IDCM",$7,$2,$2
+168925,Option 94,0 [3],Type 3,$7,$3,$3
+168925,Option 94,0 [3],Type 4,$7,$4,$4
+168925,Option 94,0 [3],Type 5,$7,$5,$5
+168925,Option 94,0 [3],Type 6,$7,$6,$6
+168925,Option 94,0 [3],Type 7,$7,$7,$7
+169703,overtemp_detected,0 [1],No_Fault,$1,$0,$0
+169703,overtemp_detected,0 [1],Over_Temp,$1,$1,$1
+169704,Not_Authenticated_Authenticated,1 [0],Not Authenticated,$FF,$00,$00
+169704,Not_Authenticated_Authenticated,1 [0],Authenticated,$FF,$01,$01
+169848,PRESSED/UNPRESED,0 [1],UnPressed,$1,$0,$0
+169848,PRESSED/UNPRESED,0 [1],Pressed,$1,$1,$1
+170120,Option 18,0 [4],Invalid,$F,$0,$0
+170120,Option 18,0 [4],Type 1 (WL74 =2965),$F,$1,$1
+170120,Option 18,0 [4],Type 2 (WL75,$F,$2,$2
+170121,Option 29,0 [2],Absent,$3,$0,$0
+170121,Option 29,0 [2],Drive Selector,$3,$1,$1
+170121,Option 29,0 [2],Terrain Selector,$3,$2,$2
+170122,Option 28,0 [2],Invalid,$3,$0,$0
+170122,Option 28,0 [2],Track 1,$3,$1,$1
+170122,Option 28,0 [2],Track 2,$3,$2,$2
+170123,Option 31,0 [3],Not Applicable,$7,$0,$0
+170123,Option 31,0 [3],Export,$7,$1,$1
+170123,Option 31,0 [3],PHEV,$7,$2,$2
+170123,Option 31,0 [3],PHEV Export,$7,$3,$3
+170123,Option 31,0 [3],AMS,$7,$4,$4
+170123,Option 31,0 [3],High Performance,$7,$5,$5
+170124,Option 30,0 [3],Not Applicable,$7,$0,$0
+170124,Option 30,0 [3],Steel Suspension,$7,$1,$1
+170124,Option 30,0 [3],Air Suspension,$7,$2,$2
+170124,Option 30,0 [3],Trailhawk Suspension,$7,$3,$3
+170124,Option 30,0 [3],Load-leveling (Nivomat) rear shocks (NAW SER),$7,$4,$4
+170125,Option 32,0 [3],Invalid,$7,$0,$0
+170125,Option 32,0 [3],Type1 (18.5kN MOC),$7,$1,$1
+170125,Option 32,0 [3],Tyep 2 (25 kN MOC),$7,$2,$2
+170125,Option 32,0 [3],Type3,$7,$3,$3
+170127,Option 20,0 [2],Absent,$3,$0,$0
+170127,Option 20,0 [2],Manual,$3,$1,$1
+170127,Option 20,0 [2],Automatic,$3,$2,$2
+170128,Option 35,0 [5],Not Applicable / TYPE_NA,$1F,$0,$0
+170128,Option 35,0 [5],4 pos Elec Rang Selc/TYPE_ERS4,$1F,$1,$1
+170128,Option 35,0 [5],4 pos Autostick / TYPE_AS4,$1F,$2,$2
+170128,Option 35,0 [5],5 pos Elec Rang Selc/TYPE_ERS5,$1F,$3,$3
+170128,Option 35,0 [5],5 pos Autostick / TYPE_AS5,$1F,$4,$4
+170128,Option 35,0 [5],5 pos Standard(PRNDL)/TYPE_ATX5,$1F,$5,$5
+170128,Option 35,0 [5],6 pos Standard (PRND3LorPRND21)/TYPE_ATX6,$1F,$6,$6
+170128,Option 35,0 [5],7 pos Standard (PRND321) / TYPE_ATX7,$1F,$7,$7
+170128,Option 35,0 [5],4 pos Elec Rang Selc w EnableSw / TYPE_ERS4ESW,$1F,$8,$8
+170128,Option 35,0 [5],7 position monostable shifter PRNDS type / TYPE_MS7S,$1F,$9,$9
+170128,Option 35,0 [5],7 position monostable shifter PRNDL type / TYPE_MS7L,$1F,$A,$A
+170128,Option 35,0 [5],5 pos Rotary Eshifter PRNDL/ TYPE_RES5L,$1F,$B,$B
+170128,Option 35,0 [5],5 pos Rotary Eshifter PRNDS/ TYPE_RES5S,$1F,$C,$C
+170128,Option 35,0 [5],Signal not available/SNA,$1F,$D,$D
+170129,Option 40,0 [2],None,$3,$0,$0
+170129,Option 40,0 [2],ERS present,$3,$1,$1
+170129,Option 40,0 [2],Autostick present,$3,$2,$2
+170131,Option 39,0 [3],Not valid,$7,$0,$0
+170131,Option 39,0 [3],MTX,$7,$1,$1
+170131,Option 39,0 [3],MTA (Robotized Gearbox),$7,$2,$2
+170131,Option 39,0 [3],DDCT,$7,$3,$3
+170131,Option 39,0 [3],ATX,$7,$4,$4
+170134,Option 38,0 [5],Invalid,$1F,$0,$0
+170134,Option 38,0 [5],Type1 (8HP75),$1F,$1,$1
+170134,Option 38,0 [5],Type2 (850RE),$1F,$2,$2
+170134,Option 38,0 [5],Type3 (8HP95),$1F,$3,$3
+170134,Option 38,0 [5],Type4 (8HP75 PHEV),$1F,$4,$4
+170135,Option 21,0 [2],Absent,$3,$0,$0
+170135,Option 21,0 [2],Present Monostage,$3,$1,$1
+170135,Option 21,0 [2],Present Dual Stage,$3,$2,$2
+170135,Option 21,0 [2],Present Tri Stage,$3,$3,$3
+170136,Option 37,0 [3],No Tcase,$7,$0,$0
+170136,Option 37,0 [3],Tcase Hi Ratio 1:1,$7,$1,$1
+170136,Option 37,0 [3],Special Tcase Hi Ratio 1,$7,$2,$2
+170136,Option 37,0 [3],Special Tcase Hi Ratio 2,$7,$3,$3
+170136,Option 37,0 [3],Special Tcase Hi Ratio 3,$7,$4,$4
+170136,Option 37,0 [3],SNA,$7,$7,$7
+170137,Option 7,0 [1],Short,$1,$0,$0
+170137,Option 7,0 [1],Long,$1,$1,$1
+170138,Option 6,0 [3],Invalid,$7,$0,$0
+170138,Option 6,0 [3],Gasoline,$7,$1,$1
+170138,Option 6,0 [3],Diesel,$7,$2,$2
+170138,Option 6,0 [3],CNG,$7,$3,$3
+170138,Option 6,0 [3],GPL,$7,$4,$4
+170138,Option 6,0 [3],Electric,$7,$5,$5
+170138,Option 6,0 [3],Hybrid,$7,$6,$6
+170138,Option 6,0 [3],Flex,$7,$7,$7
+170140,Option 5,0 [1],Enable,$1,$0,$0
+170140,Option 5,0 [1],Disable,$1,$1,$1
+170142,Option 41,0 [3],ShortTimeGap_ kph_160Max,$7,$0,$0
+170142,Option 41,0 [3],ShortimeGap_ mph_160Max,$7,$1,$1
+170142,Option 41,0 [3],LargeTimeGap_kph_160Max,$7,$2,$2
+170142,Option 41,0 [3],LargeTimeGap_mph_160Max,$7,$3,$3
+170142,Option 41,0 [3],ShortTimeGap_ kph_200Max,$7,$4,$4
+170142,Option 41,0 [3],ShortimeGap_ mph_200Max,$7,$5,$5
+170142,Option 41,0 [3],LargeTimeGap_kph_200Max,$7,$6,$6
+170142,Option 41,0 [3],LargeTimeGap_mph_200Max,$7,$7,$7
+170143,Option 9,0 [2],Absent,$3,$0,$0
+170143,Option 9,0 [2],Front Seats,$3,$1,$1
+170143,Option 9,0 [2],Front And Rear Seats,$3,$2,$2
+170143,Option 9,0 [2],Not Used,$3,$3,$3
+170144,Option 8,0 [1],Disable,$1,$0,$0
+170144,Option 8,0 [1],Enable,$1,$1,$1
+170145,Option 22,0 [2],Weight Sensor,$3,$0,$0
+170145,Option 22,0 [2],OCS,$3,$1,$1
+170145,Option 22,0 [2],PPD,$3,$2,$2
+170145,Option 22,0 [2],SBR,$3,$3,$3
+170146,Option 42,0 [3],Not Set,$7,$0,$0
+170146,Option 42,0 [3],Laredo/Limited/Summit,$7,$1,$1
+170146,Option 42,0 [3],Trailhawk/Overland,$7,$2,$2
+170147,Option 10,0 [3],Absent,$7,$0,$0
+170147,Option 10,0 [3],City,$7,$1,$1
+170147,Option 10,0 [3],SPORT (LIN 1),$7,$2,$2
+170147,Option 10,0 [3],Eco,$7,$3,$3
+170147,Option 10,0 [3],City_Eco,$7,$4,$4
+170147,Option 10,0 [3],SPORT (LIN 2),$7,$5,$5
+170148,Option 43,1 [0],Invalid,$FF,$00,$00
+170148,Option 43,1 [0],343 (33 Hex),$FF,$33,$33
+170148,Option 43,1 [0],327FL (34 Hex),$FF,$34,$34
+170148,Option 43,1 [0],226 (35 Hex),$FF,$35,$35
+170148,Option 43,1 [0],PF (50 Hex),$FF,$50,$50
+170148,Option 43,1 [0],KL/K4  (51 Hex),$FF,$51,$51
+170148,Option 43,1 [0],UF (52 Hex),$FF,$52,$52
+170148,Option 43,1 [0],UT (53 Hex),$FF,$53,$53
+170148,Option 43,1 [0],334 (54 Hex),$FF,$54,$54
+170148,Option 43,1 [0],520 (55 Hex),$FF,$55,$55
+170148,Option 43,1 [0],551 /M1 (56 Hex),$FF,$56,$56
+170148,Option 43,1 [0],338 (57 Hex),$FF,$57,$57
+170148,Option 43,1 [0],521 (58 Hex),$FF,$58,$58
+170148,Option 43,1 [0],636 VM (59 Hex),$FF,$59,$59
+170148,Option 43,1 [0],356 (5A Hex),$FF,$5A,$5A
+170148,Option 43,1 [0],952 (5B Hex),$FF,$5B,$5B
+170148,Option 43,1 [0],341 (5C Hex),$FF,$5C,$5C
+170148,Option 43,1 [0],552/MP (5D Hex),$FF,$5D,$5D
+170148,Option 43,1 [0],949 (5E Hex),$FF,$5E,$5E
+170148,Option 43,1 [0],523 (5F Hex),$FF,$5F,$5F
+170148,Option 43,1 [0],358 (60 Hex),$FF,$60,$60
+170148,Option 43,1 [0],359 (61 Hex),$FF,$61,$61
+170148,Option 43,1 [0],553/M4 (62 Hex),$FF,$62,$62
+170148,Option 43,1 [0],556/M6 (63 Hex),$FF,$63,$63
+170148,Option 43,1 [0],K8 (64 Hex),$FF,$64,$64
+170148,Option 43,1 [0],WL (65 Hex),$FF,$65,$65
+170148,Option 43,1 [0],281 (66 Hex),$FF,$66,$66
+170148,Option 43,1 [0],363 (67 Hex),$FF,$67,$67
+170148,Option 43,1 [0],WS (68 Hex),$FF,$68,$68
+170148,Option 43,1 [0],332 (69 Hex),$FF,$69,$69
+170148,Option 43,1 [0],560 (6A Hex),$FF,$6A,$6A
+170149,Option 45,0 [1],5 Passengers,$1,$0,$0
+170149,Option 45,0 [1],6/7 Passengers,$1,$1,$1
+170150,Option 24,0 [2],Absent,$3,$0,$0
+170150,Option 24,0 [2],One Sensor,$3,$1,$1
+170150,Option 24,0 [2],Two Sensors,$3,$2,$2
+170151,Option 23,0 [2],Absent,$3,$0,$0
+170151,Option 23,0 [2],2 Lateral,$3,$1,$1
+170151,Option 23,0 [2],2 Lateral + 1 Central,$3,$2,$2
+170153,Option 12,0 [4],Invalid,$F,$0,$0
+170153,Option 12,0 [4],Type1 (2.0L I4 DOHC DI TURBO ENGINE W/ ESS),$F,$1,$1
+170153,Option 12,0 [4],Type2 (3.6L V6 24V VVT ENGINE UPG I W/ESS ),$F,$2,$2
+170153,Option 12,0 [4],Type3 (6.2L SUPERCHARGED HEMI V8 SRT ENGINE ),$F,$3,$3
+170153,Option 12,0 [4],Type4 (2.0L I4 DOHC DI TURBO PHEV ENGINE),$F,$4,$4
+170153,Option 12,0 [4],Type5 (3.0L I6 TURBO ENGINE W/ESS),$F,$5,$5
+170153,Option 12,0 [4],Type6 (5.7L V8 HEMI MDS ENGINE),$F,$6,$6
+170153,Option 12,0 [4],Type 7 (3.0L I6 HO Twin Turbo Engine),$F,$7,$7
+170154,Option 15,0 [2],Lift Gate,$3,$0,$0
+170154,Option 15,0 [2],2 Hinged Doors,$3,$1,$1
+170154,Option 15,0 [2],Powered Lift Gate,$3,$2,$2
+170155,Option 26,0 [2],Absent,$3,$0,$0
+170155,Option 26,0 [2],Full Speed FCW with Pedestrian/Cyclist Emergency Braking,$3,$1,$1
+170155,Option 26,0 [2],Full Speed FCW with Pedestrian Emergency Braking,$3,$2,$2
+170155,Option 26,0 [2],Full Speed Forward Collision Warning with Mitigation,$3,$3,$3
+170156,Option 14,0 [5],Invalid,$1F,$0,$0
+170156,Option 14,0 [5],Sedan,$1F,$1,$1
+170156,Option 14,0 [5],Station Wagon,$1F,$2,$2
+170156,Option 14,0 [5],Cargo,$1F,$3,$3
+170156,Option 14,0 [5],Combi,$1F,$4,$4
+170156,Option 14,0 [5],Panorama,$1F,$5,$5
+170156,Option 14,0 [5],Cabrio,$1F,$6,$6
+170156,Option 14,0 [5],Hatch,$1F,$7,$7
+170156,Option 14,0 [5],SUV,$1F,$8,$8
+170156,Option 14,0 [5],CUV,$1F,$9,$9
+170156,Option 14,0 [5],Truck,$1F,$A,$A
+170157,Option 25,0 [2],Absent,$3,$0,$0
+170157,Option 25,0 [2],ACC,$3,$1,$1
+170157,Option 25,0 [2],ACC with Stop,$3,$2,$2
+170157,Option 25,0 [2],ACC with Stop/Go,$3,$3,$3
+170158,Option 16,0 [1],Disabled,$1,$0,$0
+170158,Option 16,0 [1],Enabled,$1,$1,$1
+170159,Option 17,0 [2],Absent,$3,$0,$0
+170159,Option 17,0 [2],Horn,$3,$1,$1
+170159,Option 17,0 [2],Siren,$3,$2,$2
+170159,Option 17,0 [2],Not Used,$3,$3,$3
+170160,Option 27,0 [2],Type 1 ( 58/66),$3,$0,$0
+170160,Option 27,0 [2],Type 2 (64),$3,$1,$1
+170160,Option 27,0 [2],Type 3 (SRT 60/68),$3,$2,$2
+170181,Option 33,0 [3],FWD,$7,$0,$0
+170181,Option 33,0 [3],RWD,$7,$1,$1
+170181,Option 33,0 [3],Single Speed AWD,$7,$2,$2
+170181,Option 33,0 [3],2 Speed 4WD,$7,$3,$3
+170181,Option 33,0 [3],2 Speed 4WD with Elocker,$7,$4,$4
+170186,Option 34,0 [4],Invalid,$F,$0,$0
+170186,Option 34,0 [4],Type1 (3.45),$F,$1,$1
+170186,Option 34,0 [4],Type2 (3.70),$F,$2,$2
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],10 km/hr,$F,$0,$0
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],15 km/hr,$F,$1,$1
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],20 km/hr,$F,$2,$2
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],25 km/hr,$F,$3,$3
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],30 km/hr,$F,$4,$4
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],35 km/hr,$F,$5,$5
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],40 km/hr,$F,$6,$6
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],45 km/hr,$F,$7,$7
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],50 km/hr,$F,$8,$8
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],55 km/hr,$F,$9,$9
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],60 km/hr,$F,$A,$A
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],65 km/hr,$F,$B,$B
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],70 km/hr,$F,$C,$C
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],75 km/hr,$F,$D,$D
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],80 km/hr,$F,$E,$E
+170190,__Auto_High_Beam_Threshold_TC142274_TC142310,0 [4],85 km/hr,$F,$F,$F
+170191,__Reserved1_Byte_TC101102_TC141923,1 [0],Reserved,$FF,$00,$00
+170192,__Reserved4_bits_TC101110_TC141911,0 [4],Reserved,$F,$0,$0
+170193,__Reserved1_bit_TC101098_TC141914,0 [1],Reserved,$1,$0,$0
+170194,__DisableEnable_TC10766_TC19451,0 [1],Disable,$1,$0,$0
+170194,__DisableEnable_TC10766_TC19451,0 [1],Enable,$1,$1,$1
+170195,__Reserved2_bits_TC100866_TC141890,0 [2],Reserved,$3,$0,$0
+170197,__Set_Not_Set_TC112097_TC141893,0 [1],Not_Set,$1,$0,$0
+170197,__Set_Not_Set_TC112097_TC141893,0 [1],Set,$1,$1,$1
+170198,__SingleDouble_TC81173_TC141899,0 [1],Single,$1,$0,$0
+170198,__SingleDouble_TC81173_TC141899,0 [1],Double,$1,$1,$1
+170199,__Reserved3_bits_TC100854_TC141917,0 [3],Reserved,$7,$0,$0
+170200,_Headrest_Release_Time_TC142646,0 [6],100ms,$3F,$0,$0
+170200,_Headrest_Release_Time_TC142646,0 [6],150ms,$3F,$1,$1
+170200,_Headrest_Release_Time_TC142646,0 [6],200ms,$3F,$2,$2
+170200,_Headrest_Release_Time_TC142646,0 [6],250ms,$3F,$3,$3
+170200,_Headrest_Release_Time_TC142646,0 [6],300ms,$3F,$4,$4
+170200,_Headrest_Release_Time_TC142646,0 [6],350ms,$3F,$5,$5
+170200,_Headrest_Release_Time_TC142646,0 [6],400ms,$3F,$6,$6
+170200,_Headrest_Release_Time_TC142646,0 [6],450ms,$3F,$7,$7
+170200,_Headrest_Release_Time_TC142646,0 [6],500ms,$3F,$8,$8
+170200,_Headrest_Release_Time_TC142646,0 [6],550ms,$3F,$9,$9
+170200,_Headrest_Release_Time_TC142646,0 [6],600ms,$3F,$A,$A
+170200,_Headrest_Release_Time_TC142646,0 [6],650ms,$3F,$B,$B
+170200,_Headrest_Release_Time_TC142646,0 [6],700ms,$3F,$C,$C
+170200,_Headrest_Release_Time_TC142646,0 [6],750ms,$3F,$D,$D
+170200,_Headrest_Release_Time_TC142646,0 [6],800ms,$3F,$E,$E
+170200,_Headrest_Release_Time_TC142646,0 [6],850ms,$3F,$F,$F
+170200,_Headrest_Release_Time_TC142646,0 [6],900ms,$3F,$10,$10
+170200,_Headrest_Release_Time_TC142646,0 [6],950ms,$3F,$11,$11
+170200,_Headrest_Release_Time_TC142646,0 [6],1000ms,$3F,$12,$12
+170200,_Headrest_Release_Time_TC142646,0 [6],1050ms,$3F,$13,$13
+170200,_Headrest_Release_Time_TC142646,0 [6],1100ms,$3F,$14,$14
+170200,_Headrest_Release_Time_TC142646,0 [6],1150ms,$3F,$15,$15
+170200,_Headrest_Release_Time_TC142646,0 [6],1200ms,$3F,$16,$16
+170200,_Headrest_Release_Time_TC142646,0 [6],1250ms,$3F,$17,$17
+170200,_Headrest_Release_Time_TC142646,0 [6],1300ms,$3F,$18,$18
+170200,_Headrest_Release_Time_TC142646,0 [6],1350ms,$3F,$19,$19
+170200,_Headrest_Release_Time_TC142646,0 [6],1400ms,$3F,$1A,$1A
+170200,_Headrest_Release_Time_TC142646,0 [6],1450ms,$3F,$1B,$1B
+170200,_Headrest_Release_Time_TC142646,0 [6],1500ms,$3F,$1C,$1C
+170200,_Headrest_Release_Time_TC142646,0 [6],1550ms,$3F,$1D,$1D
+170200,_Headrest_Release_Time_TC142646,0 [6],1600ms,$3F,$1E,$1E
+170200,_Headrest_Release_Time_TC142646,0 [6],1650ms,$3F,$1F,$1F
+170200,_Headrest_Release_Time_TC142646,0 [6],1700ms,$3F,$20,$20
+170200,_Headrest_Release_Time_TC142646,0 [6],1750ms,$3F,$21,$21
+170200,_Headrest_Release_Time_TC142646,0 [6],1800ms,$3F,$22,$22
+170200,_Headrest_Release_Time_TC142646,0 [6],1850ms,$3F,$23,$23
+170200,_Headrest_Release_Time_TC142646,0 [6],1900ms,$3F,$24,$24
+170200,_Headrest_Release_Time_TC142646,0 [6],1950ms,$3F,$25,$25
+170200,_Headrest_Release_Time_TC142646,0 [6],2000ms,$3F,$26,$26
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],10°,$F,$0,$0
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],20°,$F,$1,$1
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],30°,$F,$2,$2
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],40°,$F,$3,$3
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],50°,$F,$4,$4
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],60°,$F,$5,$5
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],70°,$F,$6,$6
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],80°,$F,$7,$7
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],90°,$F,$8,$8
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],100°,$F,$9,$9
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],110°,$F,$A,$A
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],120°,$F,$B,$B
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],130°,$F,$C,$C
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],140°,$F,$D,$D
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],150°,$F,$E,$E
+170201,__Cornering_Lamp_NOT_ACT_ANGL_TC74948_TC141905,0 [4],160°,$F,$F,$F
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],10°,$F,$0,$0
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],20°,$F,$1,$1
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],30°,$F,$2,$2
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],40°,$F,$3,$3
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],50°,$F,$4,$4
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],60°,$F,$5,$5
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],70°,$F,$6,$6
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],80°,$F,$7,$7
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],90°,$F,$8,$8
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],100°,$F,$9,$9
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],110°,$F,$A,$A
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],120°,$F,$B,$B
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],130°,$F,$C,$C
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],140°,$F,$D,$D
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],150°,$F,$E,$E
+170202,__Cornering_Lamp_ACT_ANGL_TC74944_TC141902,0 [4],160°,$F,$F,$F
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],58 (29%),$F,$0,$0
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],60 (30%),$F,$1,$1
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],62 (31%),$F,$2,$2
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],64 (32%),$F,$3,$3
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],70 (35%),$F,$4,$4
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],75 (37.5%),$F,$5,$5
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],80 (40%),$F,$6,$6
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],85 (42.5%),$F,$7,$7
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],90 (45%),$F,$8,$8
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],95 (47.50%),$F,$9,$9
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],100 (50%),$F,$A,$A
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],120 (60%),$F,$B,$B
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],140 (70%),$F,$C,$C
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],160 (80%),$F,$D,$D
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],180 (90%),$F,$E,$E
+170203,__Illuminated_Approach_Interior_Lighting_Target_Percentage_TC23405_TC141896,0 [4],200 (100%),$F,$F,$F
+170204,__AbsentPresent_TC10797_TC16696,0 [1],Absent,$1,$0,$0
+170204,__AbsentPresent_TC10797_TC16696,0 [1],Present,$1,$1,$1
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],50 (1000 ms),$F,$0,$0
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],60 (1200 ms),$F,$1,$1
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],70 (1400 ms),$F,$2,$2
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],80 (1600 ms),$F,$3,$3
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],90 (1800 ms),$F,$4,$4
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],100 (2000 ms),$F,$5,$5
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],110 (2200 ms),$F,$6,$6
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],120 (2400 ms),$F,$7,$7
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],130 (2600 ms),$F,$8,$8
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],140 (2800 ms),$F,$9,$9
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],150 (3000 ms),$F,$A,$A
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],160 (3200 ms),$F,$B,$B
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],170 (3400 ms),$F,$C,$C
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],180 (3600 ms),$F,$D,$D
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],190 (3800 ms),$F,$E,$E
+170205,__Illuminated_Approach_Interior_Lighting_Ramp_Up_Time_TC8598_TC163625,0 [4],200 (4000 ms),$F,$F,$F
+170406,_0x00_Not_Present__0x01_Present_TC37264,0 [1],Not present,$1,$0,$0
+170406,_0x00_Not_Present__0x01_Present_TC37264,0 [1],Present,$1,$1,$1
+173724,SlaveResp_DBSM2,1 [0],"DIAGNOSTIC ADDRESS ""DBSM2"" (10h)",$FF,$10,$10
+173734,SlaveResp_SWSM,1 [0],"DIAGNOSTIC ADDRESS ""SWSM"" (24h)",$FF,$24,$24
+173738,SlaveResp_IBS3_2,1 [0],"DIAGNOSTIC ADDRESS ""IBS3_2"" (48h)",$FF,$48,$48
+175930,Running_in_Boot / Running_in_App,0 [1],Running in Boot,$1,$0,$0
+175930,Running_in_Boot / Running_in_App,0 [1],Running in Application,$1,$1,$1
+177006,SlaveResp_ASBM,1 [0],"DIAGNOSTIC ADDRESS ""ASBM"" (1Dh)",$FF,$1D,$1D
+177043,SlaveResp_ASBM2,1 [0],"DIAGNOSTIC ADDRESS ""ASBM2"" (1Fh)",$FF,$1F,$1F
+177081,SlaveResp_IBS3,1 [0],"DIAGNOSTIC ADDRESS ""IBS3"" (47h)",$FF,$47,$47
+178612,Option 44,1 [0],World,$FF,$00,$00
+178612,Option 44,1 [0],United States of America,$FF,$02,$02
+178612,Option 44,1 [0],Canada,$FF,$04,$04
+178612,Option 44,1 [0],UNITED KINGDOM,$FF,$05,$05
+178612,Option 44,1 [0],Switzerland,$FF,$08,$08
+178612,Option 44,1 [0],Venezuela,$FF,$0D,$0D
+178612,Option 44,1 [0],Mexico,$FF,$0E,$0E
+178612,Option 44,1 [0],Brazil,$FF,$0F,$0F
+178612,Option 44,1 [0],China Mainland,$FF,$10,$10
+178612,Option 44,1 [0],Bolivia,$FF,$19,$19
+178612,Option 44,1 [0],Chile,$FF,$2D,$2D
+178612,Option 44,1 [0],Colombia,$FF,$2F,$2F
+178612,Option 44,1 [0],Ecuador,$FF,$3C,$3C
+178612,Option 44,1 [0],France,$FF,$47,$47
+178612,Option 44,1 [0],India,$FF,$5E,$5E
+178612,Option 44,1 [0],Italy,$FF,$64,$64
+178612,Option 44,1 [0],Paraguai,$FF,$99,$99
+178612,Option 44,1 [0],Peru,$FF,$9A,$9A
+178612,Option 44,1 [0],Portugal,$FF,$9E,$9E
+178612,Option 44,1 [0],South Africa,$FF,$AF,$AF
+178612,Option 44,1 [0],South Korea,$FF,$B0,$B0
+178612,Option 44,1 [0],Spain,$FF,$B1,$B1
+178612,Option 44,1 [0],Turkey,$FF,$C6,$C6
+178612,Option 44,1 [0],Uruguay,$FF,$CF,$CF
+178612,Option 44,1 [0],Argentina,$FF,$D3,$D3
+179143,SlaveResp_WWSM,1 [0],"DIAGNOSTIC ADDRESS ""WWSM"" (51h)",$FF,$51,$51
+179144,SlaveResp_CSWC,1 [0],"DIAGNOSTIC ADDRESS ""CSWC"" (19h)",$FF,$19,$19
+179145,SlaveResp_ASBM3,1 [0],"DIAGNOSTIC ADDRESS ""ASBM3"" (58h)",$FF,$58,$58
+179146,SlaveResp_RHSM,1 [0],"DIAGNOSTIC ADDRESS ""RHSM"" (36h)",$FF,$36,$36
+179166,Option 50,1 [0],Factory,$FF,$00,$00
+179166,Option 50,1 [0],Base Audio,$FF,$60,$60
+179166,Option 50,1 [0],Premium 1,$FF,$61,$61
+179166,Option 50,1 [0],Premium 2,$FF,$62,$62
+179166,Option 50,1 [0],Premium 3,$FF,$63,$63
+179166,Option 50,1 [0],"Premium 2,3",$FF,$6A,$6A
+190672,Option 115,0 [3],Level 0 - TBM SR21 and earlier,$7,$0,$0
+190672,Option 115,0 [3],Level 1 - TBM SR22 and beyond,$7,$1,$1
+191895,Shipping status,0 [2],CUST_MD,$3,$0,$0
+191895,Shipping status,0 [2],Logistic_Mode_On,$3,$1,$1
+191895,Shipping status,0 [2],Logistic Mode PR (Plant Mode),$3,$2,$2
+191895,Shipping status,0 [2],Reserved,$3,$3,$3
+193173,Option 114,0 [1],Absent,$1,$0,$0
+193174,Option_1340,0 [1],Fail Not Present,$1,$0,$0
+193174,Option_1340,0 [1],Fail Present,$1,$1,$1
+193175,Option_1335,0 [1],Absent,$1,$0,$0
+193175,Option_1335,0 [1],Present,$1,$1,$1
+193176,Option_1338,0 [1],EOL NOT Required,$1,$0,$0
+193176,Option_1338,0 [1],EOL Required,$1,$1,$1
+193177,Option_1339,0 [1],Don't care or Not OK,$1,$0,$0
+193177,Option_1339,0 [1],Response OK,$1,$1,$1
+193178,Option_1336,0 [1],Has NOT EOL,$1,$0,$0
+193178,Option_1336,0 [1],Has EOL,$1,$1,$1
+193179,Option_1337,0 [1],Not Active,$1,$0,$0
+193179,Option_1337,0 [1],Active,$1,$1,$1
+193179,Option_1337,0 [1],Active,,,
+193179,Option_1337,0 [1],Active,,,
+193179,Option_1337,0 [1],Active,,,
+193179,Option_1337,0 [1],Active,,,
+193179,Option_1337,0 [1],Active,,,

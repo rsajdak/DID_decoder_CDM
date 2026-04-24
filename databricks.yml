@@ -1,0 +1,69 @@
+# This is a Databricks asset bundle definition for cdm_vehicles.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+bundle:
+  name: Battery_12V_decode # provide a unique name for bundle
+
+variables:
+  service_principal:
+    default: 
+  cluster_policy:
+    default:
+  target_catalog:
+    default: gadp_cdm_dev
+  target_schema:
+    default: ods_cdm_events
+  relative_config_path: 
+    default: config.json
+  overwrite: 
+    default: true
+  days_per_chunk: 
+    default: 1
+  overwrite_iod_ioc: 
+    default: true
+
+
+include:
+  - jobs/job.yml
+  - called_repo/resources/variables.yml
+
+run_as:
+  service_principal_name: ${var.service_principal}
+
+workspace:
+  root_path: ~/.bundle/${bundle.name}/${bundle.target}
+
+
+targets:      
+  dev_na:
+      # We use 'mode: development' to indicate this is a personal development copy:
+      # - Deployed resources get prefixed with '[dev my_user_name]'
+      # - Any job schedules and triggers are paused by default
+      # - The 'development' mode is used for Delta Live Tables pipelines
+      mode: development
+      default: true
+      workspace:
+        host: https://dbc-deebf286-07d0.cloud.databricks.com
+
+
+  # The 'preprod' target, used for production deployment.
+  preprod_na:
+    # We use 'mode: development' to indicate this is a Pre Production deployment.
+    # Doing so enables strict verification of the settings below.
+    mode: development
+    workspace:
+      host: https://dbc-deebf286-07d0.cloud.databricks.com
+    variables:
+      target_catalog: gadp_cdm_preprod
+      target_schema: ods_cdm_events
+      
+  # The 'prod' target, used for production deployment.
+  prod_na:
+    # We use 'mode: production' to indicate this is a production deployment.
+    # Doing so enables strict verification of the settings below.
+    mode: production
+    workspace:
+      host: https://dbc-deebf286-07d0.cloud.databricks.com
+    variables:
+      target_catalog: gadp_cdm
+      target_schema: ods_cdm_events
+      

@@ -1,0 +1,1084 @@
+{
+    "input_data":{
+        "ada_datastream": {
+            "path": "ods.adastream.12vbatt_diags_na_tbm",
+            "cols_to_load": {
+                "vin": "string",
+                "app_timestamp": "timestamp",
+                "latitudepos": "double",
+                "longitudepos": "double",
+                "dt": "date",
+                "12v_trip_id": "float",
+                "12v_data_event": "string",
+                "amb_temp_avg_f": "int",
+                "batpwrusage": "string",
+                "batpwrusage_v": "string",
+                "batteryvoltagelevel": "double",
+                "batteryvoltagelevelhp": "double",
+                "cmdignsts": "int",
+                "engine_rpm": "int",
+                "enginests": "int",
+                "foa_msg_req": "string",
+                "hvbatsoc_hcp": "string",
+                "hvbatsocv_hcp": "string",
+                "hvbatvlt": "double",
+                "ibs3_ibatt": "double",
+                "ibs3_soc": "int",
+                "ibs3_soc_accuracy": "string",
+                "ibs3_vbatt": "double",
+                "ibs_t_batt": "int",
+                "ignitionofftimer": "string",
+                "ignitiononcounter": "int",
+                "pn_cmdignsts": "int",
+                "powermodests": "int",
+                "prnd_stat": "int",
+                "remstactvsts": "int",
+                "totalodometer": "int",
+                "wakersn_evcu": "string"
+            },
+            "cols_to_ffill": [ 
+                "batteryvoltagelevel"
+            ]
+        },
+        "vehicle_data": "gadp_cdm.ods_cdm_vehicle.mfg_main_characteristics"
+    },
+    "paths":{
+        "conversions": "conversions/"
+    },
+    "diagnostic_messages":{
+       "A001": {
+            "column_name": "ibs_tcsm_22a001",
+            "ecu": "BCM",
+            "columns": {
+ "BCM - CBC_TCSM_1 - PANEL_INTS_TCSM": {
+                        "type": "string",
+                        "clean_name": "PANEL_INTS_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_1 - LnchCtrl_HrdBtn_LED": {
+                        "type": "string",
+                        "clean_name": "LnchCtrl_HrdBtn_LED"
+        },
+        
+ "BCM - CBC_TCSM_1 - HILL_DES_STAT_TCSM": {
+                        "type": "string",
+                        "clean_name": "HILL_DES_STAT_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_1 - SelSpdLmp_TCSM": {
+                        "type": "string",
+                        "clean_name": "SelSpdLmp_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_1 - SpStSwStat_TCSM": {
+                        "type": "string",
+                        "clean_name": "SpStSwStat_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_1 - ESP_Off_IndLmp_on_Rq_TCSM": {
+                        "type": "string",
+                        "clean_name": "ESP_Off_IndLmp_on_Rq_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_1 - TCSM_Launch_HrdBtn_LED": {
+                        "type": "string",
+                        "clean_name": "TCSM_Launch_HrdBtn_LED"
+        },
+        
+ "BCM - CBC_TCSM_1 - TcaseAWD_Stat": {
+                        "type": "string",
+                        "clean_name": "TcaseAWD_Stat"
+        },
+        
+ "BCM - CBC_TCSM_1 - Tcase4Lock_Stat": {
+                        "type": "string",
+                        "clean_name": "Tcase4Lock_Stat"
+        },
+        
+ "BCM - CBC_TCSM_1 - Tcase4Low_Stat": {
+                        "type": "string",
+                        "clean_name": "Tcase4Low_Stat"
+        },
+        
+ "BCM - CBC_TCSM_1 - RrAxleLkIndRq": {
+                        "type": "string",
+                        "clean_name": "RrAxleLkIndRq"
+        },
+        
+ "BCM - CBC_TCSM_1 - CmdIgnStat_TCSM": {
+                        "type": "string",
+                        "clean_name": "CmdIgnStat_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_1 - DAY_LGT_MD_TCSM": {
+                        "type": "string",
+                        "clean_name": "DAY_LGT_MD_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_1 - TcaseNtrlStat_TCSM": {
+                        "type": "string",
+                        "clean_name": "TcaseNtrlStat_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_1 - Tcase2WD_Stat": {
+                        "type": "string",
+                        "clean_name": "Tcase2WD_Stat"
+        },
+        
+ "BCM - CBC_TCSM_2 - AxleUnLckIndRq": {
+                        "type": "string",
+                        "clean_name": "AxleUnLckIndRq"
+        },
+        
+ "BCM - CBC_TCSM_2 - Ft_RrAxleLkInd_Rq": {
+                        "type": "string",
+                        "clean_name": "Ft_RrAxleLkInd_Rq"
+        },
+        
+ "BCM - CBC_TCSM_2 - SwayBar_LEDRq_TCSM": {
+                        "type": "string",
+                        "clean_name": "SwayBar_LEDRq_TCSM"
+        },
+        
+ "BCM - CBC_TCSM_2 - NetCfg_FDCM": {
+                        "type": "string",
+                        "clean_name": "NetCfg_FDCM"
+        },
+        
+ "IBS3 - IBS_Fast1 - SOF_V_StartRequest": {
+                        "type": "float",
+                        "clean_name": "SOF_V_StartRequest"
+        },
+        
+ "IBS3 - IBS_Fast1 - SOF_EngineRunning": {
+                        "type": "string",
+                        "clean_name": "SOF_EngineRunning"
+        },
+        
+ "IBS3 - IBS_Fast1 - IBS3_SOF_V_Accuracy": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOF_V_Accuracy"
+        },
+        
+ "IBS3 - IBS_Fast1 - Flag_Batt_Line_Open": {
+                        "type": "string",
+                        "clean_name": "Flag_Batt_Line_Open"
+        },
+        
+ "IBS3 - IBS_Fast1 - IBS3_SOF_V": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOF_V"
+        },
+        
+ "IBS3 - IBS_Fast1 - VoltBattFailStatus": {
+                        "type": "string",
+                        "clean_name": "VoltBattFailStatus"
+        },
+        
+ "IBS3 - IBS_Fast1 - IBS3_SOF_VF": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOF_VF"
+        },
+        
+ "IBS3 - IBS_Fast1 - CurrBattFailStatus": {
+                        "type": "string",
+                        "clean_name": "CurrBattFailStatus"
+        },
+        
+ "IBS3 - IBS_Fast1 - IBS3_SOF_VC": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOF_VC"
+        },
+        
+ "IBS3 - IBS_Fast1 - IBS3_Vbatt": {
+                        "type": "float",
+                        "clean_name": "IBS3_Vbatt"
+        },
+        
+ "IBS3 - IBS_Fast1 - IBS3_Ibatt": {
+                        "type": "float",
+                        "clean_name": "IBS3_Ibatt"
+        },
+        
+ "IBS3 - IBS_Fast2 - IBS3_Rbatt_25": {
+                        "type": "float",
+                        "clean_name": "IBS3_Rbatt_25"
+        },
+        
+ "IBS3 - IBS_Fast2 - IBS3_Rbatt": {
+                        "type": "float",
+                        "clean_name": "IBS3_Rbatt"
+        },
+        
+ "IBS3 - IBS_Fast2 - CRC_IBS_1": {
+                        "type": "string",
+                        "clean_name": "CRC_IBS_1"
+        },
+        
+ "IBS3 - IBS_Fast2 - FLAG_DISCONNECT_ADAS": {
+                        "type": "string",
+                        "clean_name": "FLAG_DISCONNECT_ADAS"
+        },
+        
+ "IBS_ADAS_OK": {
+                        "type": "string",
+                        "clean_name": "IBS_ADAS_OK"
+        },
+        
+ "IBS3 - IBS_Fast2 - MC_IBS_1": {
+                        "type": "string",
+                        "clean_name": "MC_IBS_1"
+        },
+        
+ "IBS3 - IBS_Fast2 - IBS3_LastCrankPeak_V": {
+                        "type": "float",
+                        "clean_name": "IBS3_LastCrankPeak_V"
+        },
+        
+ "IBS3 - IBS_Fast2 - RsErrIBS3": {
+                        "type": "string",
+                        "clean_name": "RsErrIBS3"
+        },
+        
+ "IBS3 - IBS_Fast2 - IBS3_LastCrankPeak_I": {
+                        "type": "float",
+                        "clean_name": "IBS3_LastCrankPeak_I"
+        },
+        
+ "IBS3 - IBS_Fast2 - IBS3_Error_Internal": {
+                        "type": "string",
+                        "clean_name": "IBS3_Error_Internal"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOC_Accuracy": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOC_Accuracy"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_CalibrationStatus_EMEA": {
+                        "type": "string",
+                        "clean_name": "IBS3_CalibrationStatus_EMEA"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOH_COR": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOH_COR"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOH_Q_Accuracy": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOH_Q_Accuracy"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOH_SUL": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOH_SUL"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOH_SUL_Accuracy": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOH_SUL_Accuracy"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOH_EMEA": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOH_EMEA"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOH_COR_Accuracy": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOH_COR_Accuracy"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOH_Q": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOH_Q"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOF_Q_Accuracy": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOF_Q_Accuracy"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOC": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOC"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_TempFailStatus": {
+                        "type": "string",
+                        "clean_name": "IBS3_TempFailStatus"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_SOF_Q": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOF_Q"
+        },
+        
+ "IBS3 - IBS_Slow1 - IBS3_T_BATT": {
+                        "type": "float",
+                        "clean_name": "IBS3_T_BATT"
+        },
+        
+ "IBS3 - IBS_Slow2 - IBS3_Q_Released": {
+                        "type": "float",
+                        "clean_name": "IBS3_Q_Released"
+        },
+        
+ "IBS3 - IBS_Slow2 - IBS3_Q_Received": {
+                        "type": "float",
+                        "clean_name": "IBS3_Q_Received"
+        },
+        
+ "IBS3 - IBS_Slow2 - IBS3_TmLstResetSec": {
+                        "type": "float",
+                        "clean_name": "IBS3_TmLstResetSec"
+        },
+        
+ "IBS3 - IBS_Slow2 - IBS3_TmLstResetDays": {
+                        "type": "float",
+                        "clean_name": "IBS3_TmLstResetDays"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_BatteryId_chosen": {
+                        "type": "float",
+                        "clean_name": "IBS3_BatteryId_chosen"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_PN": {
+                        "type": "float",
+                        "clean_name": "IBS3_PN"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_HW_version": {
+                        "type": "float",
+                        "clean_name": "IBS3_HW_version"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_SW_version": {
+                        "type": "float",
+                        "clean_name": "IBS3_SW_version"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_Ibatt_Keyoff_Dsch": {
+                        "type": "string",
+                        "clean_name": "IBS3_Ibatt_Keyoff_Dsch"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_LowBatteryFlag": {
+                        "type": "string",
+                        "clean_name": "IBS3_LowBatteryFlag"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_FLAG_DISCONNECT": {
+                        "type": "string",
+                        "clean_name": "IBS3_FLAG_DISCONNECT"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_Initialized": {
+                        "type": "string",
+                        "clean_name": "IBS3_Initialized"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_StandbyTime": {
+                        "type": "string",
+                        "clean_name": "IBS3_StandbyTime"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_Ibatt_Keyoff_Value": {
+                        "type": "string",
+                        "clean_name": "IBS3_Ibatt_Keyoff_Value"
+        },
+        
+ "IBS3 - IBS_Wakeup - IBS3_PreWakeupVoltage": {
+                        "type": "float",
+                        "clean_name": "IBS3_PreWakeupVoltage"
+        },
+        
+ "TCSM - TCSM_1 - LnchCtrl_Hrdbtn_Req": {
+                        "type": "string",
+                        "clean_name": "LnchCtrl_Hrdbtn_Req"
+        },
+        
+ "TCSM - TCSM_1 - TCSM_Launch_Hrdbtn_Statu": {
+                        "type": "string",
+                        "clean_name": "TCSM_Launch_Hrdbtn_Statu"
+        },
+        
+ "TCSM - TCSM_1 - TerrainModeInterfaceButton_TCSM": {
+                        "type": "string",
+                        "clean_name": "TerrainModeInterfaceButton_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - SSC_RQ_TCSM": {
+                        "type": "string",
+                        "clean_name": "SSC_RQ_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - TRAC_RQ_TCSM": {
+                        "type": "string",
+                        "clean_name": "TRAC_RQ_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - Left_Switch_TCSM": {
+                        "type": "string",
+                        "clean_name": "Left_Switch_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - Right_Switch_TCSM": {
+                        "type": "string",
+                        "clean_name": "Right_Switch_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - HILL_DES_RQ_TCSM": {
+                        "type": "string",
+                        "clean_name": "HILL_DES_RQ_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - SpSt_Pad1_TCSM": {
+                        "type": "string",
+                        "clean_name": "SpSt_Pad1_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - SpSt_Pad2_TCSM": {
+                        "type": "string",
+                        "clean_name": "SpSt_Pad2_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - Tcase4Low_Rq": {
+                        "type": "string",
+                        "clean_name": "Tcase4Low_Rq"
+        },
+        
+ "TCSM - TCSM_1 - TcaseSwTyp": {
+                        "type": "string",
+                        "clean_name": "TcaseSwTyp"
+        },
+        
+ "TCSM - TCSM_1 - Ntrl_LED_Fail": {
+                        "type": "string",
+                        "clean_name": "Ntrl_LED_Fail"
+        },
+        
+ "TCSM - TCSM_1 - RsErr_TCSM": {
+                        "type": "string",
+                        "clean_name": "RsErr_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - RrAxleLckr_Rq": {
+                        "type": "string",
+                        "clean_name": "RrAxleLckr_Rq"
+        },
+        
+ "TCSM - TCSM_1 - TCASE_NEUT_RQ_TCSM": {
+                        "type": "string",
+                        "clean_name": "TCASE_NEUT_RQ_TCSM"
+        },
+        
+ "TCSM - TCSM_1 - Tcase2WD_Rq": {
+                        "type": "string",
+                        "clean_name": "Tcase2WD_Rq"
+        },
+        
+ "TCSM - TCSM_1 - TcaseAWD_Rq": {
+                        "type": "string",
+                        "clean_name": "TcaseAWD_Rq"
+        },
+        
+ "TCSM - TCSM_1 - Tcase4Lock_Rq": {
+                        "type": "string",
+                        "clean_name": "Tcase4Lock_Rq"
+        },
+        
+ "TCSM - TCSM_2 - SwayBarBtnRq_TCSM": {
+                        "type": "string",
+                        "clean_name": "SwayBarBtnRq_TCSM"
+        },
+        
+ "TCSM - TCSM_2 - Ft_RrAxleLocker_Rq": {
+                        "type": "string",
+                        "clean_name": "Ft_RrAxleLocker_Rq"
+        },
+        
+ "TCSM - TCSM_2 - AxleUnLck_Rq": {
+                        "type": "string",
+                        "clean_name": "AxleUnLck_Rq"
+        }
+            },
+            "versions": {
+                "KM": {
+                    "2024": { "length": 178 }
+                },
+                "DT": {
+                    "2024": { "length": 184 },
+                    "2025": { "length": 184 },
+                    "2026": { "length": 184 }
+                },
+                "LB": {
+                    "2024": { "length": 178 }
+                },
+                "WL": {
+                    "2024": { "length": 136 }
+                },
+                "WS": {
+                    "2025": { "length": 136 },
+                    "2026": { "length": 136 }
+                }
+            }
+        },
+        "A007": {
+            "column_name": "ibs_tcsm_22a007",
+            "ecu": "BCM",
+            "columns": {
+"DBSM2-DBSM2_A1-BATTERY2_voltage": {
+                        "type": "float",
+                        "clean_name": "BATTERY2_voltage"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOH_SUL_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOH_SUL_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_LowBatteryFlag_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_LowBatteryFlag_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_SW_version_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SW_version_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_T_BATT_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_T_BATT_2"
+        },
+        
+ "IBS3_2-IBS_Fast1_2- SOF_EngineRunning_2": {
+                        "type": "string",
+                        "clean_name": "SOF_EngineRunning_2"
+        },
+        
+ "DBSM2-DBSM2_A1-RsErr_DBSM2": {
+                        "type": "string",
+                        "clean_name": "RsErr_DBSM2"
+        },
+        
+ "IBS3_2-IBS_Fast1_2-IBS3_SOF_V_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOF_V_2"
+        },
+        
+ "IBS3_2-IBS_Fast1_2-IBS3_SOF_VC_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOF_VC_2"
+        },
+        
+ "BCM-DBSM2_INIT-time_fault_voltage": {
+                        "type": "string",
+                        "clean_name": "time_fault_voltage"
+        },
+        
+ "DBSM2-DBSM2_A1-DBSM2_internal_error": {
+                        "type": "string",
+                        "clean_name": "DBSM2_internal_error"
+        },
+        
+ "IBS3_2-IBS_Fast1_2-IBS3_Vbatt_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_Vbatt_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOH_EMEA_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOH_EMEA_2"
+        },
+        
+ "BCM-BCM_DBSM2_A1-switch_to_open_cmd": {
+                        "type": "string",
+                        "clean_name": "switch_to_open_cmd"
+        },
+        
+ "IBS3_2- IBS_Fast2_2- IBS3_Rbatt_25_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_Rbatt_25_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_Ibatt_Keyoff_Dsch_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_Ibatt_Keyoff_Dsch_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOH_COR_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOH_COR_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_PN_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_PN_2"
+        },
+        
+ "IBS3_2- IBS_Fast2_2- RsErrIBS3_2": {
+                        "type": "string",
+                        "clean_name": "RsErrIBS3_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOH_SUL_Accuracy_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOH_SUL_Accuracy_2"
+        },
+        
+ "IBS3_2- IBS_Slow2_2- IBS3_TmLstResetSec_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_TmLstResetSec_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOH_COR_Accuracy_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOH_COR_Accuracy_2"
+        },
+        
+ "BCM-DBSM2_INIT-switch_position_in_sleep": {
+                        "type": "string",
+                        "clean_name": "switch_position_in_sleep"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_FLAG_DISCONNECT_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_FLAG_DISCONNECT_2"
+        },
+        
+ "IBS3_2- IBS_Slow2_2- IBS3_Q_Received_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_Q_Received_2"
+        },
+        
+ "IBS3_2- IBS_Slow2_2-IBS3_Q_Released_2_": {
+                        "type": "float",
+                        "clean_name": "IBS3_Q_Released_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_Ibatt_Keyoff_Value_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_Ibatt_Keyoff_Value_2"
+        },
+        
+ "IBS3_2-IBS_Fast1_2-IBS3_SOF_VF_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOF_VF_2"
+        },
+        
+ "DBSM2-DBSM2_A1-switch_status_OpenClose": {
+                        "type": "string",
+                        "clean_name": "switch_status_OpenClose"
+        },
+        
+ "BCM-DBSM2_INIT-current_fault_limit": {
+                        "type": "string",
+                        "clean_name": "current_fault_limit"
+        },
+        
+ "DBSM2-DBSM2_A1-ESS_input_active": {
+                        "type": "string",
+                        "clean_name": "ESS_input_active"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOH_Q_Accuracy_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOH_Q_Accuracy_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOF_Q_Accuracy_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOF_Q_Accuracy_2"
+        },
+        
+ "DBSM2-DBSM2_A1-undervoltage_detected": {
+                        "type": "string",
+                        "clean_name": "undervoltage_detected"
+        },
+        
+ "BCM-BCM_DBSM2_A1-L2plus": {
+                        "type": "string",
+                        "clean_name": "L2plus"
+        },
+        
+ "IBS3_2-IBS_Fast1_2-Flag_Batt_Line_Open_2": {
+                        "type": "string",
+                        "clean_name": "Flag_Batt_Line_Open_2"
+        },
+        
+ "DBSM2-DBSM2_A1-MC_DBSM2_1": {
+                        "type": "float",
+                        "clean_name": "MC_DBSM2_1"
+        },
+        
+ "IBS3_2-IBS_Fast1_2-IBS3_SOF_V_Accuracy_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOF_V_Accuracy_2"
+        },
+        
+ "BCM-DBSM2_INIT-time_fault_current": {
+                        "type": "string",
+                        "clean_name": "time_fault_current"
+        },
+        
+ "IBS3_2- IBS_Fast2_2- IBS3_LastCrankPeak_I_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_LastCrankPeak_I_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOF_Q_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOF_Q_2"
+        },
+        
+ "DBSM2-DBSM2_A1--overtemp_detected": {
+                        "type": "string",
+                        "clean_name": "overtemp_detected"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_StandbyTime_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_StandbyTime_2"
+        },
+        
+ "IBS3_2-IBS_Fast1_2-CurrBattFailStatus_2": {
+                        "type": "string",
+                        "clean_name": "CurrBattFailStatus_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_HW_version_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_HW_version_2"
+        },
+        
+ "IBS3_2-IBS_Fast1_2-IBS3_Ibatt_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_Ibatt_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_CalibrationStatus_EMEA_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_CalibrationStatus_EMEA_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_PreWakeupVoltage_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_PreWakeupVoltage_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOH_Q_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOH_Q_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_BatteryId_chosen_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_BatteryId_chosen_2"
+        },
+        
+ "IBS3_2- IBS_Fast2_2- IBS3_LastCrankPeak_V_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_LastCrankPeak_V_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOC_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_SOC_2"
+        },
+        
+ "IBS3_2- IBS_Slow2_2- IBS3_TmLstResetDays_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_TmLstResetDays_2"
+        },
+        
+ "IBS3_2- IBS_Fast2_2- IBS3_Error_Internal_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_Error_Internal_2"
+        },
+        
+ "DBSM2-DBSM2_A1-L2plus_ack": {
+                        "type": "string",
+                        "clean_name": "L2plus_ack"
+        },
+        
+ "IBS3_2-IBS_Fast1_2- SOF_V_StartRequest_2": {
+                        "type": "float",
+                        "clean_name": "SOF_V_StartRequest_2"
+        },
+        
+ "DBSM2-DBSM2_A1--CRC_DBSM2_1": {
+                        "type": "float",
+                        "clean_name": "CRC_DBSM2_1"
+        },
+        
+ "IBS3_2-IBS_Fast1_2- VoltBattFailStatus_2": {
+                        "type": "string",
+                        "clean_name": "VoltBattFailStatus_2"
+        },
+        
+ "DBSM2-DBSM2_A1-BATTERY_voltage": {
+                        "type": "float",
+                        "clean_name": "BATTERY_voltage"
+        },
+        
+ "IBS3_2- IBS_Fast2_2- IBS3_Rbatt_2": {
+                        "type": "float",
+                        "clean_name": "IBS3_Rbatt_2"
+        },
+        
+ "IBS3_2- IBS_Wakeup_2- IBS3_Initialized_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_Initialized_2"
+        },
+        
+ "DBSM2-DBSM2_A1-overcurrent_detected": {
+                        "type": "string",
+                        "clean_name": "overcurrent_detected"
+        },
+        
+ "BCM-DBSM2_INIT-voltage_fault_limit": {
+                        "type": "string",
+                        "clean_name": "voltage_fault_limit"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_SOC_Accuracy_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_SOC_Accuracy_2"
+        },
+        
+ "IBS3_2- IBS_Slow1_2- IBS3_TempFailStatus_2": {
+                        "type": "string",
+                        "clean_name": "IBS3_TempFailStatus_2"
+        }
+            },
+            "versions": {
+                "KM": {
+                    "2024": { "length": 182 }
+                },
+                "DT": {
+                    "2024": { "length": 182 },
+                    "2025": { "length": 182 },
+                    "2026": { "length": 182 }
+                },
+                "LB": {
+                    "2024": { "length": 178 }
+                },
+                "WL": {
+                    "2024": { "length": 206 }
+                },
+                "WS": {
+                    "2025": { "length": 206 },
+                    "2026": { "length": 206 }
+                }
+            }
+        },
+        "2947": {
+            "column_name": "bcmfd_222947",
+            "ecu": "BCM",
+            "columns": {
+                "Last Wake Up reason": {
+                    "type": "string",
+                    "clean_name": "last_wake_up_reason"
+                },
+                "Past Wake-up Condition number 1": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_01"
+                },
+                "Past Wake-up Condition number 2": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_02"
+                },
+                "Past Wake-up Condition number 3": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_03"
+                },
+                "Past Wake-up Condition number 4": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_0"
+                },
+                "Past Wake-up Condition number 5": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_05"
+                },
+                "Past Wake-up Condition number 6": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_06"
+                },
+                "Past Wake-up Condition number 7": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_07"
+                },
+                "Past Wake-up Condition number 8": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_08"
+                },
+                "Past Wake-up Condition number 9": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_09"
+                },
+                "Past Wake-up Condition number 10": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_10"
+                },
+                "Past Wake-up Condition number 11": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_11"
+                },
+                "Past Wake-up Condition number 12": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_12"
+                },
+                "Past Wake-up Condition number 13": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_14"
+                },
+                "Past Wake-up Condition number 15": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_15"
+                },
+                "Past Wake-up Condition number 16": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_16"
+                },
+                "Past Wake-up Condition number 17": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_17"
+                },
+                "Past Wake-up Condition number 18": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_18"
+                },
+                "Past Wake-up Condition number 19": {
+                    "type": "string",
+                    "clean_name": "wakeup_reason_19"
+                }
+            },
+            "versions": {
+                "KM": {
+                    "2024": { "length": 0 }
+                },
+                "DT": {
+                    "2024": { "length": 46 },
+                    "2025": { "length": 46 },
+                    "2026": { "length": 46 }
+                },
+                "LB": {
+                    "2024": { "length": 0 }
+                },
+                "WL": {
+                    "2024": { "length": 0 }
+                },
+                "WS": {
+                    "2025": { "length": 46 },
+                    "2026": { "length": 46 }
+                }
+            }
+        },
+        "2948": {
+            "column_name": "bcmfd_222948",
+            "ecu": "BCM",
+            "columns": {
+                "Current Stay Awake Condition number 1": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_01"
+                },
+                "Current Stay Awake Condition number 2": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_02"
+                },
+                "Current Stay Awake Condition number 3": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_03"
+                },
+                "Current Stay Awake Condition number 4": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_0"
+                },
+                "Current Stay Awake Condition number5": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_05"
+                },
+                "Current Stay Awake Condition number 6": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_06"
+                },
+                "Current Stay Awake Condition number 7": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_07"
+                },
+                "Current Stay Awake Condition number 8": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_08"
+                },
+                "Current Stay Awake Condition number 9": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_09"
+                },
+                "Current Stay Awake Condition number 10": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_10"
+                },
+                "Current Stay Awake Condition number 11": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_11"
+                },
+                "Current Stay Awake Condition number 12": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_12"
+                },
+                "Current Stay Awake Condition number 13": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_14"
+                },
+                "Current Stay Awake Condition number 15": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_15"
+                },
+                "Current Stay Awake Condition number 16": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_16"
+                },
+                "Current Stay Awake Condition number 17": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_17"
+                },
+                "Current Stay Awake Condition number 18": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_18"
+                },
+                "Current Stay Awake Condition number 19": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_19"
+                },
+                "Current Stay Awake Condition number 20": {
+                    "type": "string",
+                    "clean_name": "stay_awake_reason_20"
+                }
+            },
+            "versions": {
+                "KM": {
+                    "2024": { "length": 0 }
+                },
+                "DT": {
+                    "2024": { "length": 46 },
+                    "2025": { "length": 46 },
+                    "2026": { "length": 46 }
+                },
+                "LB": {
+                    "2024": { "length": 0 }
+                },
+                "WL": {
+                    "2024": { "length": 0 }
+                },
+                "WS": {
+                    "2025": { "length": 46 },
+                    "2026": { "length": 46 }
+                }
+            }
+        }
+    }
+}

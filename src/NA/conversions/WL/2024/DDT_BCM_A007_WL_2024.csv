@@ -1,0 +1,124 @@
+ByteBit,ByteBit_Description,Size,Type,Name,ID
+0 [0],SID-PR,1 [0],-,-,-
+1 [0],RecordDataIdentifier,2 [0],-,-,-
+3 [0],BCM-DBSM2_INIT-voltage_fault_limit,0 [6],T,Reserved(6 bits),100882
+3 [6],BCM-DBSM2_INIT-UNUSED,0 [2],T,Reserved(2 bits),100866
+4 [0],BCM-DBSM2_INIT-time_fault_voltage,0 [5],T,Reserved (5 Bits),101026
+4 [5],BCM-DBSM2_INIT-UNUSED,0 [3],T,Reserved(3 bits),100854
+5 [0],BCM-DBSM2_INIT-current_fault_limit,0 [5],T,Reserved (5 Bits),101026
+5 [5],BCM-DBSM2_INIT-UNUSED,0 [3],T,Reserved(3 bits),100854
+6 [0],BCM-DBSM2_INIT-time_fault_current,0 [5],T,Reserved (5 Bits),101026
+6 [5],BCM-DBSM2_INIT-UNUSED,0 [3],T,Reserved(3 bits),100854
+7 [0],BCM-DBSM2_INIT-switch_position_in_sleep,0 [2],T,Reserved(2 bits),100866
+7 [2],BCM-DBSM2_INIT-UNUSED,0 [6],T,Reserved(6 bits),100882
+8 [0],BCM-DBSM2_INIT-UNUSED,5 [0],S,Reserved (5 bytes),S1126
+13 [0],BCM-Master_2IBS_Init_2-IBS3_QuiesCurr_Lmt_2,1 [0],L,"-250 to 0 mA(1,-250,0)",76174
+14 [0],BCM-Master_2IBS_Init_2-IBS3_ChargeCurr_Lmt_2,1 [0],L,"0 to 2500 mA(10,0,0)",76170
+15 [0],BCM-Master_2IBS_Init_2-IBS3_MinVolt_Lmt_2,1 [0],L,"0 to 25.4 V(0.1,0,1)",76270
+16 [0],BCM-Master_2IBS_Init_2-IBS3_MinCharge_Lmt_2,1 [0],L,"0 to 100 %(1,0,0)",76250
+17 [0],BCM-Master_2IBS_Init_2-IBS3_BattType_2,0 [6],L,"0 to 63 Battery Type(1,0,0)",76114
+17 [6],BCM-Master_2IBS_Init_2-IBS3_Batt_Technology_2,0 [2],T,parametrized type of battery,138049
+18 [0],BCM-Master_2IBS_Init_2-IBS3_Battery_C0_F_2,0 [6],L,"90000 to 405000 F(5000,0,0)",76290
+18 [6],BCM-Master_2IBS_Init_2-IBS3_BatteryId_mode_2,0 [2],T,battery_id_mode2,138053
+19 [0],BCM-Master_2IBS_Init_2-IBS3_BatteryCapacity_Ah_2,0 [7],L,0-252 Ah,104969
+19 [7],BCM-Master_2IBS_Init_2-UNUSED,0 [1],T,Reserved (1 Bit),9903
+20 [0],BCM-Master_2IBS_Init_2-IBS3_U00_max_2,0 [6],L,"12.7 to 13.33 V (0.01,12.7,2)",76266
+20 [6],BCM-Master_2IBS_Init_2-IBS3_ActivateMWU_2,0 [1],T,True/False,2029
+20 [7],BCM-Master_2IBS_Init_2-IBS3_QUS_Cur_Mon_2,0 [1],T,True/False,2029
+21 [0],New Data Object,7 [0],S,Reserved(7 bytes),S1118
+28 [0],BCM-BCM_DBSM2_A1-L2plus,0 [1],T,Engaged/Not Engaged,11110
+28 [1],BCM-BCM_DBSM2_A1-switch_to_open_cmd,0 [1],T,open/ignore,138057
+28 [2],Unused,0 [6],T,Reserved(6 bits),100882
+29 [0],New Data Object,1 [0],T,MasterReqA,138013
+30 [0],BCM-MasterReq-MasterReqB0,1 [0],T,MasterReqA,138013
+31 [0],BCM-MasterReq-MasterReqB1,1 [0],T,MasterReqA,138013
+32 [0],BCM-MasterReq-MasterReqB2,1 [0],T,MasterReqA,138013
+33 [0],BCM-MasterReq-MasterReqB3,1 [0],T,MasterReqA,138013
+34 [0],BCM-MasterReq-MasterReqB4,1 [0],T,MasterReqA,138013
+35 [0],BCM-MasterReq-MasterReqB5,1 [0],T,MasterReqA,138013
+36 [0],BCM-MasterReq-MasterReqB6,1 [0],T,MasterReqA,138013
+37 [0],BCM-MasterReq-MasterReqB7,1 [0],T,MasterReqA,138013
+38 [0],DBSM2-DBSM2_A1-switch_status_OpenClose,0 [1],T,OPEN/CLOSE,138061
+38 [1],DBSM2-DBSM2_A1-ESS_input_active,0 [1],T,ESS AC/NONACK,138065
+38 [2],DBSM2-DBSM2_A1--overtemp_detected,0 [1],T,overtemp_detected,169703
+38 [3],DBSM2-DBSM2_A1-DBSM2_internal_error,0 [1],T,No error / Error,137973
+38 [4],DBSM2-DBSM2_A1-overcurrent_detected,0 [1],T,nofault/fault,138033
+38 [5],DBSM2-DBSM2_A1-undervoltage_detected,0 [1],T,nofault/faultunvol,138041
+38 [6],DBSM2-DBSM2_A1-L2plus_ack,0 [1],T,Inactive / Activel2plus,138037
+38 [7],DBSM2-DBSM2_A1-RsErr_DBSM2,0 [1],T,RsErr_ASBM,138045
+39 [0],DBSM2-DBSM2_A1-BATTERY_voltage,2 [0],L,"6-18.7V(0.05,0,0)",104953
+41 [0],DBSM2-DBSM2_A1-BATTERY2_voltage,2 [0],L,"6-18.7V(0.05,0,0)",104953
+43 [0],RESERVED,1 [0],T,_Reserved1_Byte_TC101102,141923
+44 [0],DBSM2-DBSM2_A1-UNUSED,0 [4],I,Reserved (4bit),11
+44 [4],DBSM2-DBSM2_A1-MC_DBSM2_1,0 [4],L,"0 to 15 (1,0,0)",76326
+45 [0],DBSM2-DBSM2_A1--CRC_DBSM2_1,1 [0],L,"-250 to 0 mA(1,-250,0)",76174
+46 [0],DBSM2-SlaveResp-SlaveRespB0,1 [0],T,SlaveResp_DBSM2,173724
+47 [0],DBSM2-SlaveResp-SlaveRespB1,1 [0],T,SlaveResp_DBSM2,173724
+48 [0],DBSM2-SlaveResp-SlaveRespB2,1 [0],T,SlaveResp_DBSM2,173724
+49 [0],DBSM2-SlaveResp-SlaveRespB3,1 [0],T,SlaveResp_DBSM2,173724
+50 [0],DBSM2-SlaveResp-SlaveRespB4,1 [0],T,SlaveResp_DBSM2,173724
+51 [0],DBSM2-SlaveResp-SlaveRespB5,1 [0],T,SlaveResp_DBSM2,173724
+52 [0],DBSM2-SlaveResp-SlaveRespB6,1 [0],T,SlaveResp_DBSM2,173724
+53 [0],DBSM2-SlaveResp-SlaveRespB7,1 [0],T,SlaveResp_DBSM2,173724
+54 [0],IBS3_2-IBS_Fast1_2-IBS3_Ibatt_2,2 [0],L,"-1000 to 310.68 A(0.02,-1000,2)",76106
+56 [0],IBS3_2-IBS_Fast1_2-IBS3_Vbatt_2,2 [0],L,"5 to 17.75 V (0.025, 5, 2)",86009
+58 [0],IBS3_2-IBS_Fast1_2-IBS3_SOF_VC_2,0 [7],L,"5 - 11.3V (7bits, 0.05, 5, 1)",104945
+58 [7],IBS3_2-IBS_Fast1_2- UNUSED,0 [1],T,Reserved (1 Bit),9903
+59 [0],IBS3_2-IBS_Fast1_2-IBS3_SOF_VF_2,0 [7],L,"5 - 11.3V (7bits, 0.05, 5, 1)",104945
+59 [7],IBS3_2-IBS_Fast1_2-CurrBattFailStatus_2,0 [1],T,Fail not present / Fail present,101074
+60 [0],IBS3_2-IBS_Fast1_2-IBS3_SOF_V_2,0 [7],L,"5 to 11.3 V(0.05,5,1)",76178
+60 [7],IBS3_2-IBS_Fast1_2- VoltBattFailStatus_2,0 [1],T,Fail not present / Fail present,101074
+61 [0],IBS3_2-IBS_Fast1_2-IBS3_SOF_V_Accuracy_2,0 [1],T,Inaccurate / accurate,101058
+61 [1],IBS3_2-IBS_Fast1_2-Flag_Batt_Line_Open_2,0 [1],T,Close / Open,101066
+61 [2],IBS3_2-IBS_Fast1_2-UNUSED,0 [6],T,Reserved(6 bits),100882
+62 [0],IBS3_2-IBS_Fast1_2- SOF_V_StartRequest_2,0 [7],L,"5 to 11.3 V(0.05,5,1)",76178
+62 [7],IBS3_2-IBS_Fast1_2- SOF_EngineRunning_2,0 [1],T,discharge/charge,101094
+63 [0],IBS3_2- IBS_Fast2_2- IBS3_LastCrankPeak_I_2,0 [6],L,"260 to 1500 A(20,260,0)",76226
+63 [6],IBS3_2- IBS_Fast2_2- UNUSED,0 [1],T,Reserved (1 Bit),9903
+63 [7],IBS3_2- IBS_Fast2_2- IBS3_Error_Internal_2,0 [1],T,Error/No-Error,138097
+64 [0],IBS3_2- IBS_Fast2_2- IBS3_LastCrankPeak_V_2,0 [7],L,"4 to 10.3 V(0.05,4,1)",76222
+64 [7],IBS3_2- IBS_Fast2_2- RsErrIBS3_2,0 [1],T,Error/No-Error,138097
+65 [0],IBS3_2- IBS_Fast2_2- UNUSED,4 [0],T,Reserved(4 Bytes),101078
+69 [0],IBS3_2- IBS_Fast2_2- IBS3_Rbatt_2,1 [0],L,"0 to 25.4 mOhm(0.1,0,1)",76138
+70 [0],IBS3_2- IBS_Fast2_2- IBS3_Rbatt_25_2,1 [0],L,"0 to 25.4 mOhm(0.1,0,1)",76138
+71 [0],IBS3_2- IBS_Slow1_2- IBS3_T_BATT_2,1 [0],L,"-40 to 105 °C (1,-40,0)",104977
+72 [0],IBS3_2- IBS_Slow1_2- IBS3_SOF_Q_2,1 [0],L,"0 to 254Ah(1,0,0)",76146
+73 [0],IBS3_2- IBS_Slow1_2- IBS3_SOC_2,0 [7],L,"0 to 100 % (1,0,0) 7 bits",104949
+73 [7],IBS3_2- IBS_Slow1_2- IBS3_TempFailStatus_2,0 [1],T,Fail not present / Fail present,101074
+74 [0],IBS3_2- IBS_Slow1_2- IBS3_SOH_Q_2,0 [7],L,"0 to 252 Ah(2,0,0)",76110
+74 [7],IBS3_2- IBS_Slow1_2- IBS3_SOF_Q_Accuracy_2,0 [1],T,Accurate/Inaccurate,138029
+75 [0],IBS3_2- IBS_Slow1_2- IBS3_SOH_EMEA_2,0 [7],L,"0 to 126%(1,0,0)",76126
+75 [7],IBS3_2- IBS_Slow1_2- IBS3_SOH_COR_Accuracy_2,0 [1],T,Accurate/Inaccurate,138029
+76 [0],IBS3_2- IBS_Slow1_2- IBS3_SOH_SUL_2,0 [7],L,"0 to 100 % (1,0,0) 7 bits",104949
+76 [7],IBS3_2- IBS_Slow1_2- IBS3_SOH_SUL_Accuracy_2,0 [1],T,Accurate/Inaccurate,138029
+77 [0],IBS3_2- IBS_Slow1_2- IBS3_SOH_COR_2,0 [7],L,"0 to 100 % (1,0,0) 7 bits",104949
+77 [7],IBS3_2- IBS_Slow1_2- IBS3_SOH_Q_Accuracy_2,0 [1],T,Accurate/Inaccurate,138029
+78 [0],IBS3_2- IBS_Slow1_2- UNUSED,0 [5],T,Reserved (5 Bits),101026
+78 [5],IBS3_2- IBS_Slow1_2- IBS3_SOC_Accuracy_2,0 [1],T,Accurate/Inaccurate,138029
+78 [6],IBS3_2- IBS_Slow1_2- IBS3_CalibrationStatus_EMEA_2,0 [1],T,Accurate/Inaccurate,138029
+78 [7],IBS3_2- IBS_Slow1_2- UNUSED,0 [1],T,Reserved (1 Bit),9903
+79 [0],IBS3_2- IBS_Slow2_2- IBS3_TmLstResetDays_2,2 [0],L,"0 - 4094 (1,0,0) 2 bytes",104965
+81 [0],IBS3_2- IBS_Slow2_2- IBS3_TmLstResetSec_2,2 [0],L,"0 to 86398 sec(2,0,0)",76162
+83 [0],IBS3_2- IBS_Slow2_2- IBS3_Q_Received_2,2 [0],L,"0 to 8191.75  Ah(0.125,0,2)",76154
+85 [0],IBS3_2- IBS_Slow2_2-IBS3_Q_Released_2_,2 [0],L,"0 to 8191.75  Ah(0.125,0,2)",76154
+87 [0],IBS3_2- IBS_Wakeup_2- IBS3_PreWakeupVoltage_2,2 [0],L,"5 to 15V (0.01,5,2) 2 bytes",104961
+89 [0],IBS3_2- IBS_Wakeup_2- IBS3_StandbyTime_2,0 [4],T,IBS3_StandbyTime,101046
+89 [4],IBS3_2- IBS_Wakeup_2- IBS3_Ibatt_Keyoff_Value_2,0 [4],T,IBS3_Current Status,138025
+90 [0],IBS3_2- IBS_Wakeup_2- IBS3_Ibatt_Keyoff_Dsch_2,0 [2],T,IBS3_Current Flow Direction,138017
+90 [2],IBS3_2- IBS_Wakeup_2- IBS3_LowBatteryFlag_2,0 [1],T,True/False,2029
+90 [3],IBS3_2- IBS_Wakeup_2- IBS3_MasterWkRs_2,0 [3],T,IBS3_MasterWkRs,101150
+90 [6],IBS3_2- IBS_Wakeup_2- IBS3_FLAG_DISCONNECT_2,0 [1],T,Connected/Disconnected,101014
+90 [7],IBS3_2- IBS_Wakeup_2- IBS3_Initialized_2,0 [1],T,True/False,2029
+91 [0],IBS3_2- IBS_Wakeup_2- IBS3_SW_version_2,1 [0],L,"0 to 254 Version(1,0,0)",76310
+92 [0],IBS3_2- IBS_Wakeup_2- IBS3_HW_version_2,1 [0],L,"0 to 254 Version(1,0,0)",76310
+93 [0],IBS3_2- IBS_Wakeup_2- IBS3_PN_2,1 [0],L,"0 to 254 PN(1,0,0)",76298
+94 [0],IBS3_2- IBS_Wakeup_2- IBS3_BatteryId_chosen_2,0 [7],L,"0 to 127 Battery Type(1,0,0)",76302
+94 [7],IBS3_2- IBS_Wakeup_2- UNUSED,0 [1],T,Reserved (1 Bit),9903
+95 [0],IBS3_2- SlaveResp- SlaveRespB0,1 [0],T,SlaveResp_IBS3_2,173738
+96 [0],IBS3_2- SlaveResp- SlaveRespB1,1 [0],T,SlaveResp_IBS3_2,173738
+97 [0],IBS3_2- SlaveResp- SlaveRespB2,1 [0],T,SlaveResp_IBS3_2,173738
+98 [0],IBS3_2- SlaveResp- SlaveRespB3,1 [0],T,SlaveResp_IBS3_2,173738
+99 [0],IBS3_2- SlaveResp- SlaveRespB4,1 [0],T,SlaveResp_IBS3_2,173738
+100 [0],IBS3_2- SlaveResp- SlaveRespB5,1 [0],T,SlaveResp_IBS3_2,173738
+101 [0],IBS3_2- SlaveResp- SlaveRespB6,1 [0],T,SlaveResp_IBS3_2,173738
+102 [0],IBS3_2- SlaveResp- SlaveRespB7,1 [0],T,SlaveResp_IBS3_2,173738
